@@ -1,108 +1,10 @@
 {
-  "updatedAt": "2026-11-29T03:42:21.291Z",
+  "updatedAt": "2026-11-29T13:17:40.216Z",
   "stations": [
     {
       "slug": "claude",
       "name": "CLAUDE AI",
       "videos": [
-        {
-          "id": "lGu_thjUVi0",
-          "title": "Claude + Blender Is The Craziest Way to Make AI Videos (MAGI-2)",
-          "published": "2026-11-28T17:42:15.992Z",
-          "channel": "Zinho Automates",
-          "ageText": "10h ago"
-        },
-        {
-          "id": "hrsuKVJ6GG4",
-          "title": "Anthropic just changed the rules for Claude Code",
-          "published": "2026-11-28T16:42:16.608Z",
-          "channel": "Migue Baena IA",
-          "ageText": "11h ago"
-        },
-        {
-          "id": "YMKedvQXgHw",
-          "title": "I Let Claude AI Build an Entire ONE PIECE Roblox Game From Scratch!",
-          "published": "2026-11-28T15:42:15.992Z",
-          "channel": "Yxii",
-          "ageText": "12h ago"
-        },
-        {
-          "id": "brnXZLcs9v4",
-          "title": "Can Claude Replace AI Video Generators?",
-          "published": "2026-11-28T13:42:15.992Z",
-          "channel": "Ishan Sharma",
-          "ageText": "14h ago"
-        },
-        {
-          "id": "II13y6BcmF8",
-          "title": "Claude Code Agent Swarms are WILD!",
-          "published": "2026-11-28T09:42:16.608Z",
-          "channel": "Julian Goldie SEO",
-          "ageText": "18h ago"
-        },
-        {
-          "id": "GrFez9F0TF4",
-          "title": "How To Make VIRAL Animated Shorts Using Claude Code (Full Workflow)",
-          "published": "2026-11-28T03:42:16.608Z",
-          "channel": "Higgsfield AI",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "0g7_e0-jCLU",
-          "title": "Claude Chat and Claude Code are becoming one app",
-          "published": "2026-11-27T03:42:16.608Z",
-          "channel": "ICOR with Tom | AI Productivity",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "0A3OMo4radM",
-          "title": "Anthropic Just Killed 1,000 Startups - EVERYTHING You Need to Know",
-          "published": "2026-11-27T03:42:15.992Z",
-          "channel": "Christian Peverelli",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "KTyN3mjh8l4",
-          "title": "Building an AI Trading Bot with Claude AI Agents (Full Tutorial)",
-          "published": "2026-11-27T03:42:15.992Z",
-          "channel": "Rickey Bridges",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "x-fBu4FlP2Y",
-          "title": "The Claude Code Hack Exposes a Much Bigger Problem | Threat Wire",
-          "published": "2026-11-26T03:42:16.608Z",
-          "channel": "Hak5",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "tPDsn5rX0xY",
-          "title": "Claude Code Tutorial: Build a Professional Website (Full Workflow)",
-          "published": "2026-11-26T03:42:16.608Z",
-          "channel": "Matteo AI",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "F7QcpCl0Lg4",
-          "title": "This NEW Claude Update Literally Changed Everything",
-          "published": "2026-11-26T03:42:15.992Z",
-          "channel": "Nick Saraev",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "h7oIQqSuqjc",
-          "title": "Claude Is So Different Now (Every Update That Matters)",
-          "published": "2026-11-26T03:42:15.992Z",
-          "channel": "Paul J Lipsky",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "7cX9Jqgi7_I",
-          "title": "Build your FIRST AI Agent with Claude (in 5 mins)",
-          "published": "2026-11-26T03:42:15.992Z",
-          "channel": "Jay E | RoboNuggets",
-          "ageText": "3d ago"
-        },
         {
           "id": "sof3vW4mHTs",
           "title": "The making of Anthropic",
@@ -138,14 +40,73 @@
           "title": "Model Hardware Standard: AI operating physical equipment",
           "published": "2026-08-28T00:40:16+00:00",
           "channel": "Anthropic"
+        },
+        {
+          "id": "djVUCj5i4sw",
+          "title": "We're building a way for AI models to connect to any device and run real experiments.",
+          "published": "2026-08-27T19:42:35+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "P1zBiAQU1IA",
+          "title": "AI models can now help run physical science experiments",
+          "published": "2026-08-27T17:54:32+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "iF5IWjOWcA4",
+          "title": "How Icelanders are thinking about AI",
+          "published": "2026-08-10T14:30:52+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "rKV5JcALQoQ",
+          "title": "The different levels of how Claude thinks",
+          "published": "2026-07-06T16:59:51+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "Y9Wz2PV404E",
+          "title": "Introducing Claude Fable 5",
+          "published": "2026-06-09T17:00:05+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "j2knrqAzYVY",
+          "title": "Translating Claude’s thoughts into language",
+          "published": "2026-05-07T17:01:21+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "INGOC6-LLv0",
+          "title": "An initiative to secure the world's software | Project Glasswing",
+          "published": "2026-04-07T18:03:51+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "D4XTefP3Lsc",
+          "title": "When AIs act emotional",
+          "published": "2026-04-02T16:06:59+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "dPn3GBI8lII",
+          "title": "Introducing Claude Opus 4.6",
+          "published": "2026-02-05T17:45:22+00:00",
+          "channel": "Anthropic"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-11-29T03:42:17.217Z"
+      "sourceErrors": [
+        "\"Claude AI\": fetch failed",
+        "\"Claude Code\": fetch failed"
+      ],
+      "updatedAt": "2026-11-29T13:17:18.430Z"
     },
     {
       "slug": "ai-news",
       "name": "AI NEWS",
+      "source": "blend",
       "videos": [
         {
           "id": "mAMr2-5lUAU",
@@ -288,8 +249,8 @@
           "ageText": "2d ago"
         }
       ],
-      "source": "blend",
-      "updatedAt": "2026-11-29T03:42:19.386Z"
+      "updatedAt": "2026-11-29T03:42:19.386Z",
+      "error": "\"AI news\": fetch failed; \"artificial intelligence news this week\": fetch failed; \"new AI model release\": fetch failed"
     },
     {
       "slug": "atl-sports",
@@ -302,45 +263,10 @@
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "Bmwg-lc4DiA",
-          "title": "BREAKING NEWS: Falcons Make SHOCKING Move... | Atlanta Falcons News",
-          "published": "2026-11-29T00:42:20.048Z",
-          "channel": "Falcons Digest",
-          "ageText": "3h ago"
-        },
-        {
-          "id": "vHcna2UniaU",
-          "title": "It's HAPPENING again ...",
-          "published": "2026-11-28T23:42:20.048Z",
-          "channel": "Braves Digest",
-          "ageText": "4h ago"
-        },
-        {
           "id": "dLF699x7qpQ",
           "title": "Asking our players what the best Mac & cheese is 👀 #nfl #atlantafalcons",
           "published": "2026-11-28T23:26:57+00:00",
           "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "o41bG0VTNKI",
-          "title": "Drake London Was HIGHWAY ROBBERY For The Atlanta Falcons",
-          "published": "2026-11-28T22:42:20.048Z",
-          "channel": "Falcons Today by Chat Sports",
-          "ageText": "5h ago"
-        },
-        {
-          "id": "eBbKKagotmI",
-          "title": "What's next for Tua Tagovailoa after being waived by Atlanta Falcons? | Pro Football Talk",
-          "published": "2026-11-28T20:42:20.048Z",
-          "channel": "NFL on NBC",
-          "ageText": "7h ago"
-        },
-        {
-          "id": "bDRaWlQr4dw",
-          "title": "Falcons have released QB Tua Tagovailoa | What could be next?",
-          "published": "2026-11-28T19:42:20.048Z",
-          "channel": "CBS Sports",
-          "ageText": "8h ago"
         },
         {
           "id": "WSNHTwNVifQ",
@@ -385,6 +311,12 @@
           "channel": "Atlanta Falcons"
         },
         {
+          "id": "vJh61FILhls",
+          "title": "Why Michael Penix Jr. & the Falcons' offense can get back on track vs Vikings | Friday Five Podcast",
+          "published": "2026-11-27T14:00:02+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
           "id": "JpkZQkj1mIo",
           "title": "We’re gonna HAVE to double it 🍻",
           "published": "2026-11-26T17:59:47+00:00",
@@ -394,6 +326,12 @@
           "id": "CYOJiWadSJ8",
           "title": "Atlanta Hawks Best Defensive Plays This Year",
           "published": "2026-11-24T20:16:46+00:00",
+          "channel": "Atlanta Hawks"
+        },
+        {
+          "id": "CS3FlGY1-Aw",
+          "title": "Hawks vs. Pistons Postgame Press Conference: Corey Kispert",
+          "published": "2026-11-23T00:07:21+00:00",
           "channel": "Atlanta Hawks"
         },
         {
@@ -419,10 +357,31 @@
           "title": "Atlanta United U-16s Highlights: 2-0 Victory Over Nashville SC U-16s",
           "published": "2026-11-19T18:57:30+00:00",
           "channel": "Atlanta United FC"
+        },
+        {
+          "id": "AfIBAG97hnE",
+          "title": "LIVE | End of Season Press Conference with Mauricio Culebro and Chris Henderson",
+          "published": "2026-11-17T18:12:15+00:00",
+          "channel": "Atlanta United FC"
+        },
+        {
+          "id": "_2qZqcXSGis",
+          "title": "Behind the Braves Podcast | Braves In The Military",
+          "published": "2026-11-11T23:55:23+00:00",
+          "channel": "Atlanta Braves"
+        },
+        {
+          "id": "h-hnqk5-De8",
+          "title": "Lo-Fi Baseball: 2026 Season | Atlanta Braves",
+          "published": "2026-11-04T23:00:09+00:00",
+          "channel": "Atlanta Braves"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-11-29T03:42:21.291Z"
+      "sourceErrors": [
+        "\"Atlanta sports news\": fetch failed"
+      ],
+      "updatedAt": "2026-11-29T13:17:40.216Z"
     },
     {
       "slug": "braves",
@@ -523,7 +482,7 @@
       "source": "channel",
       "channelId": "UCNWnkblY5_kmf4OQ9l0LgnA",
       "via": "feed",
-      "updatedAt": "2026-11-29T03:42:19.542Z"
+      "updatedAt": "2026-11-29T13:17:34.683Z"
     },
     {
       "slug": "falcons",
@@ -624,7 +583,7 @@
       "source": "channel",
       "channelId": "UCzjCfV3LHyarKbdb-2ScGZg",
       "via": "feed",
-      "updatedAt": "2026-11-29T03:42:19.695Z"
+      "updatedAt": "2026-11-29T13:17:34.815Z"
     },
     {
       "slug": "hawks",
@@ -725,7 +684,7 @@
       "source": "channel",
       "channelId": "UCpfcwELvR1wtcRJ0UxNXHYw",
       "via": "feed",
-      "updatedAt": "2026-11-29T03:42:19.858Z"
+      "updatedAt": "2026-11-29T13:17:34.826Z"
     },
     {
       "slug": "united",
@@ -826,7 +785,7 @@
       "source": "channel",
       "channelId": "UC8fg8L4X7qpQdHJgxpM4qxw",
       "via": "feed",
-      "updatedAt": "2026-11-29T03:42:20.048Z"
+      "updatedAt": "2026-11-29T13:17:35.155Z"
     }
   ]
 }
