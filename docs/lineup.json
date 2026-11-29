@@ -1,10 +1,122 @@
 {
-  "updatedAt": "2026-11-29T13:17:40.216Z",
+  "updatedAt": "2026-11-29T21:19:21.727Z",
   "stations": [
     {
       "slug": "claude",
       "name": "CLAUDE AI",
       "videos": [
+        {
+          "id": "OBZT227BVUU",
+          "title": "How I Use Seedance 2.5 & Claude Fable 5.2 For AI Filmmaking",
+          "published": "2026-11-29T17:19:16.090Z",
+          "channel": "Dan Kieft",
+          "ageText": "4h ago"
+        },
+        {
+          "id": "X4J1VCz1Xcc",
+          "title": "How to use Claude Code for FREE (no subscription)",
+          "published": "2026-11-29T16:19:16.968Z",
+          "channel": "Migue Baena IA",
+          "ageText": "5h ago"
+        },
+        {
+          "id": "E7ctVq6wKcI",
+          "title": "The Most Advanced Claude AI Documentary Animation Skill Yet",
+          "published": "2026-11-29T16:19:16.090Z",
+          "channel": "Grow With Kaz",
+          "ageText": "5h ago"
+        },
+        {
+          "id": "g8WhS8Ai8lc",
+          "title": "How to Connect Claude AI to Roblox Studio & Make Viral Games (FREE)",
+          "published": "2026-11-29T15:19:16.090Z",
+          "channel": "Yxii",
+          "ageText": "6h ago"
+        },
+        {
+          "id": "DFuzGIBKwJw",
+          "title": "How to Use Claude Code for FREE (3 Ways That Actually Work)",
+          "published": "2026-11-29T01:19:16.968Z",
+          "channel": "AI Master",
+          "ageText": "20h ago"
+        },
+        {
+          "id": "AxGVFK1yZCc",
+          "title": "Anthropic Just Got Exposed For Sabotaging Claude... It's Far More Powerful",
+          "published": "2026-11-28T23:19:16.090Z",
+          "channel": "AI Revolution",
+          "ageText": "22h ago"
+        },
+        {
+          "id": "6qQN_xW_0rc",
+          "title": "94% Fewer Tokens? I Tested Gortex With Claude Code",
+          "published": "2026-11-28T21:19:16.968Z",
+          "channel": "Better Stack",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "YMKedvQXgHw",
+          "title": "I Let Claude AI Build an Entire ONE PIECE Roblox Game From Scratch!",
+          "published": "2026-11-28T21:19:16.090Z",
+          "channel": "Yxii",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "PWAWVL4h5ac",
+          "title": "Claude Just Made Content Creation Dangerously Easy",
+          "published": "2026-11-28T21:19:16.090Z",
+          "channel": "Sabrina Ramonov 🍄",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "GrFez9F0TF4",
+          "title": "How To Make VIRAL Animated Shorts Using Claude Code (Full Workflow)",
+          "published": "2026-11-27T21:19:16.968Z",
+          "channel": "Higgsfield AI",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "967wRM691jo",
+          "title": "Full Story of Claude in Hindi | Abhi and Niyu",
+          "published": "2026-11-27T21:19:16.090Z",
+          "channel": "Abhi and Niyu",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "7cX9Jqgi7_I",
+          "title": "A Complete AI Agent Course (but I respect your time)",
+          "published": "2026-11-26T21:19:16.090Z",
+          "channel": "Jay E | RoboNuggets",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "_nmeHCVkgzM",
+          "title": "Claude Code Just Dropped Code Mode (HOLY SH*T)",
+          "published": "2026-11-25T21:19:16.968Z",
+          "channel": "Christian Peverelli",
+          "ageText": "4d ago"
+        },
+        {
+          "id": "tPDsn5rX0xY",
+          "title": "Claude Code Tutorial: Build a Professional Website (Full Workflow)",
+          "published": "2026-11-25T21:19:16.968Z",
+          "channel": "Matteo AI",
+          "ageText": "4d ago"
+        },
+        {
+          "id": "nT_oMAIZ3P4",
+          "title": "Anthropic Just Revealed the NEW Rules of Claude Code (Master it in 11mins)",
+          "published": "2026-11-25T21:19:16.968Z",
+          "channel": "Jay E | RoboNuggets",
+          "ageText": "4d ago"
+        },
+        {
+          "id": "lDox7_8PYr0",
+          "title": "How I Built a Crypto Trading Bot with Claude Code AI (AI Trading Strategy Guide)",
+          "published": "2026-11-24T21:19:16.968Z",
+          "channel": "Thomas Sutton",
+          "ageText": "5d ago"
+        },
         {
           "id": "sof3vW4mHTs",
           "title": "The making of Anthropic",
@@ -28,251 +140,227 @@
           "title": "Meet Claude Fable 5.1",
           "published": "2026-09-01T19:21:24+00:00",
           "channel": "Anthropic"
-        },
-        {
-          "id": "ROF2Nv_KjOM",
-          "title": "Introducing Claude Fable 5.1",
-          "published": "2026-09-01T18:02:31+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "UxJZrCFzTHY",
-          "title": "Model Hardware Standard: AI operating physical equipment",
-          "published": "2026-08-28T00:40:16+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "djVUCj5i4sw",
-          "title": "We're building a way for AI models to connect to any device and run real experiments.",
-          "published": "2026-08-27T19:42:35+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "P1zBiAQU1IA",
-          "title": "AI models can now help run physical science experiments",
-          "published": "2026-08-27T17:54:32+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "iF5IWjOWcA4",
-          "title": "How Icelanders are thinking about AI",
-          "published": "2026-08-10T14:30:52+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "rKV5JcALQoQ",
-          "title": "The different levels of how Claude thinks",
-          "published": "2026-07-06T16:59:51+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "Y9Wz2PV404E",
-          "title": "Introducing Claude Fable 5",
-          "published": "2026-06-09T17:00:05+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "j2knrqAzYVY",
-          "title": "Translating Claude’s thoughts into language",
-          "published": "2026-05-07T17:01:21+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "INGOC6-LLv0",
-          "title": "An initiative to secure the world's software | Project Glasswing",
-          "published": "2026-04-07T18:03:51+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "D4XTefP3Lsc",
-          "title": "When AIs act emotional",
-          "published": "2026-04-02T16:06:59+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "dPn3GBI8lII",
-          "title": "Introducing Claude Opus 4.6",
-          "published": "2026-02-05T17:45:22+00:00",
-          "channel": "Anthropic"
         }
       ],
       "source": "blend",
-      "sourceErrors": [
-        "\"Claude AI\": fetch failed",
-        "\"Claude Code\": fetch failed"
-      ],
-      "updatedAt": "2026-11-29T13:17:18.430Z"
+      "updatedAt": "2026-11-29T21:19:17.706Z"
     },
     {
       "slug": "ai-news",
       "name": "AI NEWS",
-      "source": "blend",
       "videos": [
         {
-          "id": "mAMr2-5lUAU",
-          "title": "New AI Models Compared: GLM-5.4, Inkling 2 Mini, GigaChat 4 & MAGI-2",
-          "published": "2026-11-28T16:42:18.717Z",
-          "channel": "Extrude Studio",
-          "ageText": "11h ago"
+          "id": "vZjcSlf4m7I",
+          "title": "‘Flirting with a freedom of speech VIOLATION’: Journalist on Trump’s ‘super intelligence’ mandate",
+          "published": "2026-11-29T13:19:18.561Z",
+          "channel": "MS NOW",
+          "ageText": "8h ago"
         },
         {
-          "id": "_BY1-hTD8-M",
-          "title": "AI Data Centers Trigger MAGA Divide",
-          "published": "2026-11-28T15:42:17.950Z",
-          "channel": "The Young Turks",
+          "id": "LPkSZBSl7W8",
+          "title": "Have we built an economy that needs AI to succeed? | DW News",
+          "published": "2026-11-29T09:19:17.707Z",
+          "channel": "DW News",
           "ageText": "12h ago"
         },
         {
-          "id": "T3HI3a0BTCA",
-          "title": "Autonomous weapons are here. Can we control them? | BBC News",
-          "published": "2026-11-28T12:42:17.218Z",
-          "channel": "BBC News",
-          "ageText": "15h ago"
+          "id": "QiSvwja6nkA",
+          "title": "Quantum gravity, GTA 6 cracked, VP vs VNP, Claude gets dumb, GLM 5.4: AI NEWS",
+          "published": "2026-11-29T04:19:17.707Z",
+          "channel": "AI Search",
+          "ageText": "17h ago"
+        },
+        {
+          "id": "AxGVFK1yZCc",
+          "title": "Anthropic Just Got Exposed For Sabotaging Claude... It's Far More Powerful",
+          "published": "2026-11-28T23:19:17.707Z",
+          "channel": "AI Revolution",
+          "ageText": "22h ago"
+        },
+        {
+          "id": "mAMr2-5lUAU",
+          "title": "New AI Models Compared: GLM-5.4, Inkling 2 Mini, GigaChat 4 & MAGI-2",
+          "published": "2026-11-28T21:19:19.318Z",
+          "channel": "Extrude Studio",
+          "ageText": "1d ago"
         },
         {
           "id": "YKoxypByszA",
           "title": "3 New AI Models in 10 Days: GPT-6.2 vs Gemini 4 Neon vs Claude Fable 5.2",
-          "published": "2026-11-28T09:42:18.717Z",
+          "published": "2026-11-28T21:19:19.318Z",
           "channel": "Click Less",
-          "ageText": "18h ago"
-        },
-        {
-          "id": "xku8pGsNpdA",
-          "title": "Claude Sonnet 6 Is Going To Be INSANE! AI Singularity, Grok 4.8, HUGE Gemini Updates & MORE! AI NEWS",
-          "published": "2026-11-28T08:42:17.218Z",
-          "channel": "WorldofAI",
-          "ageText": "19h ago"
-        },
-        {
-          "id": "4qm2FKvHahE",
-          "title": "Claude Opus 5.6 (Next) Will Be the GREATEST AI Model EVER! & AI Models Are TOO POWERFUL to Release?",
-          "published": "2026-11-28T03:42:18.717Z",
-          "channel": "Your AI Guy",
           "ageText": "1d ago"
         },
         {
-          "id": "uGPKv5-Aqug",
-          "title": "We put AI toys’ child guardrails to the test",
-          "published": "2026-11-28T03:42:17.950Z",
-          "channel": "NBC News",
+          "id": "6esLwYuP-3Y",
+          "title": "Can Humanity Survive What Just Happened In AI Without Immediate Action?",
+          "published": "2026-11-28T21:19:18.561Z",
+          "channel": "Tom Bilyeu",
           "ageText": "1d ago"
         },
         {
-          "id": "ZxTePMUx0-M",
-          "title": "AI is Solving EVERYTHING! RSI, Singularity, Jensen & More | This Week in AI LIVE",
-          "published": "2026-11-28T03:42:17.950Z",
-          "channel": "AI Copium",
-          "ageText": "Streamed 1d ago"
-        },
-        {
-          "id": "eMV2V5zZymk",
-          "title": "Weekly Pulse Check of Automation & AI News - November 27, 2026",
-          "published": "2026-11-28T03:42:17.950Z",
-          "channel": "SS&C Blue Prism",
+          "id": "JRyixEFTmDY",
+          "title": "Being RUDE to ChatGPT could give you better results, research suggests #shorts",
+          "published": "2026-11-28T21:19:18.561Z",
+          "channel": "Fox News",
           "ageText": "1d ago"
         },
         {
-          "id": "KkfOAzTVkx8",
-          "title": "The Daily T investigates: Is AI going to kill us all? | The Daily T podcast",
-          "published": "2026-11-28T03:42:17.950Z",
-          "channel": "The Daily T Podcast and The Telegraph",
+          "id": "6kcPmZUSWv8",
+          "title": "Jensen Huang Is Back! | How Nvidia’s CEO Is Leading the Next Big AI & Tech Revolution",
+          "published": "2026-11-28T21:19:18.561Z",
+          "channel": "Jot Tv",
           "ageText": "1d ago"
         },
         {
-          "id": "LH2AmO7PYfI",
-          "title": "AI Agents Can HACK U.S. Military Systems & Trigger a Nuclear War?!",
-          "published": "2026-11-28T03:42:17.950Z",
-          "channel": "KAY Rated",
+          "id": "UQ0LiruhT14",
+          "title": "Trump tells Nvidia to reinstate Huang, Trumpcare pitch & more | NewsNight this week",
+          "published": "2026-11-28T21:19:18.561Z",
+          "channel": "CNN",
           "ageText": "1d ago"
         },
         {
-          "id": "U5Fnz5jaBzE",
-          "title": "AI News: New Claude Apps (Insane), Jensen's Back, and So Many ChatGPT Updates.",
-          "published": "2026-11-28T03:42:17.218Z",
-          "channel": "Paul J Lipsky",
+          "id": "ZlgVW2kc8gk",
+          "title": "the real McCoy: I lost my career to AI, here’s why that’s good",
+          "published": "2026-11-28T21:19:17.707Z",
+          "channel": "Julia McCoy",
           "ageText": "1d ago"
         },
         {
-          "id": "put4dpunG-4",
-          "title": "OpenAI & Anthropic Just Did WHAT to Chinese AI?! (GLM-5.5 and Kimi K4 Delayed)",
-          "published": "2026-11-28T03:42:17.218Z",
-          "channel": "Universe of AI",
+          "id": "0AvwrGYlG_M",
+          "title": "Anthropic to 'CURE EVERYTHING' in 5 to 10 Years",
+          "published": "2026-11-28T21:19:17.707Z",
+          "channel": "Longevity Science News",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "eYPvhmSWkh4",
+          "title": "Iran Releases AI Attack Video Targeting Amazon, Microsoft and SpaceX as Trump Warns Tehran",
+          "published": "2026-11-28T21:19:17.707Z",
+          "channel": "WJACTV",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "VZ98OXwJMfI",
+          "title": "A.I. Outrage: Nvidia CEO Reinstated, Anthropic Goes Public, Service Outages. What You Need to Know",
+          "published": "2026-11-28T21:19:17.707Z",
+          "channel": "ABC News",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "lu08JJfYo-A",
+          "title": "Trump’s crypto falls, Dartmouth AI scandal & more | Anderson Cooper 360 this week",
+          "published": "2026-11-28T21:19:17.707Z",
+          "channel": "CNN",
           "ageText": "1d ago"
         },
         {
           "id": "JKmoj3RcnZY",
           "title": "It's Happening... AI Could Break the Internet as We Know It",
-          "published": "2026-11-28T03:42:17.218Z",
+          "published": "2026-11-27T21:19:19.318Z",
           "channel": "WorldofAI",
-          "ageText": "1d ago"
+          "ageText": "2d ago"
         },
         {
-          "id": "ItV33CFynWI",
-          "title": "FCC authorizes SpaceX to deploy 1 million satellites for AI data centers",
-          "published": "2026-11-28T03:42:17.218Z",
-          "channel": "CNN",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "FLvyz5vioqQ",
-          "title": "Rushed AI cyber patches could FUEL MORE OUTAGES, expert warns",
-          "published": "2026-11-28T03:42:17.218Z",
-          "channel": "Fox News Clips",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "3CwDcheVlo0",
-          "title": "New AI Models and Agent Incidents: Why Governance Is Urgent",
-          "published": "2026-11-27T03:42:18.717Z",
-          "channel": "AITodaywithLia",
+          "id": "t4GOIyjT7_I",
+          "title": "OpenAI and Anthropic Are Shutting Down AI",
+          "published": "2026-11-27T21:19:19.318Z",
+          "channel": "House of El: AI",
           "ageText": "2d ago"
         },
         {
           "id": "CCzwX-q3HB4",
           "title": "Local AI Model Tier List - Q4 2026 Edition",
-          "published": "2026-11-27T03:42:18.717Z",
+          "published": "2026-11-27T21:19:19.318Z",
           "channel": "Unbiased Bob",
           "ageText": "2d ago"
         },
         {
-          "id": "6xaAh8kYdeg",
-          "title": "We asked an AI toy to spell. It struggled.",
-          "published": "2026-11-27T03:42:17.950Z",
-          "channel": "NBC News",
+          "id": "4qm2FKvHahE",
+          "title": "Claude Opus 5.6 (Next) Will Be the GREATEST AI Model EVER! & AI Models Are TOO POWERFUL to Release?",
+          "published": "2026-11-27T21:19:19.318Z",
+          "channel": "Your AI Guy",
           "ageText": "2d ago"
         },
         {
-          "id": "sH-rcJlRuG4",
-          "title": "AI Whistleblower WARNS: You Have NO Idea What They're Building",
-          "published": "2026-11-27T03:42:17.218Z",
-          "channel": "Neural Nutshell and Library Of Wealth",
+          "id": "1Wd9yz1emZ4",
+          "title": "REPORT: AI employees warn new models are TOO POWERFUL",
+          "published": "2026-11-27T21:19:18.561Z",
+          "channel": "MS NOW",
           "ageText": "2d ago"
         }
       ],
-      "updatedAt": "2026-11-29T03:42:19.386Z",
-      "error": "\"AI news\": fetch failed; \"artificial intelligence news this week\": fetch failed; \"new AI model release\": fetch failed"
+      "source": "blend",
+      "updatedAt": "2026-11-29T21:19:20.161Z"
     },
     {
       "slug": "atl-sports",
       "name": "ATLANTA SPORTS",
       "videos": [
         {
-          "id": "si6GH0Ry7ec",
-          "title": "Asking players what the last day to eat leftovers is 🤣 #nfl #atlantafalcons",
-          "published": "2026-11-29T01:07:03+00:00",
+          "id": "BpG9K7SxVDM",
+          "title": "HC Kevin Stefanski & QB Michael Penix Jr. Post-game Press Conference | Week 12 | Falcons at Vikings",
+          "published": "2026-11-29T20:40:19+00:00",
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "dLF699x7qpQ",
-          "title": "Asking our players what the best Mac & cheese is 👀 #nfl #atlantafalcons",
-          "published": "2026-11-28T23:26:57+00:00",
+          "id": "LdciiIwP20k",
+          "title": "Jammie understood the assignment FOX | NFL+ #nfl #atlanta #falcons #celebration",
+          "published": "2026-11-29T20:17:29+00:00",
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "WSNHTwNVifQ",
-          "title": "Head Coach Kevin Stefanski Week 12 Media Availability | Friday, November 27th | Press Conference",
-          "published": "2026-11-28T06:44:22+00:00",
+          "id": "ebpZt3defTU",
+          "title": "What an interception by Jammie Robinson 😳 FOX | NFL+ #nfl #atlantafalcons",
+          "published": "2026-11-29T20:11:14+00:00",
           "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "shqhOikEMe8",
+          "title": "Kendal Daniels & Maason Smith get the SACK against Minnesota ‼️ FOX | NFL+ #nfl #atlantafalcons",
+          "published": "2026-11-29T19:22:12+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "ppFMNr7F3Ik",
+          "title": "Bijan Robinson wills his way into the end zone for the TD 🙌 FOX | NFL+ #nfl #atlantafalcons",
+          "published": "2026-11-29T18:51:56+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "FQ5iOx9nsYs",
+          "title": "Tua RELEASED | This Is Falcons' Michael Penix Jr's LAST Chance...",
+          "published": "2026-11-29T04:19:20.271Z",
+          "channel": "Uncut Atlanta Sports",
+          "ageText": "Streamed 17h ago"
+        },
+        {
+          "id": "Bmwg-lc4DiA",
+          "title": "BREAKING NEWS: Falcons Make SHOCKING Move... | Atlanta Falcons News",
+          "published": "2026-11-29T00:19:20.271Z",
+          "channel": "Falcons Digest",
+          "ageText": "21h ago"
+        },
+        {
+          "id": "IeyvCuurkhA",
+          "title": "Atlanta Falcons release quarterback Tua Tagovailoa",
+          "published": "2026-11-28T23:19:20.271Z",
+          "channel": "Atlanta News First",
+          "ageText": "22h ago"
+        },
+        {
+          "id": "bDRaWlQr4dw",
+          "title": "Falcons have released QB Tua Tagovailoa | What could be next?",
+          "published": "2026-11-28T21:19:20.271Z",
+          "channel": "CBS Sports",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "eBbKKagotmI",
+          "title": "What's next for Tua Tagovailoa after being waived by Atlanta Falcons? | Pro Football Talk",
+          "published": "2026-11-28T21:19:20.271Z",
+          "channel": "NFL on NBC",
+          "ageText": "1d ago"
         },
         {
           "id": "VEQvQiS7_QY",
@@ -299,24 +387,6 @@
           "channel": "Atlanta Hawks"
         },
         {
-          "id": "Eaxb_6LKjes",
-          "title": "Michael Vick took the touchdown celly to the tunnel 🥶 NFL+ #nfl #highlights",
-          "published": "2026-11-27T19:15:33+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "5eDt-bqNYP4",
-          "title": "Falcons Make an Impact Across Atlanta This Thanksgiving | NFL",
-          "published": "2026-11-27T17:00:04+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "vJh61FILhls",
-          "title": "Why Michael Penix Jr. & the Falcons' offense can get back on track vs Vikings | Friday Five Podcast",
-          "published": "2026-11-27T14:00:02+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
           "id": "JpkZQkj1mIo",
           "title": "We’re gonna HAVE to double it 🍻",
           "published": "2026-11-26T17:59:47+00:00",
@@ -326,12 +396,6 @@
           "id": "CYOJiWadSJ8",
           "title": "Atlanta Hawks Best Defensive Plays This Year",
           "published": "2026-11-24T20:16:46+00:00",
-          "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "CS3FlGY1-Aw",
-          "title": "Hawks vs. Pistons Postgame Press Conference: Corey Kispert",
-          "published": "2026-11-23T00:07:21+00:00",
           "channel": "Atlanta Hawks"
         },
         {
@@ -357,31 +421,10 @@
           "title": "Atlanta United U-16s Highlights: 2-0 Victory Over Nashville SC U-16s",
           "published": "2026-11-19T18:57:30+00:00",
           "channel": "Atlanta United FC"
-        },
-        {
-          "id": "AfIBAG97hnE",
-          "title": "LIVE | End of Season Press Conference with Mauricio Culebro and Chris Henderson",
-          "published": "2026-11-17T18:12:15+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "_2qZqcXSGis",
-          "title": "Behind the Braves Podcast | Braves In The Military",
-          "published": "2026-11-11T23:55:23+00:00",
-          "channel": "Atlanta Braves"
-        },
-        {
-          "id": "h-hnqk5-De8",
-          "title": "Lo-Fi Baseball: 2026 Season | Atlanta Braves",
-          "published": "2026-11-04T23:00:09+00:00",
-          "channel": "Atlanta Braves"
         }
       ],
       "source": "blend",
-      "sourceErrors": [
-        "\"Atlanta sports news\": fetch failed"
-      ],
-      "updatedAt": "2026-11-29T13:17:40.216Z"
+      "updatedAt": "2026-11-29T21:19:21.727Z"
     },
     {
       "slug": "braves",
@@ -482,13 +525,55 @@
       "source": "channel",
       "channelId": "UCNWnkblY5_kmf4OQ9l0LgnA",
       "via": "feed",
-      "updatedAt": "2026-11-29T13:17:34.683Z"
+      "updatedAt": "2026-11-29T21:19:20.234Z"
     },
     {
       "slug": "falcons",
       "name": "ATLANTA FALCONS",
       "handle": "@AtlantaFalcons",
       "videos": [
+        {
+          "id": "BpG9K7SxVDM",
+          "title": "HC Kevin Stefanski & QB Michael Penix Jr. Post-game Press Conference | Week 12 | Falcons at Vikings",
+          "published": "2026-11-29T20:40:19+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "LdciiIwP20k",
+          "title": "Jammie understood the assignment FOX | NFL+ #nfl #atlanta #falcons #celebration",
+          "published": "2026-11-29T20:17:29+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "ebpZt3defTU",
+          "title": "What an interception by Jammie Robinson 😳 FOX | NFL+ #nfl #atlantafalcons",
+          "published": "2026-11-29T20:11:14+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "shqhOikEMe8",
+          "title": "Kendal Daniels & Maason Smith get the SACK against Minnesota ‼️ FOX | NFL+ #nfl #atlantafalcons",
+          "published": "2026-11-29T19:22:12+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "ppFMNr7F3Ik",
+          "title": "Bijan Robinson wills his way into the end zone for the TD 🙌 FOX | NFL+ #nfl #atlantafalcons",
+          "published": "2026-11-29T18:51:56+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "MK0JULMAudI",
+          "title": "Chris Lindstrom breaks down the huddle before game time FOX | NFL+ #nfl #atlantafalcons",
+          "published": "2026-11-29T18:05:55+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "-0OIIXxuEos",
+          "title": "Week 12: Atlanta Falcons at Minnesota Vikings | Atlanta Falcons Game Day Update",
+          "published": "2026-11-29T14:39:33+00:00",
+          "channel": "Atlanta Falcons"
+        },
         {
           "id": "si6GH0Ry7ec",
           "title": "Asking players what the last day to eat leftovers is 🤣 #nfl #atlantafalcons",
@@ -536,54 +621,12 @@
           "title": "QB Michael Penix Jr. Week 12 Media Availability | Wednesday, November 25th | Press Conference",
           "published": "2026-11-26T08:45:24+00:00",
           "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "LX_6SMcwoj8",
-          "title": "Falcons travel to Minnesota for Week 12 | RISE UP TONIGHT",
-          "published": "2026-11-26T05:01:31+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "BdqJU2iEq3M",
-          "title": "Atlanta Falcons players speak to the media ahead of matchup vs Minnesota Vikings | Press Conference",
-          "published": "2026-11-25T21:58:34+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "Ti5h1Xc5U8A",
-          "title": "10's all around #falcons #dwts #nfl",
-          "published": "2026-11-25T21:15:59+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "VprKZJSrBzk",
-          "title": "Head Coach Kevin Stefanski Week 12 Media Availability | Wednesday, November 25th | Press Conference",
-          "published": "2026-11-25T18:56:19+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "oXiB0GVOxJY",
-          "title": "Week 12: Atlanta Falcons at Minnesota Vikings | Atlanta Falcons Pregame Show",
-          "published": "2026-11-25T17:30:07+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "NrjWJtb_BSk",
-          "title": "Dorlus dap game strong 🤝 #atlantafalcons #nfl #atl #pictureday",
-          "published": "2026-11-24T23:00:11+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "HZIlJzsGygA",
-          "title": "Bijan and Kyle bro 🤣 #falcons #atlanta #bijanrobinson #kylepitts",
-          "published": "2026-11-24T21:10:56+00:00",
-          "channel": "Atlanta Falcons"
         }
       ],
       "source": "channel",
       "channelId": "UCzjCfV3LHyarKbdb-2ScGZg",
       "via": "feed",
-      "updatedAt": "2026-11-29T13:17:34.815Z"
+      "updatedAt": "2026-11-29T21:19:20.244Z"
     },
     {
       "slug": "hawks",
@@ -684,7 +727,7 @@
       "source": "channel",
       "channelId": "UCpfcwELvR1wtcRJ0UxNXHYw",
       "via": "feed",
-      "updatedAt": "2026-11-29T13:17:34.826Z"
+      "updatedAt": "2026-11-29T21:19:20.253Z"
     },
     {
       "slug": "united",
@@ -785,7 +828,7 @@
       "source": "channel",
       "channelId": "UC8fg8L4X7qpQdHJgxpM4qxw",
       "via": "feed",
-      "updatedAt": "2026-11-29T13:17:35.155Z"
+      "updatedAt": "2026-11-29T21:19:20.271Z"
     }
   ]
 }
