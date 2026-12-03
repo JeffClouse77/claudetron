@@ -1,120 +1,113 @@
 {
-  "updatedAt": "2026-12-02T04:21:45.886Z",
+  "updatedAt": "2026-12-03T04:54:26.454Z",
   "stations": [
     {
       "slug": "claude",
       "name": "CLAUDE AI",
       "videos": [
         {
-          "id": "R0WsA5xAHag",
-          "title": "Claude + Blender MCP Is INSANE... Full Tutorial",
-          "published": "2026-12-01T18:21:40.844Z",
-          "channel": "Ignace Aleya",
-          "ageText": "10h ago"
+          "id": "puE__MYnxhc",
+          "title": "[Complete Guide] Why We Must Use Claude Code: Differences from ChatGPT/Gemini, the True Nature of...",
+          "published": "2026-12-02T22:54:21.624Z",
+          "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
+          "ageText": "6h ago"
         },
         {
-          "id": "AZiCXJKKx78",
-          "title": "How to Use Claude AI for Beginners (Step-by-Step)",
-          "published": "2026-12-01T17:21:40.844Z",
-          "channel": "GCtech • Guillem Cortés",
-          "ageText": "11h ago"
+          "id": "Rehz8Qdwqpc",
+          "title": "Claude Just Got an Massive Update Nobody Saw Coming (Here Is How To Use It)",
+          "published": "2026-12-02T15:54:20.959Z",
+          "channel": "Vaibhav Sisinty",
+          "ageText": "13h ago"
+        },
+        {
+          "id": "fQwPfXBT-CI",
+          "title": "Google & NVIDIA AI Now Run Claude Code for FREE",
+          "published": "2026-12-02T04:54:21.624Z",
+          "channel": "Maitis",
+          "ageText": "1d ago"
         },
         {
           "id": "VsIM11iPErQ",
           "title": "Stop Prompting. Build Design Agents in Claude Code Instead",
-          "published": "2026-12-01T14:21:41.582Z",
+          "published": "2026-12-02T04:54:21.624Z",
           "channel": "UI Collective",
-          "ageText": "14h ago"
+          "ageText": "1d ago"
         },
         {
-          "id": "fQwPfXBT-CI",
-          "title": "You Can Use Claude Code for FREE (Google + NVIDIA AI) Anyone Can Do This",
-          "published": "2026-12-01T14:21:41.582Z",
-          "channel": "Maitis",
-          "ageText": "14h ago"
+          "id": "HLVSZke7bSw",
+          "title": "Claude Code, AI, and GameDev Job Concerns (Also a Devlog)",
+          "published": "2026-12-02T04:54:21.624Z",
+          "channel": "Mythmatic",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "qn_xmYw7GYA",
+          "title": "Anthropic cracks 'unbreakable' encryption with Claude AI | 7NEWS",
+          "published": "2026-12-02T04:54:20.959Z",
+          "channel": "7NEWS Australia",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "R0WsA5xAHag",
+          "title": "Claude + Blender MCP Is INSANE... Full Tutorial",
+          "published": "2026-12-02T04:54:20.959Z",
+          "channel": "Ignace Aleya",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "jIFZdcvWXNk",
+          "title": "How to Make a Viral Roblox Throw Game with Claude AI (Step by Step)",
+          "published": "2026-12-02T04:54:20.959Z",
+          "channel": "Yxii",
+          "ageText": "1d ago"
         },
         {
           "id": "Pog1pxKWt0k",
           "title": "Build Your FIRST AI Agent Team With Claude Skills. (10 Minutes).",
-          "published": "2026-12-01T14:21:40.844Z",
+          "published": "2026-12-02T04:54:20.959Z",
           "channel": "Tristen O'Brien",
-          "ageText": "14h ago"
-        },
-        {
-          "id": "iJgOVZ9QBYE",
-          "title": "The SIMPLEST Way To Make Money Online With Claude AI In 2027",
-          "published": "2026-12-01T14:21:40.844Z",
-          "channel": "Richard Yu",
-          "ageText": "14h ago"
-        },
-        {
-          "id": "G4lq_E3CFLM",
-          "title": "20 Mind-Blowing Ways to Use Claude Code in Real Life",
-          "published": "2026-12-01T04:21:41.582Z",
-          "channel": "AI Master",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "UYSFCTVdxjA",
-          "title": "Claude doesn’t sabotage AI work — it’s just bad at code",
-          "published": "2026-12-01T04:21:41.582Z",
-          "channel": "Pivot to AI",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "1WPump3Eob8",
-          "title": "What 1,000 Hours of Claude Code Taught Me (15 Lessons)",
-          "published": "2026-12-01T04:21:41.582Z",
-          "channel": "Eric Tech",
           "ageText": "1d ago"
         },
         {
           "id": "I2uKGtp57r8",
           "title": "How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)",
-          "published": "2026-12-01T04:21:41.582Z",
+          "published": "2026-12-01T04:54:21.624Z",
           "channel": "Cole Medin",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "LLIMRXL7zS4",
-          "title": "Run This New Claude Level FREE Unlimited AI On Your Laptop (3-Step Setup)",
-          "published": "2026-12-01T04:21:40.844Z",
-          "channel": "Vaibhav Sisinty",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "41FFWcHg_-A",
-          "title": "Master 90% of Claude in Just 30 Mins | Claude Masterclass for Beginners ✅",
-          "published": "2026-12-01T04:21:40.844Z",
-          "channel": "Last moment tuitions",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "7fQU-3e7zh0",
-          "title": "The Most Valuable Claude Code Training You'll Ever Watch",
-          "published": "2026-11-30T04:21:41.582Z",
-          "channel": "Duncan Rogoff | Learn Claude Code",
           "ageText": "2d ago"
         },
         {
-          "id": "g8WhS8Ai8lc",
-          "title": "How to Connect Claude AI to Roblox Studio & Make Viral Games (FREE)",
-          "published": "2026-11-30T04:21:40.844Z",
+          "id": "G4lq_E3CFLM",
+          "title": "20 Mind-Blowing Ways to Use Claude Code in Real Life",
+          "published": "2026-12-01T04:54:20.959Z",
+          "channel": "AI Master",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "rRiKf9xgEVc",
+          "title": "How to Make a Viral Roblox +1 Game Using Claude AI (Step by Step)",
+          "published": "2026-12-01T04:54:20.959Z",
           "channel": "Yxii",
           "ageText": "2d ago"
         },
         {
-          "id": "XdKJxgvN-yI",
-          "title": "1,000+ Hours of Claude Video Editing in 20 Minutes (Beginner to Pro Insider Workflow revealed)",
-          "published": "2026-11-30T04:21:40.844Z",
-          "channel": "Vaibhav Sisinty",
+          "id": "41FFWcHg_-A",
+          "title": "Master 90% of Claude in Just 30 Mins | Claude Masterclass for Beginners ✅",
+          "published": "2026-12-01T04:54:20.959Z",
+          "channel": "Last moment tuitions",
           "ageText": "2d ago"
         },
         {
-          "id": "PWAWVL4h5ac",
-          "title": "How I Edit Unlimited Videos with Claude Code",
-          "published": "2026-11-29T04:21:41.582Z",
-          "channel": "Sabrina Ramonov 🍄",
+          "id": "7fQU-3e7zh0",
+          "title": "The Most Valuable Claude Code Training You'll Ever Watch",
+          "published": "2026-11-30T04:54:21.624Z",
+          "channel": "Duncan Rogoff | Learn Claude Code",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "eaS2dMuvSJ8",
+          "title": "強到離譜！花16分鐘用Claude Code打造你的第一個AI Agent領先99%的人！一行程式碼都不用寫，從入門到進階到核心技巧一次掌握！",
+          "published": "2026-11-30T04:54:21.624Z",
+          "channel": "孔老師AI研習社",
           "ageText": "3d ago"
         },
         {
@@ -140,244 +133,263 @@
           "title": "Meet Claude Fable 5.1",
           "published": "2026-09-01T19:21:24+00:00",
           "channel": "Anthropic"
+        },
+        {
+          "id": "ROF2Nv_KjOM",
+          "title": "Introducing Claude Fable 5.1",
+          "published": "2026-09-01T18:02:31+00:00",
+          "channel": "Anthropic"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-02T04:21:42.165Z"
+      "updatedAt": "2026-12-03T04:54:22.208Z"
     },
     {
       "slug": "ai-news",
       "name": "AI NEWS",
       "videos": [
         {
-          "id": "Ce32NMqwmK0",
-          "title": "Every Frontier AI Model of 2026, and Why They Came So Fast",
-          "published": "2026-12-02T01:21:43.475Z",
-          "channel": "EvalSquared",
-          "ageText": "3h ago"
+          "id": "SLTEnAZIytM",
+          "title": "The Week AI Changed: 5 Things You Need To Know",
+          "published": "2026-12-03T02:54:22.849Z",
+          "channel": "FutureByte",
+          "ageText": "2h ago"
         },
         {
-          "id": "69lmLakvDdE",
-          "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
-          "published": "2026-12-01T21:21:42.165Z",
-          "channel": "Lex Fridman",
-          "ageText": "7h ago"
+          "id": "7XSs-f8DQjY",
+          "title": "AI News: A lawyer let AI argue his case in court, and an AI hacker went after Perplexity",
+          "published": "2026-12-03T02:54:22.208Z",
+          "channel": "Matthew Esposito | AI",
+          "ageText": "2h ago"
+        },
+        {
+          "id": "HNtq0jqyPO8",
+          "title": "2028 Vance chance, Trump’s ‘super’ AI drop & more | Enten roundup",
+          "published": "2026-12-03T00:54:22.849Z",
+          "channel": "CNN",
+          "ageText": "4h ago"
+        },
+        {
+          "id": "As5Xf2eiiqY",
+          "title": "Two weeks after we tested AI toys, Amazon changed its policies",
+          "published": "2026-12-02T23:54:22.208Z",
+          "channel": "NBC News",
+          "ageText": "5h ago"
+        },
+        {
+          "id": "_05Dot6mVXg",
+          "title": "Some AI insiders say their newest models may be too powerful to release.",
+          "published": "2026-12-02T22:54:23.478Z",
+          "channel": "Peter H. Diamandis",
+          "ageText": "6h ago"
+        },
+        {
+          "id": "GtCCv2s5TD4",
+          "title": "Bezos is Back with America's Best Open AI Model",
+          "published": "2026-12-02T20:54:22.208Z",
+          "channel": "The AI Daily Brief: Artificial Intelligence News",
+          "ageText": "8h ago"
+        },
+        {
+          "id": "naFvALgsDZI",
+          "title": "AI is getting smarter - and we're getting blinder",
+          "published": "2026-12-02T16:54:22.208Z",
+          "channel": "Sky News",
+          "ageText": "12h ago"
+        },
+        {
+          "id": "0ON9xETSdz4",
+          "title": "Google Just Knocked Out OpenAI And Anthropic's Next.",
+          "published": "2026-12-02T12:54:23.478Z",
+          "channel": "In the Loop AI and Yahoo Finance",
+          "ageText": "16h ago"
+        },
+        {
+          "id": "XEE4cc586Xw",
+          "title": "AI-powered androids are coming: Should we be worried?",
+          "published": "2026-12-02T06:54:22.208Z",
+          "channel": "Sky News",
+          "ageText": "22h ago"
         },
         {
           "id": "6LYXR9_14_U",
           "title": "Google Just Admitted AI Is Improving Itself (4 Models In 5 Weeks)",
-          "published": "2026-12-01T19:21:43.475Z",
+          "published": "2026-12-02T04:54:23.478Z",
           "channel": "BEYOND GRID",
-          "ageText": "9h ago"
-        },
-        {
-          "id": "JLozlmDbZaw",
-          "title": "Anthropic AI models paused over safety. Ex-employee says it's 'not enough'",
-          "published": "2026-12-01T17:21:42.165Z",
-          "channel": "CNN",
-          "ageText": "11h ago"
-        },
-        {
-          "id": "C1gs7WbEAlk",
-          "title": "“Many AI researchers find this very scary” | AI whistleblower on the risk of \"self-replicating\" AI",
-          "published": "2026-12-01T17:21:42.165Z",
-          "channel": "BBC Politics",
-          "ageText": "11h ago"
-        },
-        {
-          "id": "45v5YekG1Ws",
-          "title": "AI Wasn’t Supposed to Get This Far in 2026…",
-          "published": "2026-12-01T15:21:42.165Z",
-          "channel": "AI Copium",
-          "ageText": "13h ago"
-        },
-        {
-          "id": "HcPLjXbRySs",
-          "title": "Anthropic Delaying Next Model By At Least 6 Weeks",
-          "published": "2026-12-01T13:21:42.897Z",
-          "channel": "Forbes",
-          "ageText": "15h ago"
+          "ageText": "1d ago"
         },
         {
           "id": "lbJKj4ywp9A",
           "title": "Anthropic CEO calls for government to BLOCK overly powerful AI models",
-          "published": "2026-12-01T09:21:42.897Z",
+          "published": "2026-12-02T04:54:23.478Z",
           "channel": "Fox News",
-          "ageText": "19h ago"
+          "ageText": "1d ago"
+        },
+        {
+          "id": "EnvQn2snujs",
+          "title": "Anthropic Delays New Model, Urges Rules to Slow AI | Bloomberg Businessweek",
+          "published": "2026-12-02T04:54:23.478Z",
+          "channel": "Bloomberg Podcasts",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "qA9cPRJqqSg",
+          "title": "Trump Gets LAUGHED AT And Trolled Over THIS",
+          "published": "2026-12-02T04:54:22.849Z",
+          "channel": "Rebel HQ",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "87tHKfFoLoA",
+          "title": "Why Mustafa Suleyman Thinks Healthcare Is Next for AI",
+          "published": "2026-12-02T04:54:22.849Z",
+          "channel": "Matthew Berman",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "JLozlmDbZaw",
+          "title": "Anthropic pauses release of advanced AI models. Experts react",
+          "published": "2026-12-02T04:54:22.208Z",
+          "channel": "CNN",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "69lmLakvDdE",
+          "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+          "published": "2026-12-02T04:54:22.208Z",
+          "channel": "Lex Fridman",
+          "ageText": "1d ago"
         },
         {
           "id": "UQe3EIXe22U",
           "title": "AI Is Changing FAST (25 Wild New Breakthroughs)",
-          "published": "2026-12-01T08:21:42.897Z",
+          "published": "2026-12-02T04:54:22.208Z",
           "channel": "AI Samson",
-          "ageText": "20h ago"
-        },
-        {
-          "id": "ZlJ_oq47eXg",
-          "title": "Claude 6 DELAYED?! Qwen 4 35B, Grok 4.8 Preview, Google’s AI Takeover & Opus 5.6 Nerf! AI NEWS",
-          "published": "2026-12-01T07:21:42.165Z",
-          "channel": "WorldofAI",
-          "ageText": "21h ago"
-        },
-        {
-          "id": "qn_xmYw7GYA",
-          "title": "Anthropic cracks 'unbreakable' encryption with Claude AI | 7NEWS",
-          "published": "2026-12-01T06:21:42.165Z",
-          "channel": "7NEWS Australia",
-          "ageText": "22h ago"
-        },
-        {
-          "id": "udIB2OVQPOM",
-          "title": "Anthropic Pauses New AI Model Release, Delays Next Model's Pre-Training To January | N18G",
-          "published": "2026-12-01T04:21:43.475Z",
-          "channel": "CNBC-TV18",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "6B0rdCDR7E8",
-          "title": "Ollama Isn't the Fastest Way to Run Local AI Anymore",
-          "published": "2026-12-01T04:21:43.475Z",
-          "channel": "Tech With Tim",
           "ageText": "1d ago"
         },
         {
           "id": "l02C-LYKs0k",
-          "title": "Anthropic Just Hit the Brakes on AI (here's why)",
-          "published": "2026-12-01T04:21:43.475Z",
+          "title": "Anthropic Just Hit Pause on AI (here's why)",
+          "published": "2026-12-01T04:54:23.478Z",
           "channel": "Brock Mesarich | AI for Non Techies",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "CmhhKgKu3EY",
-          "title": "AI is in a critical phase as it exploits tech flaws faster, fuels fears about doom, expert says",
-          "published": "2026-12-01T04:21:42.897Z",
-          "channel": "CBS News",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "MGOe2UsF94k",
-          "title": "Trump’s trying to make ‘SI’ happen. Enten sees if it’s sticking",
-          "published": "2026-12-01T04:21:42.897Z",
-          "channel": "CNN",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "QLYA5SKccjo",
-          "title": "Why did Republicans remove Intel Committee from Nvidia hearing?",
-          "published": "2026-12-01T04:21:42.897Z",
-          "channel": "CNN",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "XzeaDyRy7Bc",
-          "title": "The AI Singularity Has Officially Begun... Cryptographers Are Preparing for the Worst",
-          "published": "2026-12-01T04:21:42.165Z",
-          "channel": "AI Revolution",
-          "ageText": "1d ago"
+          "ageText": "2d ago"
         },
         {
           "id": "fVa4583Iopw",
           "title": "Anthropic CEO calls for new AI guardrails, signals slowdown of future models",
-          "published": "2026-12-01T04:21:42.165Z",
+          "published": "2026-12-01T04:54:22.849Z",
           "channel": "NBC News",
-          "ageText": "1d ago"
+          "ageText": "2d ago"
+        },
+        {
+          "id": "gU-jz_flzxM",
+          "title": "Anthropic Pushing For Laws to Slow AI After Weekend of More Hacks.",
+          "published": "2026-12-01T04:54:22.849Z",
+          "channel": "DeFranco News Clips",
+          "ageText": "2d ago"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-02T04:21:44.147Z"
+      "updatedAt": "2026-12-03T04:54:24.044Z"
     },
     {
       "slug": "atl-sports",
       "name": "ATLANTA SPORTS",
       "videos": [
         {
-          "id": "q_f3zVm7d_w",
-          "title": "Jalen Johnson puts up 29 points, 9 rebounds, 7 assists for Hawks at Heat",
-          "published": "2026-12-02T03:47:10+00:00",
+          "id": "XISh29txjDY",
+          "title": "Hawks vs. Pacers Postgame Press Conference: Dyson Daniels",
+          "published": "2026-12-03T04:39:47+00:00",
           "channel": "Atlanta Hawks"
         },
         {
-          "id": "NwcQ2SXPxk0",
-          "title": "Hawks vs. Heat Postgame Press Conference: Head Coach Quin Snyder",
-          "published": "2026-12-02T03:37:17+00:00",
+          "id": "K-XZioKg_4U",
+          "title": "Hawks vs. Pacers Postgame Press Conference: Corey Kispert",
+          "published": "2026-12-03T04:37:59+00:00",
           "channel": "Atlanta Hawks"
         },
         {
-          "id": "yEgYKmKbv8o",
-          "title": "Right into your kitchen 💥 #dunk #hawks #nba #onyekaokongwu",
-          "published": "2026-12-02T01:55:02+00:00",
+          "id": "yqqby5aqZWw",
+          "title": "Hawks vs. Pacers Postgame Press Conference: Head Coach Quin Snyder",
+          "published": "2026-12-03T04:37:14+00:00",
           "channel": "Atlanta Hawks"
         },
         {
-          "id": "yrZNJHioEu8",
-          "title": "Put the clamps on then said get that outta here 🔒 #dysondaniels #nba #hawks",
-          "published": "2026-12-02T01:46:54+00:00",
+          "id": "dV4pCsIzT7I",
+          "title": "Justin Herbert to the Falcons: The Answer or Overrated? #atlantafalcons",
+          "published": "2026-12-02T23:54:25.113Z",
+          "channel": "The Water Boyz Show",
+          "ageText": "5h ago"
+        },
+        {
+          "id": "qugKNehmppE",
+          "title": "UNHINGED game of Simon Says 🫨 #nba #hawks #simonsays",
+          "published": "2026-12-02T23:30:02+00:00",
           "channel": "Atlanta Hawks"
         },
         {
-          "id": "5vS1YzngXOI",
-          "title": "Rookie doing it all 💪 #hawks #nba #zubyejiofor",
-          "published": "2026-12-02T01:31:08+00:00",
-          "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "P-htGn1r2FM",
-          "title": "Why Falcons Drafting a Quarterback Makes More Sense Than a Free Agent Quarterback",
-          "published": "2026-12-02T00:21:44.574Z",
-          "channel": "Uncut Atlanta Sports",
-          "ageText": "4h ago"
-        },
-        {
-          "id": "lopzLfeFG4I",
-          "title": "Gervon Dexter Sr. is Mic'd Up vs. the Minnesota Vikings | Atlanta Falcons",
-          "published": "2026-12-02T00:00:19+00:00",
+          "id": "PUs7iFrz2SU",
+          "title": "Atlanta Falcons players speak to the media following practice | Press Conference",
+          "published": "2026-12-02T21:57:04+00:00",
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "RVJfzPieJ10",
-          "title": "What makes Bijan Robinson & Jahmyr Gibbs two of the top Running Backs in the NFL? | Film Review",
-          "published": "2026-12-01T22:00:26+00:00",
+          "id": "ImTpHkrGdGg",
+          "title": "Bijan asked a third-grade student from Atlanta, Rylee, to design his cleats this year 🥹 #bijan #nfl",
+          "published": "2026-12-02T21:30:14+00:00",
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "xMF590pMgIc",
-          "title": "MAJOR NFL News That Impacts The Atlanta Falcons & The NFC South",
-          "published": "2026-12-01T21:21:44.574Z",
+          "id": "sl_2FgbRt9Y",
+          "title": "QB Michael Penix Jr. Week 13 Media Availability | Wednesday, December 2nd | Press Conference",
+          "published": "2026-12-02T20:34:39+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "Xh_5yanPrcU",
+          "title": "Atlanta Falcons Made A BUNCH Of Roster Moves | Falcons News",
+          "published": "2026-12-02T19:54:25.113Z",
           "channel": "Falcons Today by Chat Sports",
-          "ageText": "7h ago"
+          "ageText": "9h ago"
         },
         {
-          "id": "mvSd9cDhL5k",
-          "title": "Falcons vs Lions Preview: Superstar running backs set for Sunday Showdown | Falcons Audible Podcast",
-          "published": "2026-12-01T20:00:07+00:00",
+          "id": "rwU0A1tUYYk",
+          "title": "“I might look at these every time I come on the sideline” 🥹 #atlantafalcons #kylepitts #cleats #nfl",
+          "published": "2026-12-02T19:30:29+00:00",
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "AHgt2iw72eI",
-          "title": "Jammie Robinson made his mom proud on Sunday 🥹 #nfl #highlights #atlanta",
-          "published": "2026-12-01T18:00:15+00:00",
+          "id": "Q_eTdBo1nsA",
+          "title": "Kyle Pitts Sr. honors Rondale Moore, his friend and former teammate, for My Cause My Cleats",
+          "published": "2026-12-02T18:00:33+00:00",
           "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "X-YT1vyIAeU",
+          "title": "This Happened a lot FASTER Than Anybody Thought... | Atlanta Falcons News",
+          "published": "2026-12-02T13:54:25.113Z",
+          "channel": "Falcons Digest",
+          "ageText": "15h ago"
         },
         {
           "id": "8bhOe-WCJ78",
           "title": "The REAL REASON The Falcons Signed Daniel Jones | Atlanta Falcons Rumors",
-          "published": "2026-12-01T16:21:44.574Z",
+          "published": "2026-12-02T04:54:25.113Z",
           "channel": "Falcons Today by Chat Sports",
-          "ageText": "12h ago"
+          "ageText": "1d ago"
         },
         {
-          "id": "U74yRQsD3yg",
-          "title": "Atlanta Falcons Matt Ryan DOUBLES DOWN On Michael Penix Jr",
-          "published": "2026-12-01T16:21:44.574Z",
-          "channel": "Uncut Atlanta Sports",
-          "ageText": "12h ago"
+          "id": "MVkhJQb7E00",
+          "title": "Should the Atlanta Falcons bench Michael Penix Jr. for Daniel Jones?",
+          "published": "2026-12-02T04:54:25.113Z",
+          "channel": "92.9 The Game",
+          "ageText": "1d ago"
         },
         {
-          "id": "kP2HL_eGkMY",
-          "title": "Falcons adding Daniel Jones a ‘clear sign’ for future of Michael Penix Jr. at QB | Pro Football Talk",
-          "published": "2026-12-01T15:21:44.574Z",
-          "channel": "NFL on NBC",
-          "ageText": "13h ago"
+          "id": "q_f3zVm7d_w",
+          "title": "Jalen Johnson puts up 29 points, 9 rebounds, 7 assists for Hawks at Heat",
+          "published": "2026-12-02T03:47:10+00:00",
+          "channel": "Atlanta Hawks"
         },
         {
           "id": "snUTxD2peQk",
@@ -390,12 +402,6 @@
           "title": "Braves Country Convos Podcast | C.J. and Megan Nitkowski",
           "published": "2026-11-30T20:19:49+00:00",
           "channel": "Atlanta Braves"
-        },
-        {
-          "id": "f89Ip9EndXE",
-          "title": "Atlanta Falcons A.J. Terrell Jr. & Jake Matthews reflect on Falcons' Week 12 loss to the Vikings",
-          "published": "2026-11-30T19:40:58+00:00",
-          "channel": "Atlanta Falcons"
         },
         {
           "id": "JpkZQkj1mIo",
@@ -417,7 +423,7 @@
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-02T04:21:45.885Z"
+      "updatedAt": "2026-12-03T04:54:26.453Z"
     },
     {
       "slug": "braves",
@@ -518,13 +524,55 @@
       "source": "channel",
       "channelId": "UCNWnkblY5_kmf4OQ9l0LgnA",
       "via": "feed",
-      "updatedAt": "2026-12-02T04:21:44.272Z"
+      "updatedAt": "2026-12-03T04:54:24.190Z"
     },
     {
       "slug": "falcons",
       "name": "ATLANTA FALCONS",
       "handle": "@AtlantaFalcons",
       "videos": [
+        {
+          "id": "PUs7iFrz2SU",
+          "title": "Atlanta Falcons players speak to the media following practice | Press Conference",
+          "published": "2026-12-02T21:57:04+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "ImTpHkrGdGg",
+          "title": "Bijan asked a third-grade student from Atlanta, Rylee, to design his cleats this year 🥹 #bijan #nfl",
+          "published": "2026-12-02T21:30:14+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "sl_2FgbRt9Y",
+          "title": "QB Michael Penix Jr. Week 13 Media Availability | Wednesday, December 2nd | Press Conference",
+          "published": "2026-12-02T20:34:39+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "rwU0A1tUYYk",
+          "title": "“I might look at these every time I come on the sideline” 🥹 #atlantafalcons #kylepitts #cleats #nfl",
+          "published": "2026-12-02T19:30:29+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "Q_eTdBo1nsA",
+          "title": "Kyle Pitts Sr. honors Rondale Moore, his friend and former teammate, for My Cause My Cleats",
+          "published": "2026-12-02T18:00:33+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "W4ojuhwpX8o",
+          "title": "Head Coach Kevin Stefanski speaks on Week 13 Lions matchup | Wednesday, Dec. 2nd | Press Conference",
+          "published": "2026-12-02T13:55:11+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "JwYf7p_m6Xg",
+          "title": "Harold Perkins Jr. cleats for My Cause My Cleats are FIRE 🔥🔥🔥 #nfl #atlantafalcons",
+          "published": "2026-12-02T13:02:22+00:00",
+          "channel": "Atlanta Falcons"
+        },
         {
           "id": "lopzLfeFG4I",
           "title": "Gervon Dexter Sr. is Mic'd Up vs. the Minnesota Vikings | Atlanta Falcons",
@@ -572,60 +620,42 @@
           "title": "Bijan Robinson to the end zone #nfl #atlantafalcons #highlights #touchdown",
           "published": "2026-11-30T16:00:30+00:00",
           "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "-0OIIXxuEos",
-          "title": "Week 12: Atlanta Falcons at Minnesota Vikings | Atlanta Falcons Game Day Update",
-          "published": "2026-11-30T04:55:31+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "QffgJ7hUQdA",
-          "title": "Atlanta Falcons players speak to the media following matchup vs Minnesota Vikings | Press Conference",
-          "published": "2026-11-29T23:50:25+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "nY6CQGGhADw",
-          "title": "Coach Kevin Stefanski reflects on Atlanta Falcons matchup vs Minnesota Vikings | Press Conference",
-          "published": "2026-11-29T23:10:52+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "BpG9K7SxVDM",
-          "title": "Quarterback Michael Penix Jr. on Atlanta Falcons vs Minnesota Vikings | Press Conference",
-          "published": "2026-11-29T21:47:18+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "RM1TQIKhKKw",
-          "title": "Bijan Robinson & Kirk Cousins link up after the game FOX | NFL+ #nfl #atlantafalcons",
-          "published": "2026-11-29T21:27:30+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "LdciiIwP20k",
-          "title": "Jammie understood the assignment FOX | NFL+ #nfl #atlanta #falcons #celebration",
-          "published": "2026-11-29T20:17:29+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "ebpZt3defTU",
-          "title": "What an interception by Jammie Robinson 😳 FOX | NFL+ #nfl #atlantafalcons",
-          "published": "2026-11-29T20:11:14+00:00",
-          "channel": "Atlanta Falcons"
         }
       ],
       "source": "channel",
       "channelId": "UCzjCfV3LHyarKbdb-2ScGZg",
       "via": "feed",
-      "updatedAt": "2026-12-02T04:21:44.282Z"
+      "updatedAt": "2026-12-03T04:54:24.516Z"
     },
     {
       "slug": "hawks",
       "name": "ATLANTA HAWKS",
       "handle": "@ATLHawks",
       "videos": [
+        {
+          "id": "XISh29txjDY",
+          "title": "Hawks vs. Pacers Postgame Press Conference: Dyson Daniels",
+          "published": "2026-12-03T04:39:47+00:00",
+          "channel": "Atlanta Hawks"
+        },
+        {
+          "id": "K-XZioKg_4U",
+          "title": "Hawks vs. Pacers Postgame Press Conference: Corey Kispert",
+          "published": "2026-12-03T04:37:59+00:00",
+          "channel": "Atlanta Hawks"
+        },
+        {
+          "id": "yqqby5aqZWw",
+          "title": "Hawks vs. Pacers Postgame Press Conference: Head Coach Quin Snyder",
+          "published": "2026-12-03T04:37:14+00:00",
+          "channel": "Atlanta Hawks"
+        },
+        {
+          "id": "qugKNehmppE",
+          "title": "UNHINGED game of Simon Says 🫨 #nba #hawks #simonsays",
+          "published": "2026-12-02T23:30:02+00:00",
+          "channel": "Atlanta Hawks"
+        },
         {
           "id": "q_f3zVm7d_w",
           "title": "Jalen Johnson puts up 29 points, 9 rebounds, 7 assists for Hawks at Heat",
@@ -691,36 +721,12 @@
           "title": "Big Jalen Johnson double-double powers Hawks to Win over Celtics, top spot in NBA Cup Group C",
           "published": "2026-11-28T04:17:31+00:00",
           "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "z_0KmNEOaHU",
-          "title": "HAWWWWWKS WIN! #nba #hawks #winningstreak #hawkswin",
-          "published": "2026-11-28T03:52:13+00:00",
-          "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "IyIwrUlL0b4",
-          "title": "Hawks vs. Celtics Press Conference: Head Coach Quin Snyder",
-          "published": "2026-11-28T03:49:17+00:00",
-          "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "CYOJiWadSJ8",
-          "title": "Atlanta Hawks Best Defensive Plays This Year",
-          "published": "2026-11-24T20:16:46+00:00",
-          "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "CS3FlGY1-Aw",
-          "title": "Hawks vs. Pistons Postgame Press Conference: Corey Kispert",
-          "published": "2026-11-23T00:07:21+00:00",
-          "channel": "Atlanta Hawks"
         }
       ],
       "source": "channel",
       "channelId": "UCpfcwELvR1wtcRJ0UxNXHYw",
       "via": "feed",
-      "updatedAt": "2026-12-02T04:21:44.290Z"
+      "updatedAt": "2026-12-03T04:54:24.695Z"
     },
     {
       "slug": "united",
@@ -821,7 +827,7 @@
       "source": "channel",
       "channelId": "UC8fg8L4X7qpQdHJgxpM4qxw",
       "via": "feed",
-      "updatedAt": "2026-12-02T04:21:44.574Z"
+      "updatedAt": "2026-12-03T04:54:25.113Z"
     }
   ]
 }
