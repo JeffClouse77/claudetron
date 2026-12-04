@@ -1,115 +1,10 @@
 {
-  "updatedAt": "2026-12-03T04:54:26.454Z",
+  "updatedAt": "2026-12-04T05:54:20.537Z",
   "stations": [
     {
       "slug": "claude",
       "name": "CLAUDE AI",
       "videos": [
-        {
-          "id": "puE__MYnxhc",
-          "title": "[Complete Guide] Why We Must Use Claude Code: Differences from ChatGPT/Gemini, the True Nature of...",
-          "published": "2026-12-02T22:54:21.624Z",
-          "channel": "チャエン【AI研究所】〜仕事で使える最新のAI情報を発信〜 Byデジライズ",
-          "ageText": "6h ago"
-        },
-        {
-          "id": "Rehz8Qdwqpc",
-          "title": "Claude Just Got an Massive Update Nobody Saw Coming (Here Is How To Use It)",
-          "published": "2026-12-02T15:54:20.959Z",
-          "channel": "Vaibhav Sisinty",
-          "ageText": "13h ago"
-        },
-        {
-          "id": "fQwPfXBT-CI",
-          "title": "Google & NVIDIA AI Now Run Claude Code for FREE",
-          "published": "2026-12-02T04:54:21.624Z",
-          "channel": "Maitis",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "VsIM11iPErQ",
-          "title": "Stop Prompting. Build Design Agents in Claude Code Instead",
-          "published": "2026-12-02T04:54:21.624Z",
-          "channel": "UI Collective",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "HLVSZke7bSw",
-          "title": "Claude Code, AI, and GameDev Job Concerns (Also a Devlog)",
-          "published": "2026-12-02T04:54:21.624Z",
-          "channel": "Mythmatic",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "qn_xmYw7GYA",
-          "title": "Anthropic cracks 'unbreakable' encryption with Claude AI | 7NEWS",
-          "published": "2026-12-02T04:54:20.959Z",
-          "channel": "7NEWS Australia",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "R0WsA5xAHag",
-          "title": "Claude + Blender MCP Is INSANE... Full Tutorial",
-          "published": "2026-12-02T04:54:20.959Z",
-          "channel": "Ignace Aleya",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "jIFZdcvWXNk",
-          "title": "How to Make a Viral Roblox Throw Game with Claude AI (Step by Step)",
-          "published": "2026-12-02T04:54:20.959Z",
-          "channel": "Yxii",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "Pog1pxKWt0k",
-          "title": "Build Your FIRST AI Agent Team With Claude Skills. (10 Minutes).",
-          "published": "2026-12-02T04:54:20.959Z",
-          "channel": "Tristen O'Brien",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "I2uKGtp57r8",
-          "title": "How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)",
-          "published": "2026-12-01T04:54:21.624Z",
-          "channel": "Cole Medin",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "G4lq_E3CFLM",
-          "title": "20 Mind-Blowing Ways to Use Claude Code in Real Life",
-          "published": "2026-12-01T04:54:20.959Z",
-          "channel": "AI Master",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "rRiKf9xgEVc",
-          "title": "How to Make a Viral Roblox +1 Game Using Claude AI (Step by Step)",
-          "published": "2026-12-01T04:54:20.959Z",
-          "channel": "Yxii",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "41FFWcHg_-A",
-          "title": "Master 90% of Claude in Just 30 Mins | Claude Masterclass for Beginners ✅",
-          "published": "2026-12-01T04:54:20.959Z",
-          "channel": "Last moment tuitions",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "7fQU-3e7zh0",
-          "title": "The Most Valuable Claude Code Training You'll Ever Watch",
-          "published": "2026-11-30T04:54:21.624Z",
-          "channel": "Duncan Rogoff | Learn Claude Code",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "eaS2dMuvSJ8",
-          "title": "強到離譜！花16分鐘用Claude Code打造你的第一個AI Agent領先99%的人！一行程式碼都不用寫，從入門到進階到核心技巧一次掌握！",
-          "published": "2026-11-30T04:54:21.624Z",
-          "channel": "孔老師AI研習社",
-          "ageText": "3d ago"
-        },
         {
           "id": "sof3vW4mHTs",
           "title": "The making of Anthropic",
@@ -139,14 +34,79 @@
           "title": "Introducing Claude Fable 5.1",
           "published": "2026-09-01T18:02:31+00:00",
           "channel": "Anthropic"
+        },
+        {
+          "id": "UxJZrCFzTHY",
+          "title": "Model Hardware Standard: AI operating physical equipment",
+          "published": "2026-08-28T00:40:16+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "djVUCj5i4sw",
+          "title": "We're building a way for AI models to connect to any device and run real experiments.",
+          "published": "2026-08-27T19:42:35+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "P1zBiAQU1IA",
+          "title": "AI models can now help run physical science experiments",
+          "published": "2026-08-27T17:54:32+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "iF5IWjOWcA4",
+          "title": "How Icelanders are thinking about AI",
+          "published": "2026-08-10T14:30:52+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "rKV5JcALQoQ",
+          "title": "The different levels of how Claude thinks",
+          "published": "2026-07-06T16:59:51+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "Y9Wz2PV404E",
+          "title": "Introducing Claude Fable 5",
+          "published": "2026-06-09T17:00:05+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "j2knrqAzYVY",
+          "title": "Translating Claude’s thoughts into language",
+          "published": "2026-05-07T17:01:21+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "INGOC6-LLv0",
+          "title": "An initiative to secure the world's software | Project Glasswing",
+          "published": "2026-04-07T18:03:51+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "D4XTefP3Lsc",
+          "title": "When AIs act emotional",
+          "published": "2026-04-02T16:06:59+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "dPn3GBI8lII",
+          "title": "Introducing Claude Opus 4.6",
+          "published": "2026-02-05T17:45:22+00:00",
+          "channel": "Anthropic"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-03T04:54:22.208Z"
+      "sourceErrors": [
+        "\"Claude AI\": fetch failed",
+        "\"Claude Code\": fetch failed"
+      ],
+      "updatedAt": "2026-12-04T05:53:59.408Z"
     },
     {
       "slug": "ai-news",
       "name": "AI NEWS",
+      "source": "blend",
       "videos": [
         {
           "id": "SLTEnAZIytM",
@@ -289,13 +249,55 @@
           "ageText": "2d ago"
         }
       ],
-      "source": "blend",
-      "updatedAt": "2026-12-03T04:54:24.044Z"
+      "updatedAt": "2026-12-03T04:54:24.044Z",
+      "error": "\"AI news\": fetch failed; \"artificial intelligence news this week\": fetch failed; \"new AI model release\": fetch failed"
     },
     {
       "slug": "atl-sports",
       "name": "ATLANTA SPORTS",
       "videos": [
+        {
+          "id": "fZFOS9IEPso",
+          "title": "FALCONS FACE THE DETROIT LIONS FOR WEEK 13 IN MERCEDES BENZ STADIUM | RISE UP TONIGHT",
+          "published": "2026-12-04T05:01:17+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "s9Wl7EoaozY",
+          "title": "Seeing which of our players will win the egg cup challenge 😱 #nfl #atlantafalcons",
+          "published": "2026-12-03T23:00:01+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "czbrnFxSVzQ",
+          "title": "Week 13: Atlanta Falcons vs. Detroit Lions | Atlanta Falcons Pregame Show",
+          "published": "2026-12-03T21:59:10+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "-GigNDk0gIk",
+          "title": "Vic Beasley was on another level in 2016 🔥 NFL+ #nfl #highlights #beasley",
+          "published": "2026-12-03T21:37:55+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "N_Kc7oh-ksY",
+          "title": "Spotify wrapped could be one of the best days of the year #falcons #nfl #spotify #wrapped",
+          "published": "2026-12-03T21:11:56+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "KZ2K3NAd-dc",
+          "title": "Tommy Rees, Jeff Ulbrich, & Craig Aukerman on Atlanta Falcons vs Detroit Lions | Press Conference",
+          "published": "2026-12-03T19:44:13+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "bXAf8_iIqTA",
+          "title": "Jalen Johnson leads all scorers with 26 points for Hawks vs. Pacers",
+          "published": "2026-12-03T05:49:43+00:00",
+          "channel": "Atlanta Hawks"
+        },
         {
           "id": "XISh29txjDY",
           "title": "Hawks vs. Pacers Postgame Press Conference: Dyson Daniels",
@@ -315,75 +317,10 @@
           "channel": "Atlanta Hawks"
         },
         {
-          "id": "dV4pCsIzT7I",
-          "title": "Justin Herbert to the Falcons: The Answer or Overrated? #atlantafalcons",
-          "published": "2026-12-02T23:54:25.113Z",
-          "channel": "The Water Boyz Show",
-          "ageText": "5h ago"
-        },
-        {
           "id": "qugKNehmppE",
           "title": "UNHINGED game of Simon Says 🫨 #nba #hawks #simonsays",
           "published": "2026-12-02T23:30:02+00:00",
           "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "PUs7iFrz2SU",
-          "title": "Atlanta Falcons players speak to the media following practice | Press Conference",
-          "published": "2026-12-02T21:57:04+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "ImTpHkrGdGg",
-          "title": "Bijan asked a third-grade student from Atlanta, Rylee, to design his cleats this year 🥹 #bijan #nfl",
-          "published": "2026-12-02T21:30:14+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "sl_2FgbRt9Y",
-          "title": "QB Michael Penix Jr. Week 13 Media Availability | Wednesday, December 2nd | Press Conference",
-          "published": "2026-12-02T20:34:39+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "Xh_5yanPrcU",
-          "title": "Atlanta Falcons Made A BUNCH Of Roster Moves | Falcons News",
-          "published": "2026-12-02T19:54:25.113Z",
-          "channel": "Falcons Today by Chat Sports",
-          "ageText": "9h ago"
-        },
-        {
-          "id": "rwU0A1tUYYk",
-          "title": "“I might look at these every time I come on the sideline” 🥹 #atlantafalcons #kylepitts #cleats #nfl",
-          "published": "2026-12-02T19:30:29+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "Q_eTdBo1nsA",
-          "title": "Kyle Pitts Sr. honors Rondale Moore, his friend and former teammate, for My Cause My Cleats",
-          "published": "2026-12-02T18:00:33+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "X-YT1vyIAeU",
-          "title": "This Happened a lot FASTER Than Anybody Thought... | Atlanta Falcons News",
-          "published": "2026-12-02T13:54:25.113Z",
-          "channel": "Falcons Digest",
-          "ageText": "15h ago"
-        },
-        {
-          "id": "8bhOe-WCJ78",
-          "title": "The REAL REASON The Falcons Signed Daniel Jones | Atlanta Falcons Rumors",
-          "published": "2026-12-02T04:54:25.113Z",
-          "channel": "Falcons Today by Chat Sports",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "MVkhJQb7E00",
-          "title": "Should the Atlanta Falcons bench Michael Penix Jr. for Daniel Jones?",
-          "published": "2026-12-02T04:54:25.113Z",
-          "channel": "92.9 The Game",
-          "ageText": "1d ago"
         },
         {
           "id": "q_f3zVm7d_w",
@@ -420,10 +357,31 @@
           "title": "LIVE | Atlanta United Academy vs Orlando City Academy",
           "published": "2026-11-21T19:21:15+00:00",
           "channel": "Atlanta United FC"
+        },
+        {
+          "id": "hvqYfYGTycI",
+          "title": "ATL UTD U-18s Three-Piece Victory over Nashville SC U-18s: Match Highlights",
+          "published": "2026-11-19T19:12:34+00:00",
+          "channel": "Atlanta United FC"
+        },
+        {
+          "id": "DmpSlFfM3C4",
+          "title": "Atlanta United U-16s Highlights: 2-0 Victory Over Nashville SC U-16s",
+          "published": "2026-11-19T18:57:30+00:00",
+          "channel": "Atlanta United FC"
+        },
+        {
+          "id": "AfIBAG97hnE",
+          "title": "LIVE | End of Season Press Conference with Mauricio Culebro and Chris Henderson",
+          "published": "2026-11-17T18:12:15+00:00",
+          "channel": "Atlanta United FC"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-03T04:54:26.453Z"
+      "sourceErrors": [
+        "\"Atlanta sports news\": fetch failed"
+      ],
+      "updatedAt": "2026-12-04T05:54:20.537Z"
     },
     {
       "slug": "braves",
@@ -524,13 +482,61 @@
       "source": "channel",
       "channelId": "UCNWnkblY5_kmf4OQ9l0LgnA",
       "via": "feed",
-      "updatedAt": "2026-12-03T04:54:24.190Z"
+      "updatedAt": "2026-12-04T05:54:14.935Z"
     },
     {
       "slug": "falcons",
       "name": "ATLANTA FALCONS",
       "handle": "@AtlantaFalcons",
       "videos": [
+        {
+          "id": "fZFOS9IEPso",
+          "title": "FALCONS FACE THE DETROIT LIONS FOR WEEK 13 IN MERCEDES BENZ STADIUM | RISE UP TONIGHT",
+          "published": "2026-12-04T05:01:17+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "s9Wl7EoaozY",
+          "title": "Seeing which of our players will win the egg cup challenge 😱 #nfl #atlantafalcons",
+          "published": "2026-12-03T23:00:01+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "czbrnFxSVzQ",
+          "title": "Week 13: Atlanta Falcons vs. Detroit Lions | Atlanta Falcons Pregame Show",
+          "published": "2026-12-03T21:59:10+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "-GigNDk0gIk",
+          "title": "Vic Beasley was on another level in 2016 🔥 NFL+ #nfl #highlights #beasley",
+          "published": "2026-12-03T21:37:55+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "N_Kc7oh-ksY",
+          "title": "Spotify wrapped could be one of the best days of the year #falcons #nfl #spotify #wrapped",
+          "published": "2026-12-03T21:11:56+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "KZ2K3NAd-dc",
+          "title": "Tommy Rees, Jeff Ulbrich, & Craig Aukerman on Atlanta Falcons vs Detroit Lions | Press Conference",
+          "published": "2026-12-03T19:44:13+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "GH0g7VEodeQ",
+          "title": "How Bijan Robinson and Jahmyr Gibbs make defenders miss 👀 NFL+ #nfl #highlights",
+          "published": "2026-12-03T18:21:21+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "W4ojuhwpX8o",
+          "title": "Head Coach Kevin Stefanski speaks on Week 13 Lions matchup | Wednesday, Dec. 2nd | Press Conference",
+          "published": "2026-12-03T05:18:54+00:00",
+          "channel": "Atlanta Falcons"
+        },
         {
           "id": "PUs7iFrz2SU",
           "title": "Atlanta Falcons players speak to the media following practice | Press Conference",
@@ -562,12 +568,6 @@
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "W4ojuhwpX8o",
-          "title": "Head Coach Kevin Stefanski speaks on Week 13 Lions matchup | Wednesday, Dec. 2nd | Press Conference",
-          "published": "2026-12-02T13:55:11+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
           "id": "JwYf7p_m6Xg",
           "title": "Harold Perkins Jr. cleats for My Cause My Cleats are FIRE 🔥🔥🔥 #nfl #atlantafalcons",
           "published": "2026-12-02T13:02:22+00:00",
@@ -578,60 +578,24 @@
           "title": "Gervon Dexter Sr. is Mic'd Up vs. the Minnesota Vikings | Atlanta Falcons",
           "published": "2026-12-02T00:00:19+00:00",
           "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "RVJfzPieJ10",
-          "title": "What makes Bijan Robinson & Jahmyr Gibbs two of the top Running Backs in the NFL? | Film Review",
-          "published": "2026-12-01T22:00:26+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "mvSd9cDhL5k",
-          "title": "Falcons vs Lions Preview: Superstar running backs set for Sunday Showdown | Falcons Audible Podcast",
-          "published": "2026-12-01T20:00:07+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "AHgt2iw72eI",
-          "title": "Jammie Robinson made his mom proud on Sunday 🥹 #nfl #highlights #atlanta",
-          "published": "2026-12-01T18:00:15+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "f89Ip9EndXE",
-          "title": "Atlanta Falcons A.J. Terrell Jr. & Jake Matthews reflect on Falcons' Week 12 loss to the Vikings",
-          "published": "2026-11-30T19:40:58+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "GP7SmIGSqDE",
-          "title": "Head Coach Kevin Stefanski Week 13 Media Availability | Monday, November 30th | Press Conference",
-          "published": "2026-11-30T18:21:12+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "ISBs7Hb5tuw",
-          "title": "First career INT for Jammie Robinson #nfl #highlights #atlantafalcons #football",
-          "published": "2026-11-30T18:00:07+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "wEV_1K9HjP4",
-          "title": "Bijan Robinson to the end zone #nfl #atlantafalcons #highlights #touchdown",
-          "published": "2026-11-30T16:00:30+00:00",
-          "channel": "Atlanta Falcons"
         }
       ],
       "source": "channel",
       "channelId": "UCzjCfV3LHyarKbdb-2ScGZg",
       "via": "feed",
-      "updatedAt": "2026-12-03T04:54:24.516Z"
+      "updatedAt": "2026-12-04T05:54:15.061Z"
     },
     {
       "slug": "hawks",
       "name": "ATLANTA HAWKS",
       "handle": "@ATLHawks",
       "videos": [
+        {
+          "id": "bXAf8_iIqTA",
+          "title": "Jalen Johnson leads all scorers with 26 points for Hawks vs. Pacers",
+          "published": "2026-12-03T05:49:43+00:00",
+          "channel": "Atlanta Hawks"
+        },
         {
           "id": "XISh29txjDY",
           "title": "Hawks vs. Pacers Postgame Press Conference: Dyson Daniels",
@@ -715,18 +679,12 @@
           "title": "Thankful for the guys 🫶 #nba #hawks #jalenjohnson #thanksgiving #thankful",
           "published": "2026-11-28T04:35:40+00:00",
           "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "ghEWlfDOxTs",
-          "title": "Big Jalen Johnson double-double powers Hawks to Win over Celtics, top spot in NBA Cup Group C",
-          "published": "2026-11-28T04:17:31+00:00",
-          "channel": "Atlanta Hawks"
         }
       ],
       "source": "channel",
       "channelId": "UCpfcwELvR1wtcRJ0UxNXHYw",
       "via": "feed",
-      "updatedAt": "2026-12-03T04:54:24.695Z"
+      "updatedAt": "2026-12-04T05:54:15.385Z"
     },
     {
       "slug": "united",
@@ -827,7 +785,7 @@
       "source": "channel",
       "channelId": "UC8fg8L4X7qpQdHJgxpM4qxw",
       "via": "feed",
-      "updatedAt": "2026-12-03T04:54:25.113Z"
+      "updatedAt": "2026-12-04T05:54:15.577Z"
     }
   ]
 }
