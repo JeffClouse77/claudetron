@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:59:13.475Z",
+  "updatedAt": "2026-12-17T05:44:07.533Z",
   "stations": [
     {
       "slug": "claude",
@@ -8,23 +8,37 @@
         {
           "id": "6a_1vLkNc7g",
           "title": "Claude Code Makes Beats Now: Vibe Sampling with AI (No DAW)",
-          "published": "2026-12-16T16:59:09.317Z",
+          "published": "2026-12-16T16:44:02.548Z",
           "channel": "Nobody & The Computer",
-          "ageText": "7h ago"
+          "ageText": "13h ago"
         },
         {
           "id": "6kljQbJlHM0",
-          "title": "AI CEO SAYS THEY DON'T UNDERSTAND IT ANYMORE",
-          "published": "2026-12-16T16:59:08.712Z",
+          "title": "CLAUDE AI CEO SAYS THEY DON'T UNDERSTAND IT ANYMORE",
+          "published": "2026-12-16T16:44:01.920Z",
           "channel": "HasanAbi",
-          "ageText": "7h ago"
+          "ageText": "13h ago"
+        },
+        {
+          "id": "GOfzciFuyzE",
+          "title": "I Built My Own Higgsfield with Claude Code (Open Source)",
+          "published": "2026-12-16T15:44:02.548Z",
+          "channel": "Code With Antonio",
+          "ageText": "14h ago"
+        },
+        {
+          "id": "LQX_jlc-IbA",
+          "title": "The New Era of Home Assistant | Claude Code + AI",
+          "published": "2026-12-16T15:44:02.548Z",
+          "channel": "Teach Me Smart Life",
+          "ageText": "14h ago"
         },
         {
           "id": "ZTUatFClpaI",
           "title": "Claude AI + FindNuro MCP 🚀 Amazon Product Research & AI Dropshipping Tutorial!",
-          "published": "2026-12-16T15:59:08.712Z",
+          "published": "2026-12-16T15:44:01.920Z",
           "channel": "Shahid Anwar",
-          "ageText": "8h ago"
+          "ageText": "14h ago"
         },
         {
           "id": "1I5ty4lQl2c",
@@ -33,87 +47,80 @@
           "channel": "Anthropic"
         },
         {
-          "id": "GOfzciFuyzE",
-          "title": "I Built My Own Higgsfield with Claude Code (Open Source)",
-          "published": "2026-12-16T14:59:09.317Z",
-          "channel": "Code With Antonio",
-          "ageText": "9h ago"
-        },
-        {
-          "id": "LQX_jlc-IbA",
-          "title": "The New Era of Home Assistant | Claude Code + AI",
-          "published": "2026-12-16T14:59:08.712Z",
-          "channel": "Teach Me Smart Life",
-          "ageText": "9h ago"
-        },
-        {
-          "id": "d-RtBbS3MQ0",
-          "title": "Is Embedded Engineering Doomed? I Ran a Scooter Motor With Claude’s Code",
-          "published": "2026-12-16T13:59:09.317Z",
-          "channel": "Inside Embedded | Polezero",
-          "ageText": "10h ago"
-        },
-        {
-          "id": "eAx5HsY6hDU",
-          "title": "I Made a Roblox Game Using Claude AI From Scratch Without Knowing How to Code",
-          "published": "2026-12-16T12:59:08.712Z",
-          "channel": "Yxii",
-          "ageText": "11h ago"
+          "id": "ZI-ptTg3tDE",
+          "title": "Claude Code's Product Lead just open-sourced his Factory setup!",
+          "published": "2026-12-16T11:44:02.548Z",
+          "channel": "AICodeKing",
+          "ageText": "18h ago"
         },
         {
           "id": "UEKm-iWfsUU",
           "title": "Anthropic Just Changed How You Should Use Claude Code",
-          "published": "2026-12-16T11:59:09.317Z",
+          "published": "2026-12-16T11:44:02.548Z",
           "channel": "Love Babbar",
-          "ageText": "12h ago"
-        },
-        {
-          "id": "ZI-ptTg3tDE",
-          "title": "Claude Code's Product Lead just open-sourced his Factory setup!",
-          "published": "2026-12-16T10:59:09.317Z",
-          "channel": "AICodeKing",
-          "ageText": "13h ago"
+          "ageText": "18h ago"
         },
         {
           "id": "p_pHo5fP3_0",
           "title": "Claude Fable 5.5 HUGE LEAK, Kimi K3.5, New Gemini Incoming, OpenAI's Breakthrough & Lyria 4! AI NEWS",
-          "published": "2026-12-16T07:59:08.712Z",
+          "published": "2026-12-16T07:44:01.920Z",
           "channel": "WorldofAI",
-          "ageText": "16h ago"
+          "ageText": "22h ago"
         },
         {
           "id": "rjI-Xieb9v8",
           "title": "Hill climbing with Claude Code",
-          "published": "2026-12-15T23:59:09.317Z",
+          "published": "2026-12-16T05:44:02.548Z",
           "channel": "Claude",
           "ageText": "1d ago"
         },
         {
-          "id": "T9AfXBmdwYk",
-          "title": "How I'll Make $1,000,000 on YouTube in 2027 Using FREE Claude AI — Copy Me",
-          "published": "2026-12-15T23:59:08.712Z",
-          "channel": "E'Calm",
+          "id": "rhnN-UX8SOc",
+          "title": "Claude Just Gave Everyone Their Own Jarvis (Master It In 7 Minutes)",
+          "published": "2026-12-16T05:44:02.548Z",
+          "channel": "Chase AI",
           "ageText": "1d ago"
         },
         {
           "id": "4LBKdy-tUbg",
           "title": "The No-BS Guide to AI Videos With Claude (it's SIMPLE!)",
-          "published": "2026-12-15T23:59:08.712Z",
+          "published": "2026-12-16T05:44:01.920Z",
           "channel": "Parker Prompts",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "T9AfXBmdwYk",
+          "title": "How I'll Make $1,000,000 on YouTube in 2027 Using FREE Claude AI — Copy Me",
+          "published": "2026-12-16T05:44:01.920Z",
+          "channel": "E'Calm",
           "ageText": "1d ago"
         },
         {
           "id": "q-0Oj4ZWKGQ",
           "title": "6 Easiest Ways to Make Money With Claude AI in 2027 (Start With $0)",
-          "published": "2026-12-15T23:59:08.712Z",
+          "published": "2026-12-16T05:44:01.920Z",
           "channel": "Patrick Dang",
           "ageText": "1d ago"
         },
         {
           "id": "-tu8LOhwJQI",
           "title": "12 INSANE Claude Code Use Cases For 2027",
-          "published": "2026-12-14T23:59:09.317Z",
+          "published": "2026-12-15T05:44:02.548Z",
           "channel": "Christian Peverelli",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "mMGeqz0qcWo",
+          "title": "This Is the BEST FREE Claude Feature Ever Released (Duet and $500 Every Week)",
+          "published": "2026-12-15T05:44:01.920Z",
+          "channel": "Vaibhav Sisinty",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "_T-8fcJO9K8",
+          "title": "Introducing widgets on Android",
+          "published": "2026-12-15T05:44:01.920Z",
+          "channel": "Claude",
           "ageText": "2d ago"
         },
         {
@@ -133,16 +140,10 @@
           "title": "Inside Anthropic: Our new podcast",
           "published": "2026-12-11T14:41:51+00:00",
           "channel": "Anthropic"
-        },
-        {
-          "id": "sof3vW4mHTs",
-          "title": "The making of Anthropic",
-          "published": "2026-11-19T21:03:23+00:00",
-          "channel": "Anthropic"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-16T23:59:09.786Z"
+      "updatedAt": "2026-12-17T05:44:03.087Z"
     },
     {
       "slug": "ai-news",
@@ -151,151 +152,157 @@
         {
           "id": "WqJ-uihqgRM",
           "title": "4 states sue Anthropic, Google, other AI companies over ‘out-of-control’ models",
-          "published": "2026-12-16T21:59:10.617Z",
+          "published": "2026-12-16T21:44:03.087Z",
           "channel": "CNN",
-          "ageText": "2h ago"
+          "ageText": "8h ago"
         },
         {
           "id": "tfOF2y7zJbc",
           "title": "Fable 5.5 Leaked by Claude! GPT-6.3 Astra New Breakthrough Achievement",
-          "published": "2026-12-16T20:59:11.266Z",
+          "published": "2026-12-16T20:44:04.296Z",
           "channel": "AI That Works",
-          "ageText": "3h ago"
-        },
-        {
-          "id": "lsdITVmMIbI",
-          "title": "AI Cyberattack Fears Spark Urgent Warning to Prepare",
-          "published": "2026-12-16T20:59:09.786Z",
-          "channel": "CBN News",
-          "ageText": "3h ago"
+          "ageText": "9h ago"
         },
         {
           "id": "RsK_2eLVZH8",
           "title": "Open Source AI Just Got Scary Good",
-          "published": "2026-12-16T15:59:11.266Z",
+          "published": "2026-12-16T16:44:04.296Z",
           "channel": "Matthew Berman",
-          "ageText": "8h ago"
+          "ageText": "13h ago"
+        },
+        {
+          "id": "kkuTeRZ2VZs",
+          "title": "AI singularity has begun, says Anthropic co-founder. Is he right? | DW  News",
+          "published": "2026-12-16T15:44:03.087Z",
+          "channel": "DW News",
+          "ageText": "14h ago"
         },
         {
           "id": "YJRg0mnzS8k",
           "title": "AI Keeps Getting Better At Hacking. Amazon May Have Found A Fix.",
-          "published": "2026-12-16T15:59:09.786Z",
+          "published": "2026-12-16T15:44:03.087Z",
           "channel": "AI News & Strategy Daily | Nate B Jones",
-          "ageText": "8h ago"
+          "ageText": "14h ago"
         },
         {
           "id": "DQ9RLPdU9gA",
           "title": "Our sons trusted AI. Now they’re dead | BBC News",
-          "published": "2026-12-16T13:59:09.786Z",
+          "published": "2026-12-16T13:44:03.087Z",
           "channel": "BBC News",
-          "ageText": "10h ago"
-        },
-        {
-          "id": "RPdgsxDCpdU",
-          "title": "PM calls for national cabinet meeting on AI",
-          "published": "2026-12-16T09:59:09.786Z",
-          "channel": "SBS News",
-          "ageText": "14h ago"
+          "ageText": "16h ago"
         },
         {
           "id": "qcchIW7YfNQ",
           "title": "Concerning ChatGPT Update Allows AI To Piece Together Shredded Documents | 10 News",
-          "published": "2026-12-16T08:59:09.786Z",
+          "published": "2026-12-16T08:44:03.087Z",
           "channel": "10 News",
-          "ageText": "15h ago"
-        },
-        {
-          "id": "4ZZneVS66LI",
-          "title": "US scrambles to investigate AI-powered cyberattacks",
-          "published": "2026-12-16T04:59:09.786Z",
-          "channel": "CNN",
-          "ageText": "19h ago"
-        },
-        {
-          "id": "pFzJwXIfMDI",
-          "title": "Everything AI Insiders Expect In 2027... It Will SHOCK The World",
-          "published": "2026-12-16T00:59:09.786Z",
-          "channel": "AI Revolution",
-          "ageText": "23h ago"
-        },
-        {
-          "id": "JAd5tk1SPCE",
-          "title": "AI Will Never Be The Same After This.",
-          "published": "2026-12-15T23:59:11.266Z",
-          "channel": "In the Loop AI and Yahoo Finance",
-          "ageText": "1d ago"
+          "ageText": "21h ago"
         },
         {
           "id": "6pXrp2Kvqsw",
           "title": "How OpenAI Astra 6.3 Changes AI Building",
-          "published": "2026-12-15T23:59:10.617Z",
+          "published": "2026-12-16T05:44:03.737Z",
           "channel": "The AI Daily Brief: Artificial Intelligence News",
           "ageText": "1d ago"
         },
         {
-          "id": "gXl5jXTc4xk",
-          "title": "Trump’s G20 ‘bad optics’, new video of NYC subway attack & more | CNN Primetime Roundup",
-          "published": "2026-12-15T23:59:10.617Z",
+          "id": "9tCKF9Skrsk",
+          "title": "AI regulation push sets up showdown between Congress and White House | FOX 10 Phoenix",
+          "published": "2026-12-16T05:44:03.737Z",
+          "channel": "FOX 10 Phoenix",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "pFzJwXIfMDI",
+          "title": "Everything AI Insiders Expect In 2027... It Will SHOCK The World",
+          "published": "2026-12-16T05:44:03.087Z",
+          "channel": "AI Revolution",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "4ZZneVS66LI",
+          "title": "US scrambles to investigate AI-powered cyberattacks",
+          "published": "2026-12-16T05:44:03.087Z",
           "channel": "CNN",
           "ageText": "1d ago"
         },
         {
           "id": "6NFHWvhTNjk",
           "title": "'AI CATASTROPHE': World leader predicts DISASTER within six months",
-          "published": "2026-12-15T23:59:09.786Z",
+          "published": "2026-12-16T05:44:03.087Z",
           "channel": "Fox Business",
           "ageText": "1d ago"
         },
         {
           "id": "fpUuCtIBUW0",
           "title": "Gemini 4 Krypton Will Be HUGE! GPT-6.5 Astra LEAKED?! Claude Opus Next & DeepSeek V5! AI NEWS",
-          "published": "2026-12-14T23:59:11.266Z",
+          "published": "2026-12-15T05:44:04.296Z",
           "channel": "WorldofAI",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "PTuBIC_1tmc",
-          "title": "Meet Skydive in ChatGPT",
-          "published": "2026-12-14T23:59:11.266Z",
-          "channel": "OpenAI",
           "ageText": "2d ago"
         },
         {
           "id": "kQf7sUyjQ_o",
           "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
-          "published": "2026-12-14T23:59:11.266Z",
+          "published": "2026-12-15T05:44:04.296Z",
           "channel": "Fireship",
           "ageText": "2d ago"
         },
         {
           "id": "Mpf7LcgSCOQ",
           "title": "GPT-6.5 Astra Leaked by OpenAI: Big Breakthrough + Claude Model-7 Controversy",
-          "published": "2026-12-14T23:59:11.266Z",
+          "published": "2026-12-15T05:44:04.296Z",
           "channel": "AI That Works",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "H3OoUSSEFDs",
-          "title": "Ex-Anthropic worker warns of full AI RSI in 2027 if we don't slow down",
-          "published": "2026-12-14T23:59:10.617Z",
-          "channel": "CNN",
           "ageText": "2d ago"
         },
         {
           "id": "5jdXarX2ClY",
           "title": "Analysts react to Anthropic CEO's stunning admission about AI models",
-          "published": "2026-12-14T23:59:10.617Z",
+          "published": "2026-12-15T05:44:03.737Z",
           "channel": "CNN",
           "ageText": "2d ago"
+        },
+        {
+          "id": "9DKTU5wCFsY",
+          "title": "Microsoft president on AI safeguards: ‘We need to wake up before it’s too late’",
+          "published": "2026-12-15T05:44:03.737Z",
+          "channel": "NBC News",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "H3OoUSSEFDs",
+          "title": "Ex-Anthropic worker warns of full AI RSI in 2027 if we don't slow down",
+          "published": "2026-12-15T05:44:03.737Z",
+          "channel": "CNN",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "f4cuRQTNc0w",
+          "title": "OpenAI Astra 6.3 Is Now The Best AI Model!",
+          "published": "2026-12-14T05:44:04.296Z",
+          "channel": "Adrian Twarog",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "ykamGE8Eghg",
+          "title": "Anthropic Is WAY Further Ahead Than We Thought",
+          "published": "2026-12-14T05:44:04.296Z",
+          "channel": "Matthew Berman",
+          "ageText": "3d ago"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-16T23:59:11.888Z"
+      "updatedAt": "2026-12-17T05:44:04.935Z"
     },
     {
       "slug": "atl-sports",
       "name": "ATLANTA SPORTS",
       "videos": [
+        {
+          "id": "L6zGmLJZxy8",
+          "title": "Jahan Dotson & Brian Robinson Jr. share how Atlanta is improving during Week 15 | Press Conferences",
+          "published": "2026-12-17T00:30:18+00:00",
+          "channel": "Atlanta Falcons"
+        },
         {
           "id": "60hUqAbDhy4",
           "title": "🌟 Vote to send your Atlanta Hawks to the 2027 NBA All-Star Game 🌟",
@@ -305,9 +312,9 @@
         {
           "id": "BAF-DHpnGtM",
           "title": "Hawks linked to MAJOR Trade... This is BIG...",
-          "published": "2026-12-16T22:59:12.223Z",
+          "published": "2026-12-16T22:44:06.133Z",
           "channel": "ATL Sports Zone",
-          "ageText": "1h ago"
+          "ageText": "7h ago"
         },
         {
           "id": "iDPo7mu2biA",
@@ -322,6 +329,13 @@
           "channel": "Atlanta Falcons"
         },
         {
+          "id": "A4bb_4015s4",
+          "title": "Not Even Mike Tomlin Can Help The Atlanta Falcons If This Isn't Fixed",
+          "published": "2026-12-16T21:44:06.133Z",
+          "channel": "Uncut Atlanta Sports",
+          "ageText": "8h ago"
+        },
+        {
           "id": "F3fDlWMjud8",
           "title": "Head Coach Kevin Stefanski Week 15 Media Availability | Wednesday, December 16th | Press Conference",
           "published": "2026-12-16T21:04:53+00:00",
@@ -330,16 +344,16 @@
         {
           "id": "U6adr-oqwP8",
           "title": "Examining Shedeur Sanders' 'big day' against the Atlanta Falcons | Chris Simms Unbuttoned",
-          "published": "2026-12-16T20:59:12.223Z",
+          "published": "2026-12-16T20:44:06.133Z",
           "channel": "NFL on NBC",
-          "ageText": "3h ago"
+          "ageText": "9h ago"
         },
         {
           "id": "nQk8i4LfuGk",
           "title": "The UNCOMFORTABLE TRUTH About A.J. Terrell | Atlanta Falcons News For The Offseason",
-          "published": "2026-12-16T17:59:12.223Z",
+          "published": "2026-12-16T17:44:06.133Z",
           "channel": "Falcons Today by Chat Sports",
-          "ageText": "6h ago"
+          "ageText": "12h ago"
         },
         {
           "id": "-GRW3f_JVFg",
@@ -348,24 +362,11 @@
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "QuxOsyXU6f8",
-          "title": "Nikola Jokic to Atlanta Just Got a LOT More REALISTIC!",
-          "published": "2026-12-15T23:59:12.223Z",
-          "channel": "ATL Sports Zone",
-          "ageText": "1d ago"
-        },
-        {
           "id": "Q_u4ZazQs6M",
           "title": "The NFL is SCREWING the Falcons... | Atlanta Falcons News",
-          "published": "2026-12-15T23:59:12.223Z",
+          "published": "2026-12-16T05:44:06.133Z",
           "channel": "Falcons Digest",
           "ageText": "1d ago"
-        },
-        {
-          "id": "H0_DgDL3T8o",
-          "title": "Cameron Thomas is Mic'd Up versus the Browns in his Return to Cleveland | Atlanta Falcons",
-          "published": "2026-12-15T23:30:30+00:00",
-          "channel": "Atlanta Falcons"
         },
         {
           "id": "jDo7fqY7AxE",
@@ -392,24 +393,6 @@
           "channel": "Atlanta Hawks"
         },
         {
-          "id": "hNvWSwYOxY4",
-          "title": "Ready to rep the 🅰️",
-          "published": "2026-12-10T16:04:21+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "cNOxXTP6-Y8",
-          "title": "Back at the crib, ready to work 💪",
-          "published": "2026-12-09T16:00:35+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "f8VQQqdLJxs",
-          "title": "Best of The GUUUZAN Show 🧱 Catch up on Season 1 on our channel 🎧",
-          "published": "2026-12-05T21:00:37+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
           "id": "snUTxD2peQk",
           "title": "One-On-One With Evan Phillips",
           "published": "2026-12-01T02:45:57+00:00",
@@ -420,10 +403,31 @@
           "title": "Braves Country Convos Podcast | C.J. and Megan Nitkowski",
           "published": "2026-11-30T20:19:49+00:00",
           "channel": "Atlanta Braves"
+        },
+        {
+          "id": "g0xdrb3U04M",
+          "title": "Atlanta United U-16s Highlights: 2-2 Draw Against Orlando City U-16s",
+          "published": "2026-11-26T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "3w ago"
+        },
+        {
+          "id": "hvqYfYGTycI",
+          "title": "ATL UTD U-18s Three-Piece Victory over Nashville SC U-18s: Match Highlights",
+          "published": "2026-11-26T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "3w ago"
+        },
+        {
+          "id": "DmpSlFfM3C4",
+          "title": "Atlanta United U-16s Highlights: 2-0 Victory Over Nashville SC U-16s",
+          "published": "2026-11-26T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "3w ago"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-16T23:59:13.475Z"
+      "updatedAt": "2026-12-17T05:44:07.533Z"
     },
     {
       "slug": "braves",
@@ -524,13 +528,19 @@
       "source": "channel",
       "channelId": "UCNWnkblY5_kmf4OQ9l0LgnA",
       "via": "feed",
-      "updatedAt": "2026-12-16T23:59:11.956Z"
+      "updatedAt": "2026-12-17T05:44:05.051Z"
     },
     {
       "slug": "falcons",
       "name": "ATLANTA FALCONS",
       "handle": "@AtlantaFalcons",
       "videos": [
+        {
+          "id": "L6zGmLJZxy8",
+          "title": "Jahan Dotson & Brian Robinson Jr. share how Atlanta is improving during Week 15 | Press Conferences",
+          "published": "2026-12-17T00:30:18+00:00",
+          "channel": "Atlanta Falcons"
+        },
         {
           "id": "iDPo7mu2biA",
           "title": "Drake London dunks to bless your feed 🙌 #nfl #atlantafalcons",
@@ -614,18 +624,12 @@
           "title": "Make Lucia proud and vote Bijan for Pro Bowl 🤩✌️ #nfl #atlantafalcons",
           "published": "2026-12-13T15:31:30+00:00",
           "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "xFY10fKbQUg",
-          "title": "Shadowing challenge with our players 🤣 #nfl #atlantafalcons",
-          "published": "2026-12-13T15:30:04+00:00",
-          "channel": "Atlanta Falcons"
         }
       ],
       "source": "channel",
       "channelId": "UCzjCfV3LHyarKbdb-2ScGZg",
       "via": "feed",
-      "updatedAt": "2026-12-16T23:59:12.032Z"
+      "updatedAt": "2026-12-17T05:44:05.354Z"
     },
     {
       "slug": "hawks",
@@ -726,7 +730,7 @@
       "source": "channel",
       "channelId": "UCpfcwELvR1wtcRJ0UxNXHYw",
       "via": "feed",
-      "updatedAt": "2026-12-16T23:59:12.100Z"
+      "updatedAt": "2026-12-17T05:44:05.474Z"
     },
     {
       "slug": "united",
@@ -734,100 +738,150 @@
       "handle": "@AtlantaUnited",
       "videos": [
         {
-          "id": "hNvWSwYOxY4",
-          "title": "Ready to rep the 🅰️",
-          "published": "2026-12-10T16:04:21+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "cNOxXTP6-Y8",
-          "title": "Back at the crib, ready to work 💪",
-          "published": "2026-12-09T16:00:35+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "f8VQQqdLJxs",
-          "title": "Best of The GUUUZAN Show 🧱 Catch up on Season 1 on our channel 🎧",
-          "published": "2026-12-05T21:00:37+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "JpkZQkj1mIo",
-          "title": "We’re gonna HAVE to double it 🍻",
-          "published": "2026-11-26T17:59:47+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
           "id": "g0xdrb3U04M",
           "title": "Atlanta United U-16s Highlights: 2-2 Draw Against Orlando City U-16s",
-          "published": "2026-11-21T20:05:30+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "M7vmgxmMb_A",
-          "title": "LIVE | Atlanta United Academy vs Orlando City Academy",
-          "published": "2026-11-21T19:21:15+00:00",
-          "channel": "Atlanta United FC"
+          "published": "2026-11-26T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "3w ago"
         },
         {
           "id": "hvqYfYGTycI",
           "title": "ATL UTD U-18s Three-Piece Victory over Nashville SC U-18s: Match Highlights",
-          "published": "2026-11-19T19:12:34+00:00",
-          "channel": "Atlanta United FC"
+          "published": "2026-11-26T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "3w ago"
         },
         {
           "id": "DmpSlFfM3C4",
           "title": "Atlanta United U-16s Highlights: 2-0 Victory Over Nashville SC U-16s",
-          "published": "2026-11-19T18:57:30+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "AfIBAG97hnE",
-          "title": "LIVE | End of Season Press Conference with Mauricio Culebro and Chris Henderson",
-          "published": "2026-11-17T18:12:15+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "DMb1j00EGlU",
-          "title": "LIVE | Atlanta United Academy vs Nashville SC Academy",
-          "published": "2026-11-14T19:36:37+00:00",
-          "channel": "Atlanta United FC"
+          "published": "2026-11-26T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "3w ago"
         },
         {
           "id": "A_yBo8xJ24s",
           "title": "History Made | Atlanta United 2 Season Long Documentary",
-          "published": "2026-11-13T22:59:24+00:00",
-          "channel": "Atlanta United FC"
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
         },
         {
           "id": "BoMxHCjdrfk",
           "title": "S1 Ep31 | Atlanta Mayor Andre Dickens on World Cup, Atlanta Dream, & Future of ATL Youth Sports",
-          "published": "2026-11-11T13:00:28+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "MXhbdX1iuOk",
-          "title": "New Hire 🚨",
-          "published": "2026-11-05T20:28:07+00:00",
-          "channel": "Atlanta United FC"
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
         },
         {
           "id": "UCayL57xGAE",
           "title": "Week 34: Atlanta United Prematch Show | Atlanta United vs Red Bull New York",
-          "published": "2026-11-04T20:33:11+00:00",
-          "channel": "Atlanta United FC"
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
         },
         {
-          "id": "dByLnYyGDE4",
-          "title": "Consider his MLS account open ✅",
-          "published": "2026-11-04T15:19:53+00:00",
-          "channel": "Atlanta United FC"
+          "id": "lpvcDRfJGv0",
+          "title": "Through it all, we are UNITED ❤️ | Nonstop Access, Atlanta United vs. Toronto",
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "SPYZxJxJM5s",
+          "title": "MATCH HIGHLIGHTS  Atlanta United vs  Toronto FC",
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "Ro7YLFnTCt0",
+          "title": "Matt Knows Passion 🥹 | A heartfelt story of a beloved supporter",
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "p2yzp97W7aM",
+          "title": "Week 32: Atlanta United Prematch Show | Atlanta United vs Toronto FC",
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "P5g9xaPJNv0",
+          "title": "It’s 𝐬𝐡𝐨𝐫𝐭. Let’s make it 𝓼𝔀𝓮𝓮𝓽. | Our 2026 Sprint Season Schedule 🗓️",
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "gR-esyjftbw",
+          "title": "S1 Ep30 | Andraya Carter: DREAMS Come True!!!",
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "E-fc3vXLe2Q",
+          "title": "Honoring the changemakers in our community 🛠️",
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "GV_hdqBx_as",
+          "title": "HIGHLIGHTS | Atlanta United vs  Chicago Fire FC",
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "2eCU7wp59A0",
+          "title": "MATCH HIGHLIGHTS | Atlanta United Unified vs Chicago Fire Unified | October 24, 2026",
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "EDvzO0AdS0o",
+          "title": "Week 31: Atlanta United Prematch Show | Atlanta United vs Chicago Fire",
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "CKjNwel4Ga0",
+          "title": "MATCH HIGHLIGHTS | Atlanta United vs  Inter Miami CF",
+          "published": "2026-11-17T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "VrJqhRDEi0o",
+          "title": "ATLANTA UNITED vs. INTER MIAMI CF (9/05/2026)",
+          "published": "2026-10-18T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "2mo ago"
+        },
+        {
+          "id": "zFyJcnXboPg",
+          "title": "DID IT ON A COLD NIGHT UP NORTH 🇨🇦 | Nonstop Access, CF Montréal vs. Atlanta United FC",
+          "published": "2026-10-18T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "2mo ago"
+        },
+        {
+          "id": "ZS2CI75-sKs",
+          "title": "Week 29: Atlanta United Prematch Show | Atlanta United vs Inter Miami CF",
+          "published": "2026-10-18T05:44:06.127Z",
+          "channel": "Atlanta United FC",
+          "ageText": "2mo ago"
         }
       ],
       "source": "channel",
       "channelId": "UC8fg8L4X7qpQdHJgxpM4qxw",
-      "via": "feed",
-      "updatedAt": "2026-12-16T23:59:12.223Z"
+      "via": "videos tab",
+      "updatedAt": "2026-12-17T05:44:06.132Z"
     }
   ]
 }
