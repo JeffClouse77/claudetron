@@ -1,427 +1,449 @@
 {
-  "updatedAt": "2026-12-20T01:52:28.282Z",
+  "updatedAt": "2026-12-20T07:59:57.244Z",
   "stations": [
     {
       "slug": "claude",
       "name": "CLAUDE AI",
       "videos": [
         {
+          "id": "6I2CJ1GBeLg",
+          "title": "Claude Code Is INSANE When You Set It Up Right",
+          "published": "2026-12-19T21:59:52.829Z",
+          "channel": "Brooke Wright - AI Strategist + Educator",
+          "ageText": "10h ago"
+        },
+        {
+          "id": "A7DCx2ZTEWg",
+          "title": "Anthropic Just Released A New Playbook For Using Claude Code",
+          "published": "2026-12-19T15:59:52.829Z",
+          "channel": "AI LABS",
+          "ageText": "16h ago"
+        },
+        {
           "id": "jGlGah3Z-aw",
           "title": "I Created My Dream Roblox Game Using Claude AI and It's INSANE!",
-          "published": "2026-12-19T13:52:23.884Z",
+          "published": "2026-12-19T13:59:52.181Z",
           "channel": "Yxii",
-          "ageText": "12h ago"
+          "ageText": "18h ago"
         },
         {
-          "id": "lxLF_1l0_J0",
-          "title": "Claude Code is WILD (FREE!)",
-          "published": "2026-12-19T11:52:24.409Z",
-          "channel": "Julian Goldie SEO",
-          "ageText": "14h ago"
+          "id": "Ci2hisqi5wE",
+          "title": "Claude Opus 5.6 Incoming, Anthropic NERFS Claude, Gemini 4 Silicon & Gemini 4 Helium! AI NEWS",
+          "published": "2026-12-19T08:59:52.181Z",
+          "channel": "WorldofAI",
+          "ageText": "23h ago"
         },
         {
-          "id": "ZDVlfXcyT1o",
-          "title": "EEVblog 1792 - I Coded a game 35 Year Ago. Claude AI just made it playable again",
-          "published": "2026-12-19T01:52:24.409Z",
-          "channel": "EEVblog",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "QQBEzI00z1U",
-          "title": "Anthropic Just Shipped 8 MASSIVE Claude Features (Master them in 11 mins)",
-          "published": "2026-12-19T01:52:23.884Z",
-          "channel": "Jay E | RoboNuggets",
+          "id": "Tm1W4_GFx_U",
+          "title": "Claude Code For FREE With 10 Billion Tokens | Free LLM API Setup",
+          "published": "2026-12-19T07:59:52.829Z",
+          "channel": "Tealover Tech",
           "ageText": "1d ago"
         },
         {
           "id": "zCGvb5j_M1c",
           "title": "The Ultimate Beginner's Guide to Claude Code",
-          "published": "2026-12-19T01:52:23.884Z",
+          "published": "2026-12-19T07:59:52.181Z",
           "channel": "AI Foundations",
           "ageText": "1d ago"
         },
         {
-          "id": "jZ5t_xYm_nQ",
-          "title": "How to Build a Shopify Store in 10 Minutes (using Claude AI)",
-          "published": "2026-12-19T01:52:23.884Z",
-          "channel": "Metics Media",
+          "id": "QQBEzI00z1U",
+          "title": "Anthropic Just Shipped 8 MASSIVE Claude Features (Master them in 11 mins)",
+          "published": "2026-12-19T07:59:52.181Z",
+          "channel": "Jay E | RoboNuggets",
           "ageText": "1d ago"
         },
         {
-          "id": "uGon_IFPOpc",
-          "title": "This New Release Just Gave Claude Code Its Own Skydive",
-          "published": "2026-12-18T01:52:24.409Z",
-          "channel": "AI LABS",
+          "id": "mHzsijXDGHs",
+          "title": "Anthropic Just Dropped Claude Voice Mode (BIG Update)",
+          "published": "2026-12-18T07:59:52.829Z",
+          "channel": "Brock Mesarich | AI for Non Techies",
           "ageText": "2d ago"
         },
         {
           "id": "dwvcgFAP6EE",
           "title": "How to Build a Design System Using Claude Code + Claude Design",
-          "published": "2026-12-18T01:52:24.409Z",
+          "published": "2026-12-18T07:59:52.829Z",
           "channel": "Mikey Website",
           "ageText": "2d ago"
         },
         {
-          "id": "mHzsijXDGHs",
-          "title": "Anthropic Just Dropped Claude Voice Mode (BIG Update)",
-          "published": "2026-12-18T01:52:23.884Z",
-          "channel": "Brock Mesarich | AI for Non Techies",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "g-K97ySUKlk",
-          "title": "Make FREE 2D Animation AI Video with Claude✅ 2D Animation Video Kaise Banaye🔥Claude Video Generation",
-          "published": "2026-12-18T01:52:23.884Z",
-          "channel": "Learn AI with Ritika",
+          "id": "uGon_IFPOpc",
+          "title": "This New Release Just Gave Claude Code Its Own Skydive",
+          "published": "2026-12-18T07:59:52.829Z",
+          "channel": "AI LABS",
           "ageText": "2d ago"
         },
         {
           "id": "mY9lemOtqmU",
           "title": "The latest from our biology team",
-          "published": "2026-12-17T17:24:23+00:00",
-          "channel": "Anthropic"
+          "published": "2026-12-18T07:59:52.170Z",
+          "channel": "Anthropic",
+          "ageText": "2d ago"
         },
         {
           "id": "1tyywaRhWck",
           "title": "Introducing Claude Conjectures",
-          "published": "2026-12-17T17:12:59+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "6a_1vLkNc7g",
-          "title": "Claude Code Makes Beats Now: Vibe Sampling with AI (No DAW)",
-          "published": "2026-12-17T01:52:24.409Z",
-          "channel": "Nobody & The Computer",
-          "ageText": "3d ago"
+          "published": "2026-12-18T07:59:52.170Z",
+          "channel": "Anthropic",
+          "ageText": "2d ago"
         },
         {
           "id": "nLa604CHPWo",
           "title": "How to Make AI Videos for Beginners",
-          "published": "2026-12-17T01:52:23.884Z",
+          "published": "2026-12-17T07:59:52.181Z",
           "channel": "Kevin Stratvert",
           "ageText": "3d ago"
         },
         {
-          "id": "FM_0U0IuMU4",
-          "title": "BEST Claude AI Side Hustle NOBODY is Talking About (2027)",
-          "published": "2026-12-17T01:52:23.884Z",
-          "channel": "Baddie In Business",
+          "id": "6kljQbJlHM0",
+          "title": "CLAUDE AI CEO SAYS THEY DON'T UNDERSTAND IT ANYMORE",
+          "published": "2026-12-17T07:59:52.181Z",
+          "channel": "HasanAbi",
           "ageText": "3d ago"
         },
         {
-          "id": "1I5ty4lQl2c",
-          "title": "What could AI help us discover?",
-          "published": "2026-12-16T15:38:16+00:00",
-          "channel": "Anthropic"
+          "id": "4LBKdy-tUbg",
+          "title": "The No-BS Guide to AI Videos With Claude (it's SIMPLE!)",
+          "published": "2026-12-16T07:59:52.181Z",
+          "channel": "Parker Prompts",
+          "ageText": "4d ago"
+        },
+        {
+          "id": "q-0Oj4ZWKGQ",
+          "title": "6 Claude AI Side Hustles You Can Start with $0 For Beginners (Before 2027)",
+          "published": "2026-12-16T07:59:52.181Z",
+          "channel": "Patrick Dang",
+          "ageText": "4d ago"
         },
         {
           "id": "eog15BLdmh4",
           "title": "What could AI help us discover?",
-          "published": "2026-12-11T14:44:44+00:00",
-          "channel": "Anthropic"
+          "published": "2026-12-12T07:59:52.170Z",
+          "channel": "Anthropic",
+          "ageText": "8d ago"
         },
         {
           "id": "RgXOg5SzkWM",
           "title": "Welcome to Anthropic",
-          "published": "2026-12-11T14:43:36+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "qLA1x2ytak8",
-          "title": "Inside Anthropic: Our new podcast",
-          "published": "2026-12-11T14:41:51+00:00",
-          "channel": "Anthropic"
+          "published": "2026-12-12T07:59:52.170Z",
+          "channel": "Anthropic",
+          "ageText": "8d ago"
         },
         {
           "id": "sof3vW4mHTs",
           "title": "The making of Anthropic",
-          "published": "2026-11-19T21:03:23+00:00",
-          "channel": "Anthropic"
+          "published": "2026-11-20T07:59:52.170Z",
+          "channel": "Anthropic",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "JDsFHmq9hlA",
+          "title": "What we make of this moment, will make this moment.",
+          "published": "2026-11-20T07:59:52.170Z",
+          "channel": "Anthropic",
+          "ageText": "1mo ago"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-20T01:52:24.977Z"
+      "updatedAt": "2026-12-20T07:59:53.322Z"
     },
     {
       "slug": "ai-news",
       "name": "AI NEWS",
       "videos": [
         {
-          "id": "xr8VWG4SlT0",
-          "title": "AI tool 'ARTEX\" linked to mass cyber attacks | 9 News Australia",
-          "published": "2026-12-19T22:52:24.977Z",
-          "channel": "9 News Australia",
-          "ageText": "3h ago"
-        },
-        {
-          "id": "YK_x7YLa9xg",
-          "title": "Every NEW AI Release That Dropped This Month (Ranked)",
-          "published": "2026-12-19T21:52:26.135Z",
-          "channel": "Jordan Rafealov",
-          "ageText": "4h ago"
+          "id": "eOdxcQpJ0sk",
+          "title": "Inside Today's AI Race: Google, OpenAI, Meta + Wealth Firm | Mezbo AI News (Dec 20, 2026)",
+          "published": "2026-12-20T01:59:54.338Z",
+          "channel": "Mezbo",
+          "ageText": "6h ago"
         },
         {
           "id": "c0qpdPGlYJI",
           "title": "Claude Opus 5.6 Huge Update: Nerfed Before Release + GPT-Live-1.2 Launched",
-          "published": "2026-12-19T19:52:26.135Z",
+          "published": "2026-12-19T19:59:54.338Z",
           "channel": "AI That Works",
-          "ageText": "6h ago"
+          "ageText": "12h ago"
         },
         {
           "id": "gLWdo3amWio",
           "title": "‘AI CHERNOBYL’: Ex-Google engineer issues WARNING",
-          "published": "2026-12-19T18:52:24.977Z",
+          "published": "2026-12-19T18:59:53.322Z",
           "channel": "Fox News",
-          "ageText": "7h ago"
+          "ageText": "13h ago"
         },
         {
           "id": "xFG7gZWL8tA",
-          "title": "Spies, hacks and existential threats: A year of AI chaos | BBC News",
-          "published": "2026-12-19T12:52:24.977Z",
+          "title": "Was 2026 the year we lost control of AI? | BBC News",
+          "published": "2026-12-19T12:59:53.322Z",
           "channel": "BBC News",
-          "ageText": "13h ago"
+          "ageText": "19h ago"
+        },
+        {
+          "id": "Ci2hisqi5wE",
+          "title": "Claude Opus 5.6 Incoming, Anthropic NERFS Claude, Gemini 4 Silicon & Gemini 4 Helium! AI NEWS",
+          "published": "2026-12-19T08:59:53.322Z",
+          "channel": "WorldofAI",
+          "ageText": "23h ago"
         },
         {
           "id": "C3ROFR_-Sls",
           "title": "Gemini 5 Neon?! Google's Secret MAX Mode, GPT-6.3 Luna, Claude Model 7 & Mistral 5 is INSANE!",
-          "published": "2026-12-19T01:52:26.135Z",
+          "published": "2026-12-19T07:59:54.338Z",
           "channel": "AI and Coffee",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "VMKci092Muc",
-          "title": "Can GPT-6.3 Astra piece together shredded documents? We tested it out",
-          "published": "2026-12-19T01:52:25.584Z",
-          "channel": "NBC News",
           "ageText": "1d ago"
         },
         {
           "id": "tGKYBAhhYLI",
           "title": "‘Cataclysmic’ impact of AI could be in weeks, months",
-          "published": "2026-12-19T01:52:25.584Z",
+          "published": "2026-12-19T07:59:53.851Z",
           "channel": "MS NOW",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "rKmmvARuX8s",
+          "title": "This week's AI is WILD 😱 | Weekly AI Updates - 08",
+          "published": "2026-12-19T07:59:53.851Z",
+          "channel": "TechBoyDeepak",
           "ageText": "1d ago"
         },
         {
           "id": "IzQ5xl1rJ0A",
           "title": "Sam Altman Just Teased Actual GPT-7 (And It’s Not a Chatbot)",
-          "published": "2026-12-19T01:52:24.977Z",
+          "published": "2026-12-19T07:59:53.322Z",
           "channel": "Technomics",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "JpRNaxGyAbY",
+          "title": "Anthropic's New Model 7 Just Broke Science... Scientists Are STUNNED",
+          "published": "2026-12-19T07:59:53.322Z",
+          "channel": "AI Revolution",
           "ageText": "1d ago"
         },
         {
           "id": "shv234jzvXY",
           "title": "AI News: We Got A Flood of New AI This Week!",
-          "published": "2026-12-19T01:52:24.977Z",
+          "published": "2026-12-19T07:59:53.322Z",
           "channel": "Matt Wolfe",
           "ageText": "1d ago"
         },
         {
           "id": "opVvU6Id03I",
           "title": "AI News: This Was a Really Fun Week (5 Incredible Updates)",
-          "published": "2026-12-19T01:52:24.977Z",
+          "published": "2026-12-19T07:59:53.322Z",
           "channel": "Paul J Lipsky",
           "ageText": "1d ago"
         },
         {
           "id": "N5IF_eai8fA",
           "title": "Google's New AI Is Too Dangerous To Release",
-          "published": "2026-12-18T01:52:26.135Z",
+          "published": "2026-12-18T07:59:54.338Z",
           "channel": "TheAIGRID",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "GZ5yON9Bhpk",
+          "title": "Big New Announcement with Anthropic's Dario Amodei (EXCLUSIVE)",
+          "published": "2026-12-18T07:59:54.338Z",
+          "channel": "Cleo Abram",
           "ageText": "2d ago"
         },
         {
           "id": "alYIQjAewrM",
           "title": "AI Release Rumors: Four Checks Before You Try a Model",
-          "published": "2026-12-18T01:52:26.135Z",
+          "published": "2026-12-18T07:59:54.338Z",
           "channel": "Caleb Edney",
           "ageText": "2d ago"
         },
         {
           "id": "xGZNsc__mR0",
           "title": "Can we survive an AI Cyber War?",
-          "published": "2026-12-18T01:52:25.584Z",
+          "published": "2026-12-18T07:59:53.851Z",
           "channel": "CNN",
           "ageText": "2d ago"
         },
         {
-          "id": "DKe2rsE6QlE",
-          "title": "Allstate cites AI cyber attacks in outages | FOX 5 News",
-          "published": "2026-12-18T01:52:25.584Z",
-          "channel": "FOX 5 Atlanta",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "GZ5yON9Bhpk",
-          "title": "Anthropic's Big New Announcement, with CEO Dario Amodei (EXCLUSIVE)",
-          "published": "2026-12-18T01:52:25.584Z",
-          "channel": "Cleo Abram",
+          "id": "VMKci092Muc",
+          "title": "Can GPT-6.3 Astra piece together shredded documents? We tested it out",
+          "published": "2026-12-18T07:59:53.851Z",
+          "channel": "NBC News",
           "ageText": "2d ago"
         },
         {
           "id": "QZhxj9Y6gTU",
           "title": "WATCH: Sen. Kennedy questions Lutnick in hearing on Nvidia AI chips and China",
-          "published": "2026-12-18T01:52:25.584Z",
+          "published": "2026-12-18T07:59:53.851Z",
           "channel": "PBS NewsHour",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "DDnD_d-sz2Y",
-          "title": "What Senators learned from Lutnick's testimony on Nvidia AI chip exports",
-          "published": "2026-12-18T01:52:25.584Z",
-          "channel": "NBC News",
           "ageText": "2d ago"
         },
         {
           "id": "TGAC0Bwj2YU",
           "title": "Every AI Robot Coming in 2027 (Breaking All Limits)",
-          "published": "2026-12-18T01:52:24.977Z",
+          "published": "2026-12-18T07:59:53.322Z",
           "channel": "MACHINEKIND",
           "ageText": "2d ago"
         },
         {
-          "id": "uGvxxbhae54",
-          "title": "'A big WAKE-UP CALL!': Walter Isaacson on AI getting OUT OF CONTROL",
-          "published": "2026-12-18T01:52:24.977Z",
-          "channel": "MS NOW",
-          "ageText": "2d ago"
+          "id": "RsK_2eLVZH8",
+          "title": "Open Source AI Just Got Scary Good",
+          "published": "2026-12-17T07:59:54.338Z",
+          "channel": "Matthew Berman",
+          "ageText": "3d ago"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-20T01:52:26.740Z"
+      "updatedAt": "2026-12-20T07:59:54.896Z"
     },
     {
       "slug": "atl-sports",
       "name": "ATLANTA SPORTS",
       "videos": [
         {
-          "id": "SlxUEjpXwhk",
-          "title": "Are we Dreaming 🤩🤩 What’s up y’all! #wnba #angelreese #rhynehoward @AtlantaDream #hawks",
-          "published": "2026-12-20T01:27:37+00:00",
-          "channel": "Atlanta Hawks"
+          "id": "kNSHVfb7oRo",
+          "title": "Hawks vs. Magic Postgame Press Conference: Corey Kispert",
+          "published": "2026-12-20T05:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2h ago"
         },
         {
-          "id": "Re-goNMUo2o",
-          "title": "Little guy getting everybody fired up! 🥰 #hawks #nba #jocklandale #cute #baby",
-          "published": "2026-12-20T01:25:36+00:00",
-          "channel": "Atlanta Hawks"
+          "id": "MBTV5pNcQD8",
+          "title": "The Atlanta Hawks Are Becoming a PROBLEM for the NBA!",
+          "published": "2026-12-20T03:59:55.985Z",
+          "channel": "ATL Sports Zone",
+          "ageText": "4h ago"
         },
         {
-          "id": "32MYKk2uZrQ",
-          "title": "INTRODUCING FETUS WILSON!",
-          "published": "2026-12-20T01:04:26.953Z",
-          "channel": "GET OUTCHO FEELINGS SPORTS PODCAST",
-          "ageText": "48 min ago"
+          "id": "Kmw8YfHj06U",
+          "title": "Hawks vs. Magic Postgame Press Conference: Nickeil Alexander-Walker",
+          "published": "2026-12-20T03:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "4h ago"
+        },
+        {
+          "id": "twR_wHsoyHY",
+          "title": "Nickeil Alexander-Walker scores game-high 24 Points in Hawks Win over Magic",
+          "published": "2026-12-20T03:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "4h ago"
+        },
+        {
+          "id": "kvjrX_vQG9s",
+          "title": "Hawks vs. Magic Postgame Press Conference: Head Coach Quin Snyder",
+          "published": "2026-12-20T03:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "4h ago"
         },
         {
           "id": "jFaa1_JFTc8",
           "title": "The Journey to the First Team | Cameron Dunbar",
-          "published": "2026-12-19T22:36:33+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "Yqi8Hq7niC8",
-          "title": "The Falcons make SHOCKING move ... This is CRAZY | Atlanta Falcons News",
-          "published": "2026-12-19T13:52:26.953Z",
-          "channel": "Falcons Digest",
-          "ageText": "12h ago"
-        },
-        {
-          "id": "dvN5pZHJQwE",
-          "title": "THE EVIDENCE IS HERE!!!!~!!~",
-          "published": "2026-12-19T13:52:26.953Z",
-          "channel": "GET OUTCHO FEELINGS SPORTS PODCAST",
-          "ageText": "12h ago"
-        },
-        {
-          "id": "jRkVxEjSsrI",
-          "title": "Head Coach Kevin Stefanski Week 15 Media Availability | Friday, December 18th | Press Conference",
-          "published": "2026-12-19T06:25:39+00:00",
-          "channel": "Atlanta Falcons"
+          "published": "2026-12-19T22:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "9h ago"
         },
         {
           "id": "xnClDPmEcy8",
-          "title": "The NFL SCREWED the Falcons... | Atlanta Falcons News",
-          "published": "2026-12-19T01:52:26.953Z",
+          "title": "The NFL says it got this one WRONG...| Atlanta Falcons News",
+          "published": "2026-12-19T07:59:55.985Z",
           "channel": "Falcons Digest",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "ffTEoK2SAy0",
+          "title": "Atlanta Falcons vs Washington Commanders Game Preview | Friday Five Podcast",
+          "published": "2026-12-19T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
           "ageText": "1d ago"
         },
         {
           "id": "HM2DU0OagMk",
           "title": "A Braves Country Christmas Fireplace",
-          "published": "2026-12-18T17:00:20+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-12-19T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "1d ago"
         },
         {
           "id": "ugGuXeBqHL0",
           "title": "Braves Country Convos Podcast | Atlanta Dream President & COO Morgan Shaw Parker",
-          "published": "2026-12-18T14:19:31+00:00",
-          "channel": "Atlanta Braves"
-        },
-        {
-          "id": "ffTEoK2SAy0",
-          "title": "Atlanta Falcons vs Washington Commanders Game Preview | Friday Five Podcast",
-          "published": "2026-12-18T14:00:34+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "fyrUdPB5Oz4",
-          "title": "Nickeil Alexander-Walker drops 32 Points, 10 in 4th Quarter, for Hawks Comeback Win in Denver",
-          "published": "2026-12-18T05:24:58+00:00",
-          "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "9nS_QMJM5sc",
-          "title": "THE FALCONS HEAD TO WASHINGTON DC FOR WEEK 15 TO TAKE ON THE COMMANDERS | RISE UP TONIGHT",
-          "published": "2026-12-18T05:01:33+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "0XaZjw3Y63k",
-          "title": "What the heck man AGAIN??!! 😱 #hawks #naw #nickeilalexanderwalker #nba #lefty",
-          "published": "2026-12-18T05:00:55+00:00",
-          "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "_wWFRzNift0",
-          "title": "Hawks vs. Nuggets Postgame Press Conference: Head Coach Quin Snyder",
-          "published": "2026-12-18T04:55:17+00:00",
-          "channel": "Atlanta Hawks"
+          "published": "2026-12-19T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "1d ago"
         },
         {
           "id": "pIbw_T78wVM",
           "title": "This is HUGE for the Atlanta Falcons... | Atlanta Falcons News",
-          "published": "2026-12-18T01:52:26.953Z",
+          "published": "2026-12-18T07:59:55.985Z",
           "channel": "Falcons Digest",
           "ageText": "2d ago"
         },
         {
-          "id": "HrYEI-Bt2MM",
-          "title": "From ball kid for Brad Guzan to Homegrown contract! #atlantaunited #fullcircle #bradendunham",
-          "published": "2026-12-18T00:03:20+00:00",
-          "channel": "Atlanta United FC"
+          "id": "JsOTZmKT-5Y",
+          "title": "\"I started here & now I'm back - a dream come true\" | Homecoming For Defender Braden Dunham",
+          "published": "2026-12-18T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "fyrUdPB5Oz4",
+          "title": "Nickeil Alexander-Walker drops 32 Points, 10 in 4th Quarter, for Hawks Comeback Win in Denver",
+          "published": "2026-12-18T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "9nS_QMJM5sc",
+          "title": "THE FALCONS HEAD TO WASHINGTON DC FOR WEEK 15 TO TAKE ON THE COMMANDERS | RISE UP TONIGHT",
+          "published": "2026-12-18T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "2d ago"
         },
         {
           "id": "hSgBBHVsO2g",
-          "title": "Week 15: Atlanta Falcons at Washington Commanders | Atlanta Falcons Pregame Show",
-          "published": "2026-12-17T21:59:11+00:00",
-          "channel": "Atlanta Falcons"
+          "title": "Falcons vs. Commanders Sunday SHOWDOWN in Nations' Capitol | Atlanta Falcons Pregame Show",
+          "published": "2026-12-18T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "2d ago"
         },
         {
           "id": "CMUHysKnk-s",
           "title": "Tommy Rees, Jeff Ulbrich, & Craig Aukerman on Atlanta Falcons preparation for Washington Commanders",
-          "published": "2026-12-17T18:26:35+00:00",
-          "channel": "Atlanta Falcons"
+          "published": "2026-12-18T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "2d ago"
         },
         {
-          "id": "JsOTZmKT-5Y",
-          "title": "From Guz's Ball Kid to Homegrown | Defender Braden Dunham",
-          "published": "2026-12-17T17:21:32+00:00",
-          "channel": "Atlanta United FC"
+          "id": "A4bb_4015s4",
+          "title": "Not Even Mike Tomlin Can Help The Atlanta Falcons If This Isn't Fixed",
+          "published": "2026-12-17T07:59:55.985Z",
+          "channel": "Uncut Atlanta Sports",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "3kjTL0_BYI0",
+          "title": "Falcons Fans…This Would Be A DREAM COME TRUE!",
+          "published": "2026-12-17T07:59:55.985Z",
+          "channel": "Falcons Today by Chat Sports",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "L6zGmLJZxy8",
+          "title": "Jahan Dotson & Brian Robinson Jr. share how Atlanta is improving during Week 15 | Press Conferences",
+          "published": "2026-12-17T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "snUTxD2peQk",
+          "title": "One-On-One With Evan Phillips",
+          "published": "2026-12-06T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2w ago"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-20T01:52:28.282Z"
+      "updatedAt": "2026-12-20T07:59:57.243Z"
     },
     {
       "slug": "braves",
@@ -431,98 +453,148 @@
         {
           "id": "HM2DU0OagMk",
           "title": "A Braves Country Christmas Fireplace",
-          "published": "2026-12-18T17:00:20+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-12-19T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "1d ago"
         },
         {
           "id": "ugGuXeBqHL0",
           "title": "Braves Country Convos Podcast | Atlanta Dream President & COO Morgan Shaw Parker",
-          "published": "2026-12-18T14:19:31+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-12-19T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "1d ago"
         },
         {
           "id": "snUTxD2peQk",
           "title": "One-On-One With Evan Phillips",
-          "published": "2026-12-01T02:45:57+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-12-06T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2w ago"
         },
         {
           "id": "5JD-VtepWrk",
           "title": "Braves Country Convos Podcast | C.J. and Megan Nitkowski",
-          "published": "2026-11-30T20:19:49+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-12-06T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2w ago"
         },
         {
           "id": "_2qZqcXSGis",
           "title": "Behind the Braves Podcast | Braves In The Military",
-          "published": "2026-11-11T23:55:23+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-11-20T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "1mo ago"
         },
         {
           "id": "h-hnqk5-De8",
           "title": "Lo-Fi Baseball: 2026 Season | Atlanta Braves",
-          "published": "2026-11-04T23:00:09+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-11-20T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "1mo ago"
         },
         {
           "id": "HrGi724ywW0",
           "title": "The Front Office Report",
-          "published": "2026-10-12T15:08:35+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
         },
         {
           "id": "JXl49PNEyOY",
           "title": "Braves Postgame: Postseason Edition | NLDS Game 4",
-          "published": "2026-10-09T00:38:06+00:00",
-          "channel": "Atlanta Braves"
-        },
-        {
-          "id": "VwtrTtusljk",
-          "title": "Robbery in left field 🚨",
-          "published": "2026-10-06T23:14:14+00:00",
-          "channel": "Atlanta Braves"
-        },
-        {
-          "id": "fOvnYjc-Y4Y",
-          "title": "MAURICIO MAGIC!",
-          "published": "2026-10-06T23:10:25+00:00",
-          "channel": "Atlanta Braves"
-        },
-        {
-          "id": "_PP6rtJqwko",
-          "title": "Off to a Sale start 🫡",
-          "published": "2026-10-06T22:32:56+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
         },
         {
           "id": "fco6grcUBHE",
           "title": "Braves vs. Dodgers NLDS Game 2 Highlights (10/4/26) | MLB Highlights",
-          "published": "2026-10-06T03:46:18+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
         },
         {
           "id": "CsaKtdrXHYI",
           "title": "Behind the Braves Podcast | Two Sport Athletes",
-          "published": "2026-10-05T23:48:23+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
         },
         {
           "id": "3Qb91gwtoGA",
           "title": "Braves vs. Dodgers | NLDS Game 2 | Raisel Iglesias | \"As It Happened\"",
-          "published": "2026-10-05T20:33:05+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
         },
         {
           "id": "k8rwJ9611eA",
           "title": "Braves vs. Dodgers | NLDS Game 2 | Didier Fuentes | \"As It Happened\"",
-          "published": "2026-10-05T20:32:51+00:00",
-          "channel": "Atlanta Braves"
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
+        },
+        {
+          "id": "QPIXrELQIkE",
+          "title": "Braves vs. Dodgers | NLDS Game 2 | Robert Suarez | \"As It Happened\"",
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
+        },
+        {
+          "id": "Q6UaH5kvXVw",
+          "title": "Braves vs. Dodgers | NLDS Game 2 | Dylan Lee | \"As It Happened\"",
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
+        },
+        {
+          "id": "tR9y58NFGlg",
+          "title": "Braves vs. Dodgers | NLDS Game 2 | Ray Kerr | \"As It Happened\"",
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
+        },
+        {
+          "id": "OhyiG8SDUF4",
+          "title": "Braves Postgame: Postseason Edition | NLDS Game 2",
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
+        },
+        {
+          "id": "Pk7ZqaBlPjQ",
+          "title": "2026 Wild Card Series Game 3 Recap!",
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
+        },
+        {
+          "id": "ilh1MwoWK5I",
+          "title": "Braves Postgame: Postseason Edition | Wild Card Game 3",
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
+        },
+        {
+          "id": "-8e5zB7hdOA",
+          "title": "Phillies vs. Braves: Wild Card Full Game 3 Highlights (October 1) | 2026 MLB Postseason",
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
+        },
+        {
+          "id": "XGn3-6RIJOs",
+          "title": "Braves On Deck: Postseason Edition | Wild Card Game 2",
+          "published": "2026-10-21T07:59:55.167Z",
+          "channel": "Atlanta Braves",
+          "ageText": "2mo ago"
         }
       ],
       "source": "channel",
       "channelId": "UCNWnkblY5_kmf4OQ9l0LgnA",
-      "via": "feed",
-      "updatedAt": "2026-12-20T01:52:26.925Z"
+      "via": "videos tab",
+      "updatedAt": "2026-12-20T07:59:55.172Z"
     },
     {
       "slug": "falcons",
@@ -530,100 +602,150 @@
       "handle": "@AtlantaFalcons",
       "videos": [
         {
-          "id": "jRkVxEjSsrI",
-          "title": "Head Coach Kevin Stefanski Week 15 Media Availability | Friday, December 18th | Press Conference",
-          "published": "2026-12-19T06:25:39+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
           "id": "ffTEoK2SAy0",
           "title": "Atlanta Falcons vs Washington Commanders Game Preview | Friday Five Podcast",
-          "published": "2026-12-18T14:00:34+00:00",
-          "channel": "Atlanta Falcons"
+          "published": "2026-12-19T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "1d ago"
         },
         {
           "id": "9nS_QMJM5sc",
           "title": "THE FALCONS HEAD TO WASHINGTON DC FOR WEEK 15 TO TAKE ON THE COMMANDERS | RISE UP TONIGHT",
-          "published": "2026-12-18T05:01:33+00:00",
-          "channel": "Atlanta Falcons"
+          "published": "2026-12-18T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "2d ago"
         },
         {
           "id": "hSgBBHVsO2g",
-          "title": "Week 15: Atlanta Falcons at Washington Commanders | Atlanta Falcons Pregame Show",
-          "published": "2026-12-17T21:59:11+00:00",
-          "channel": "Atlanta Falcons"
+          "title": "Falcons vs. Commanders Sunday SHOWDOWN in Nations' Capitol | Atlanta Falcons Pregame Show",
+          "published": "2026-12-18T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "2d ago"
         },
         {
           "id": "CMUHysKnk-s",
           "title": "Tommy Rees, Jeff Ulbrich, & Craig Aukerman on Atlanta Falcons preparation for Washington Commanders",
-          "published": "2026-12-17T18:26:35+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "TJw4B7PFNp8",
-          "title": "Drake London loves a spin move #nfl #falcons #drakelondon",
-          "published": "2026-12-17T15:58:13+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "-GRW3f_JVFg",
-          "title": "Quarterback Andy Dalton Week 15 Media Availability | Wednesday, December 16th | Press Conference",
-          "published": "2026-12-17T08:33:56+00:00",
-          "channel": "Atlanta Falcons"
+          "published": "2026-12-18T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "2d ago"
         },
         {
           "id": "L6zGmLJZxy8",
           "title": "Jahan Dotson & Brian Robinson Jr. share how Atlanta is improving during Week 15 | Press Conferences",
-          "published": "2026-12-17T00:30:18+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "iDPo7mu2biA",
-          "title": "Drake London dunks to bless your feed 🙌 #nfl #atlantafalcons",
-          "published": "2026-12-16T22:30:06+00:00",
-          "channel": "Atlanta Falcons"
+          "published": "2026-12-17T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "3d ago"
         },
         {
           "id": "ViH4uXl4abQ",
           "title": "Drake London: The Art of the High Point",
-          "published": "2026-12-16T22:00:06+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "F3fDlWMjud8",
-          "title": "Head Coach Kevin Stefanski Week 15 Media Availability | Wednesday, December 16th | Press Conference",
-          "published": "2026-12-16T21:04:53+00:00",
-          "channel": "Atlanta Falcons"
+          "published": "2026-12-17T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "3d ago"
         },
         {
           "id": "H0_DgDL3T8o",
           "title": "Cameron Thomas is Mic'd Up versus the Browns in his Return to Cleveland | Atlanta Falcons",
-          "published": "2026-12-15T23:30:30+00:00",
-          "channel": "Atlanta Falcons"
+          "published": "2026-12-16T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "4d ago"
         },
         {
           "id": "7oH-vLbRSxQ",
           "title": "Drake London makes Falcons history surpassing 5k career yards | Film Review",
-          "published": "2026-12-15T22:00:07+00:00",
-          "channel": "Atlanta Falcons"
+          "published": "2026-12-16T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "4d ago"
         },
         {
           "id": "IWd40w-w32U",
-          "title": "Atlanta Falcons keys to victory vs Washington Commanders | Audible Podcast",
-          "published": "2026-12-15T20:30:24+00:00",
-          "channel": "Atlanta Falcons"
+          "title": "What went wrong in Atlanta's 27-13 loss to Shedeur Sanders & Cleveland Browns | Audible Podcast",
+          "published": "2026-12-16T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "4d ago"
         },
         {
           "id": "Wz9dbgpME3w",
-          "title": "Bijan Robinson & Drake London reflect on Atlanta Falcons vs Cleveland Browns matchup",
-          "published": "2026-12-14T19:44:58+00:00",
-          "channel": "Atlanta Falcons"
+          "title": "Bijan Robinson & Drake London | Week 15 | Press Conference",
+          "published": "2026-12-15T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "5d ago"
+        },
+        {
+          "id": "WcfZWucO0JU",
+          "title": "Atlanta Falcons players speak to the media following matchup vs Cleveland Browns | Press Conference",
+          "published": "2026-12-14T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "6d ago"
+        },
+        {
+          "id": "1yzWbEMf88E",
+          "title": "FALCONS HEAD TO CLEVELAND TO TAKE ON THE BROWNS FOR WEEK 14 | RISE UP TONIGHT",
+          "published": "2026-12-12T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "8d ago"
+        },
+        {
+          "id": "_RF5F7Mp5Fs",
+          "title": "Atlanta Falcons Sing to Pediatric Patients",
+          "published": "2026-12-12T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "8d ago"
+        },
+        {
+          "id": "40lPPDYZZA0",
+          "title": "Falcons vs Browns Preview: How Andy Dalton & co. can get the offense rolling | Friday Five Podcast",
+          "published": "2026-12-12T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "8d ago"
+        },
+        {
+          "id": "dTIGRkNkjYo",
+          "title": "Atlanta Falcons players Michael Penix Jr. and Matthew Bergeron speak to the media | Press Conference",
+          "published": "2026-12-11T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "9d ago"
+        },
+        {
+          "id": "_RwIskSHo3o",
+          "title": "Week 14: Atlanta Falcons at Cleveland Browns | Atlanta Falcons Pregame Show",
+          "published": "2026-12-11T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "9d ago"
+        },
+        {
+          "id": "PUryFyTn8VQ",
+          "title": "Atlanta Falcons Coordinators on team preparation for Cleveland Browns matchup | Press Conference",
+          "published": "2026-12-11T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "9d ago"
+        },
+        {
+          "id": "xGDW2tRjsHs",
+          "title": "Rapper Becomes an NFL Photographer for a Day",
+          "published": "2026-12-11T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "9d ago"
+        },
+        {
+          "id": "GWhnjg30gXw",
+          "title": "Matthew Bergeron Surprised as Atlanta Falcons' Walter Payton NFL Man of the Year Club Nominee",
+          "published": "2026-12-11T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "9d ago"
+        },
+        {
+          "id": "urFdnuWqKfk",
+          "title": "Atlanta Falcons players speak to the media following practice | Press Conference",
+          "published": "2026-12-10T07:59:55.417Z",
+          "channel": "Atlanta Falcons",
+          "ageText": "10d ago"
         }
       ],
       "source": "channel",
       "channelId": "UCzjCfV3LHyarKbdb-2ScGZg",
-      "via": "feed",
-      "updatedAt": "2026-12-20T01:52:26.935Z"
+      "via": "videos tab",
+      "updatedAt": "2026-12-20T07:59:55.423Z"
     },
     {
       "slug": "hawks",
@@ -631,100 +753,150 @@
       "handle": "@ATLHawks",
       "videos": [
         {
-          "id": "SlxUEjpXwhk",
-          "title": "Are we Dreaming 🤩🤩 What’s up y’all! #wnba #angelreese #rhynehoward @AtlantaDream #hawks",
-          "published": "2026-12-20T01:27:37+00:00",
-          "channel": "Atlanta Hawks"
+          "id": "kNSHVfb7oRo",
+          "title": "Hawks vs. Magic Postgame Press Conference: Corey Kispert",
+          "published": "2026-12-20T05:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2h ago"
         },
         {
-          "id": "Re-goNMUo2o",
-          "title": "Little guy getting everybody fired up! 🥰 #hawks #nba #jocklandale #cute #baby",
-          "published": "2026-12-20T01:25:36+00:00",
-          "channel": "Atlanta Hawks"
+          "id": "Kmw8YfHj06U",
+          "title": "Hawks vs. Magic Postgame Press Conference: Nickeil Alexander-Walker",
+          "published": "2026-12-20T03:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "4h ago"
+        },
+        {
+          "id": "twR_wHsoyHY",
+          "title": "Nickeil Alexander-Walker scores game-high 24 Points in Hawks Win over Magic",
+          "published": "2026-12-20T03:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "4h ago"
+        },
+        {
+          "id": "kvjrX_vQG9s",
+          "title": "Hawks vs. Magic Postgame Press Conference: Head Coach Quin Snyder",
+          "published": "2026-12-20T03:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "4h ago"
         },
         {
           "id": "fyrUdPB5Oz4",
           "title": "Nickeil Alexander-Walker drops 32 Points, 10 in 4th Quarter, for Hawks Comeback Win in Denver",
-          "published": "2026-12-18T05:24:58+00:00",
-          "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "0XaZjw3Y63k",
-          "title": "What the heck man AGAIN??!! 😱 #hawks #naw #nickeilalexanderwalker #nba #lefty",
-          "published": "2026-12-18T05:00:55+00:00",
-          "channel": "Atlanta Hawks"
+          "published": "2026-12-18T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2d ago"
         },
         {
           "id": "_wWFRzNift0",
           "title": "Hawks vs. Nuggets Postgame Press Conference: Head Coach Quin Snyder",
-          "published": "2026-12-18T04:55:17+00:00",
-          "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "SU3PeNw9QXY",
-          "title": "Big rookie making big plays!! #nba #hawks #zubyejiofor",
-          "published": "2026-12-18T04:25:36+00:00",
-          "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "fyo_dFAta8M",
-          "title": "Rookie’s first step is too quick 👏👏 #hawks #kingstonflemings #nba",
-          "published": "2026-12-18T03:51:48+00:00",
-          "channel": "Atlanta Hawks"
+          "published": "2026-12-18T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2d ago"
         },
         {
           "id": "60hUqAbDhy4",
           "title": "🌟 Vote to send your Atlanta Hawks to the 2027 NBA All-Star Game 🌟",
-          "published": "2026-12-16T23:38:38+00:00",
-          "channel": "Atlanta Hawks"
+          "published": "2026-12-17T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "3d ago"
         },
         {
           "id": "jDo7fqY7AxE",
           "title": "Kingston Flemings puts up 18 points and 6 assists for Hawks vs. Suns",
-          "published": "2026-12-15T05:05:19+00:00",
-          "channel": "Atlanta Hawks"
+          "published": "2026-12-15T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "5d ago"
         },
         {
           "id": "BBgKbPjH4uk",
           "title": "Hawks vs. Suns Postgame Press Conference: Head Coach Quin Snyder",
-          "published": "2026-12-15T04:50:43+00:00",
-          "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "VrLVnuhCbt4",
-          "title": "Vets showing the rookie a whole lotta love 🤩 #nba #hawks #kingstonflemings",
-          "published": "2026-12-13T06:25:19+00:00",
-          "channel": "Atlanta Hawks"
+          "published": "2026-12-15T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "5d ago"
         },
         {
           "id": "_KVE-XJQZ3s",
           "title": "Kingston Flemings sets NBA RECORD for Most Assists in a Game by a Teenager | Atlanta Hawks",
-          "published": "2026-12-13T06:16:14+00:00",
-          "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "2s-iJCYZQOo",
-          "title": "Look at the kid work ‼️ #nba #hawks #kingstonflemings",
-          "published": "2026-12-13T05:00:41+00:00",
-          "channel": "Atlanta Hawks"
+          "published": "2026-12-13T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "7d ago"
         },
         {
           "id": "gaxJdrmxgbQ",
           "title": "Hawks vs Celtics Postgame Press Conference: Head Coach Quin Snyder",
-          "published": "2026-12-09T04:06:15+00:00",
-          "channel": "Atlanta Hawks"
+          "published": "2026-12-09T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "11d ago"
         },
         {
-          "id": "5Ys6x7mgsyo",
-          "title": "Tyler couldn't believe it 😂 #tylerthecreator #nba #basketball",
-          "published": "2026-12-09T03:11:46+00:00",
-          "channel": "Atlanta Hawks"
+          "id": "cqtwJhjeF_I",
+          "title": "Onyeka Okongwu drops near triple-double for Hawks vs. Celtics in NBA Cup Semifinals",
+          "published": "2026-12-09T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "11d ago"
+        },
+        {
+          "id": "ImCpuv0KjRE",
+          "title": "Hawks vs. 76ers Postgame Press Conference: Jalen Johnson & Dyson Daniels",
+          "published": "2026-12-06T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2w ago"
+        },
+        {
+          "id": "QZ8r00_OeKE",
+          "title": "Hawks vs. 76ers Postgame Press Conference: Aaron Wiggins",
+          "published": "2026-12-06T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2w ago"
+        },
+        {
+          "id": "M9MOL33LvHI",
+          "title": "Aaron Wiggins NUCLEAR 18-POINT 4TH QUARTER | Hawks beat 76ers in NBA Cup Quarterfinal",
+          "published": "2026-12-06T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2w ago"
+        },
+        {
+          "id": "-4Epm0YUJFM",
+          "title": "Hawks vs. 76ers Postgame Press Conference: Head Coach Quin Snyder",
+          "published": "2026-12-06T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2w ago"
+        },
+        {
+          "id": "RwqFGMsaYa8",
+          "title": "Month in Motion 🎥",
+          "published": "2026-12-06T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2w ago"
+        },
+        {
+          "id": "bXAf8_iIqTA",
+          "title": "Jalen Johnson leads all scorers with 26 points for Hawks vs. Pacers",
+          "published": "2026-12-06T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2w ago"
+        },
+        {
+          "id": "XISh29txjDY",
+          "title": "Hawks vs. Pacers Postgame Press Conference: Dyson Daniels",
+          "published": "2026-12-06T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2w ago"
+        },
+        {
+          "id": "K-XZioKg_4U",
+          "title": "Hawks vs. Pacers Postgame Press Conference: Corey Kispert",
+          "published": "2026-12-06T07:59:55.743Z",
+          "channel": "Atlanta Hawks",
+          "ageText": "2w ago"
         }
       ],
       "source": "channel",
       "channelId": "UCpfcwELvR1wtcRJ0UxNXHYw",
-      "via": "feed",
-      "updatedAt": "2026-12-20T01:52:26.943Z"
+      "via": "videos tab",
+      "updatedAt": "2026-12-20T07:59:55.747Z"
     },
     {
       "slug": "united",
@@ -734,98 +906,148 @@
         {
           "id": "jFaa1_JFTc8",
           "title": "The Journey to the First Team | Cameron Dunbar",
-          "published": "2026-12-19T22:36:33+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "HrYEI-Bt2MM",
-          "title": "From ball kid for Brad Guzan to Homegrown contract! #atlantaunited #fullcircle #bradendunham",
-          "published": "2026-12-18T00:03:20+00:00",
-          "channel": "Atlanta United FC"
+          "published": "2026-12-19T22:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "9h ago"
         },
         {
           "id": "JsOTZmKT-5Y",
-          "title": "From Guz's Ball Kid to Homegrown | Defender Braden Dunham",
-          "published": "2026-12-17T17:21:32+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "hNvWSwYOxY4",
-          "title": "Ready to rep the 🅰️",
-          "published": "2026-12-10T16:04:21+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "cNOxXTP6-Y8",
-          "title": "Back at the crib, ready to work 💪",
-          "published": "2026-12-09T16:00:35+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "f8VQQqdLJxs",
-          "title": "Best of The GUUUZAN Show 🧱 Catch up on Season 1 on our channel 🎧",
-          "published": "2026-12-05T21:00:37+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "JpkZQkj1mIo",
-          "title": "We’re gonna HAVE to double it 🍻",
-          "published": "2026-11-26T17:59:47+00:00",
-          "channel": "Atlanta United FC"
+          "title": "\"I started here & now I'm back - a dream come true\" | Homecoming For Defender Braden Dunham",
+          "published": "2026-12-18T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "2d ago"
         },
         {
           "id": "g0xdrb3U04M",
           "title": "Atlanta United U-16s Highlights: 2-2 Draw Against Orlando City U-16s",
-          "published": "2026-11-21T20:05:30+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "M7vmgxmMb_A",
-          "title": "LIVE | Atlanta United Academy vs Orlando City Academy",
-          "published": "2026-11-21T19:21:15+00:00",
-          "channel": "Atlanta United FC"
+          "published": "2026-11-22T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "4w ago"
         },
         {
           "id": "hvqYfYGTycI",
           "title": "ATL UTD U-18s Three-Piece Victory over Nashville SC U-18s: Match Highlights",
-          "published": "2026-11-19T19:12:34+00:00",
-          "channel": "Atlanta United FC"
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
         },
         {
           "id": "DmpSlFfM3C4",
           "title": "Atlanta United U-16s Highlights: 2-0 Victory Over Nashville SC U-16s",
-          "published": "2026-11-19T18:57:30+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "AfIBAG97hnE",
-          "title": "LIVE | End of Season Press Conference with Mauricio Culebro and Chris Henderson",
-          "published": "2026-11-17T18:12:15+00:00",
-          "channel": "Atlanta United FC"
-        },
-        {
-          "id": "DMb1j00EGlU",
-          "title": "LIVE | Atlanta United Academy vs Nashville SC Academy",
-          "published": "2026-11-14T19:36:37+00:00",
-          "channel": "Atlanta United FC"
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
         },
         {
           "id": "A_yBo8xJ24s",
           "title": "History Made | Atlanta United 2 Season Long Documentary",
-          "published": "2026-11-13T22:59:24+00:00",
-          "channel": "Atlanta United FC"
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
         },
         {
           "id": "BoMxHCjdrfk",
           "title": "S1 Ep31 | Atlanta Mayor Andre Dickens on World Cup, Atlanta Dream, & Future of ATL Youth Sports",
-          "published": "2026-11-11T13:00:28+00:00",
-          "channel": "Atlanta United FC"
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "UCayL57xGAE",
+          "title": "Week 34: Atlanta United Prematch Show | Atlanta United vs Red Bull New York",
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "lpvcDRfJGv0",
+          "title": "Through it all, we are UNITED ❤️ | Nonstop Access, Atlanta United vs. Toronto",
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "SPYZxJxJM5s",
+          "title": "MATCH HIGHLIGHTS  Atlanta United vs  Toronto FC",
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "Ro7YLFnTCt0",
+          "title": "Matt Knows Passion 🥹 | A heartfelt story of a beloved supporter",
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "p2yzp97W7aM",
+          "title": "Week 32: Atlanta United Prematch Show | Atlanta United vs Toronto FC",
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "P5g9xaPJNv0",
+          "title": "It’s 𝐬𝐡𝐨𝐫𝐭. Let’s make it 𝓼𝔀𝓮𝓮𝓽. | Our 2026 Sprint Season Schedule 🗓️",
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "gR-esyjftbw",
+          "title": "S1 Ep30 | Andraya Carter: DREAMS Come True!!!",
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "E-fc3vXLe2Q",
+          "title": "Honoring the changemakers in our community 🛠️",
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "GV_hdqBx_as",
+          "title": "HIGHLIGHTS | Atlanta United vs  Chicago Fire FC",
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "2eCU7wp59A0",
+          "title": "MATCH HIGHLIGHTS | Atlanta United Unified vs Chicago Fire Unified | October 24, 2026",
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "EDvzO0AdS0o",
+          "title": "Week 31: Atlanta United Prematch Show | Atlanta United vs Chicago Fire",
+          "published": "2026-11-20T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "1mo ago"
+        },
+        {
+          "id": "CKjNwel4Ga0",
+          "title": "MATCH HIGHLIGHTS | Atlanta United vs  Inter Miami CF",
+          "published": "2026-10-21T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "2mo ago"
+        },
+        {
+          "id": "VrJqhRDEi0o",
+          "title": "ATLANTA UNITED vs. INTER MIAMI CF (9/05/2026)",
+          "published": "2026-10-21T07:59:55.980Z",
+          "channel": "Atlanta United FC",
+          "ageText": "2mo ago"
         }
       ],
       "source": "channel",
       "channelId": "UC8fg8L4X7qpQdHJgxpM4qxw",
-      "via": "feed",
-      "updatedAt": "2026-12-20T01:52:26.953Z"
+      "via": "videos tab",
+      "updatedAt": "2026-12-20T07:59:55.985Z"
     }
   ]
 }
