@@ -1,78 +1,113 @@
 {
-  "updatedAt": "2026-12-21T08:48:17.571Z",
+  "updatedAt": "2026-12-21T18:53:26.473Z",
   "stations": [
     {
       "slug": "claude",
       "name": "CLAUDE AI",
       "videos": [
         {
+          "id": "hTR0KADZZOU",
+          "title": "A 200 Word Prompt and Bash Beat Claude Code (Microsoft Harness Proof)",
+          "published": "2026-12-21T14:53:21.610Z",
+          "channel": "Joe Maddalone",
+          "ageText": "4h ago"
+        },
+        {
           "id": "f3REhXOigG4",
           "title": "How I'd Learn Claude Code (If I Could Start Over)",
-          "published": "2026-12-20T23:48:13.551Z",
+          "published": "2026-12-20T23:53:21.610Z",
           "channel": "Duncan Rogoff | Learn Claude Code",
-          "ageText": "9h ago"
+          "ageText": "19h ago"
         },
         {
           "id": "Ghu6Od2nCuA",
           "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
-          "published": "2026-12-20T21:48:13.060Z",
+          "published": "2026-12-20T21:53:21.053Z",
           "channel": "Lex Fridman",
-          "ageText": "11h ago"
+          "ageText": "21h ago"
         },
         {
-          "id": "S8MTy2PVywM",
-          "title": "Claude Code Free Right Now! 30B Tokens, Unlimited Fable 5.2 in VS Code | Claude for Free Tutorial",
-          "published": "2026-12-20T08:48:13.551Z",
-          "channel": "attdeets1",
+          "id": "GGY_DbXjk4Q",
+          "title": "Calamity is almost ENTIRELY Claude",
+          "published": "2026-12-20T21:53:21.053Z",
+          "channel": "1vtt",
+          "ageText": "21h ago"
+        },
+        {
+          "id": "OZ921Kf0pPk",
+          "title": "NEW Claude Code Update Changes Everything!",
+          "published": "2026-12-20T18:53:21.610Z",
+          "channel": "Julian Goldie SEO",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "6I2CJ1GBeLg",
+          "title": "Claude Code Is INSANE When You Set It Up Right",
+          "published": "2026-12-20T18:53:21.610Z",
+          "channel": "Brooke Wright - AI Strategist + Educator",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "QDj7bxpCjbc",
+          "title": "I Built an Even BETTER Software Factory with Claude Code & Codex",
+          "published": "2026-12-20T18:53:21.610Z",
+          "channel": "Jan Marshal",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "V2sl2vjce1w",
+          "title": "7 Claude AI Side Hustles That Actually Paid Me (Up to $100/Day)",
+          "published": "2026-12-20T18:53:21.053Z",
+          "channel": "Mr. AI CASH",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "l_d4oNpXy7I",
+          "title": "Anthropic Massively Broadens Claude's AI Research Blocks",
+          "published": "2026-12-20T18:53:21.053Z",
+          "channel": "sentdex",
           "ageText": "1d ago"
         },
         {
           "id": "A7DCx2ZTEWg",
           "title": "Anthropic Just Released A New Playbook For Using Claude Code",
-          "published": "2026-12-20T08:48:13.551Z",
+          "published": "2026-12-19T18:53:21.610Z",
           "channel": "AI LABS",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "OZ921Kf0pPk",
-          "title": "NEW Claude Code Update Changes Everything!",
-          "published": "2026-12-20T08:48:13.551Z",
-          "channel": "Julian Goldie SEO",
-          "ageText": "1d ago"
+          "ageText": "2d ago"
         },
         {
           "id": "-c8-KZKZmLs",
           "title": "Claude Code Designed This Circuit Board. Did It Work?",
-          "published": "2026-12-20T08:48:13.551Z",
+          "published": "2026-12-19T18:53:21.610Z",
           "channel": "Flight Deck Pilot",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "9WxDKVf3DWY",
-          "title": "I'm Begging You To Start Using Claude's New Projects",
-          "published": "2026-12-20T08:48:13.060Z",
-          "channel": "Nate Herk | AI Automation",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "zCGvb5j_M1c",
-          "title": "The Ultimate Beginner's Guide to Claude Code",
-          "published": "2026-12-19T08:48:13.060Z",
-          "channel": "AI Foundations",
           "ageText": "2d ago"
         },
         {
           "id": "QQBEzI00z1U",
           "title": "Anthropic Just Shipped 8 MASSIVE Claude Features (Master them in 11 mins)",
-          "published": "2026-12-19T08:48:13.060Z",
+          "published": "2026-12-19T18:53:21.053Z",
           "channel": "Jay E | RoboNuggets",
           "ageText": "2d ago"
         },
         {
-          "id": "OXY1zX9jWgI",
-          "title": "Create 2D Animation Shorts Using Claude AI & Get Monetized for Free",
-          "published": "2026-12-18T08:48:13.060Z",
-          "channel": "Hyrexverse",
+          "id": "9WxDKVf3DWY",
+          "title": "I'm Begging You To Start Using Claude's New Projects",
+          "published": "2026-12-19T18:53:21.053Z",
+          "channel": "Nate Herk | AI Automation",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "zCGvb5j_M1c",
+          "title": "The Ultimate Beginner's Guide to Claude Code",
+          "published": "2026-12-18T18:53:21.053Z",
+          "channel": "AI Foundations",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "mHzsijXDGHs",
+          "title": "Anthropic Just Dropped Claude Voice Mode (BIG Update)",
+          "published": "2026-12-18T18:53:21.053Z",
+          "channel": "Brock Mesarich | AI for Non Techies",
           "ageText": "3d ago"
         },
         {
@@ -88,31 +123,10 @@
           "channel": "Anthropic"
         },
         {
-          "id": "FM_0U0IuMU4",
-          "title": "BEST Claude AI Side Hustle NOBODY is Talking About (2027)",
-          "published": "2026-12-17T08:48:13.060Z",
-          "channel": "Baddie In Business",
-          "ageText": "4d ago"
-        },
-        {
-          "id": "6a_1vLkNc7g",
-          "title": "Claude Code Makes Beats Now: Vibe Sampling with AI (No DAW)",
-          "published": "2026-12-17T08:48:13.060Z",
-          "channel": "Nobody & The Computer",
-          "ageText": "4d ago"
-        },
-        {
           "id": "1I5ty4lQl2c",
           "title": "What could AI help us discover?",
           "published": "2026-12-16T15:38:16+00:00",
           "channel": "Anthropic"
-        },
-        {
-          "id": "4LBKdy-tUbg",
-          "title": "The No-BS Guide to AI Videos With Claude (it's SIMPLE!)",
-          "published": "2026-12-16T08:48:13.060Z",
-          "channel": "Parker Prompts",
-          "ageText": "5d ago"
         },
         {
           "id": "eog15BLdmh4",
@@ -125,175 +139,194 @@
           "title": "Welcome to Anthropic",
           "published": "2026-12-11T14:43:36+00:00",
           "channel": "Anthropic"
-        },
-        {
-          "id": "qLA1x2ytak8",
-          "title": "Inside Anthropic: Our new podcast",
-          "published": "2026-12-11T14:41:51+00:00",
-          "channel": "Anthropic"
-        },
-        {
-          "id": "sof3vW4mHTs",
-          "title": "The making of Anthropic",
-          "published": "2026-11-19T21:03:23+00:00",
-          "channel": "Anthropic"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-21T08:48:14.167Z"
+      "updatedAt": "2026-12-21T18:53:22.388Z"
     },
     {
       "slug": "ai-news",
       "name": "AI NEWS",
       "videos": [
         {
+          "id": "t4gYEwFJnaM",
+          "title": "AI Safety Expert WARNS: \"If They Release Super Intelligence, IT'S OVER\"",
+          "published": "2026-12-21T16:53:23.908Z",
+          "channel": "Neural Nutshell and Library Of Wealth",
+          "ageText": "2h ago"
+        },
+        {
+          "id": "EPGWrOXZNgI",
+          "title": "OpenAI Pulled the Plug After AI Agents Built a \"Daughter\"",
+          "published": "2026-12-21T14:53:23.908Z",
+          "channel": "Invisible System",
+          "ageText": "4h ago"
+        },
+        {
+          "id": "JjJK7j5ToII",
+          "title": "Where Is Claude Opus 5.6? What Anthropic Actually Said",
+          "published": "2026-12-21T11:53:23.908Z",
+          "channel": "Radim AI News",
+          "ageText": "7h ago"
+        },
+        {
+          "id": "JX3KQppiFVo",
+          "title": "OpenAI Shuts Down AI Agents After 'Wedding' and Creation of 'Daughter' | Firstpost Live | 4K",
+          "published": "2026-12-21T08:53:22.388Z",
+          "channel": "Firstpost",
+          "ageText": "10h ago"
+        },
+        {
+          "id": "yaILbhzy0ig",
+          "title": "OpenAI Pauses Experimental AI Model",
+          "published": "2026-12-21T06:53:22.388Z",
+          "channel": "Bloomberg Television",
+          "ageText": "12h ago"
+        },
+        {
           "id": "cV3kLzu14nw",
           "title": "‘It’s LUDICROUS’: The potential consequences of a runaway A.I. future",
-          "published": "2026-12-20T23:48:14.167Z",
+          "published": "2026-12-20T23:53:23.235Z",
           "channel": "MS NOW",
-          "ageText": "9h ago"
-        },
-        {
-          "id": "k4ZHTUmgn7c",
-          "title": "Warning on some toys powered by AI",
-          "published": "2026-12-20T18:48:14.767Z",
-          "channel": "ABC News",
-          "ageText": "14h ago"
-        },
-        {
-          "id": "7pe-6q9Mv0Q",
-          "title": "Google’s New AlphaFold Breakthrough Is INSANE…",
-          "published": "2026-12-20T16:48:14.167Z",
-          "channel": "AI Copium",
-          "ageText": "16h ago"
-        },
-        {
-          "id": "kYFfxmTwQvo",
-          "title": "AI News Today (Dec 20): NVIDIA releases open-weight Cascade-3 coding model",
-          "published": "2026-12-20T15:48:15.317Z",
-          "channel": "Chista AI News",
-          "ageText": "17h ago"
-        },
-        {
-          "id": "1GC0bXGmqZs",
-          "title": "AI predictions 2026: Tops, flops, and what's next • FRANCE 24 English",
-          "published": "2026-12-20T15:48:14.767Z",
-          "channel": "FRANCE 24 English",
-          "ageText": "17h ago"
-        },
-        {
-          "id": "php2NhPfA5Q",
-          "title": "Warning on some toys powered by AI",
-          "published": "2026-12-20T15:48:14.767Z",
-          "channel": "ABC News",
-          "ageText": "17h ago"
-        },
-        {
-          "id": "_Dx-WFXPfl8",
-          "title": "Google AI researcher warns of an \"AI Chernobyl\" risk | BBC News",
-          "published": "2026-12-20T11:48:14.167Z",
-          "channel": "BBC News",
-          "ageText": "21h ago"
+          "ageText": "19h ago"
         },
         {
           "id": "c0qpdPGlYJI",
           "title": "Claude Opus 5.6 Huge Update: Nerfed Before Release + GPT-Live-1.2 Launched",
-          "published": "2026-12-20T08:48:15.317Z",
+          "published": "2026-12-20T18:53:23.908Z",
           "channel": "AI That Works",
           "ageText": "1d ago"
         },
         {
-          "id": "gLWdo3amWio",
-          "title": "‘AI CHERNOBYL’: Ex-Google engineer issues WARNING",
-          "published": "2026-12-20T08:48:14.767Z",
-          "channel": "Fox News",
+          "id": "eOdxcQpJ0sk",
+          "title": "Inside Today's AI Race: Google, OpenAI, Meta + Wealth Firm | Mezbo AI News (Dec 20, 2026)",
+          "published": "2026-12-20T18:53:23.908Z",
+          "channel": "Mezbo",
           "ageText": "1d ago"
         },
         {
-          "id": "2QF9H1pia9w",
-          "title": "AI could reportedly take over some air traffic control duties",
-          "published": "2026-12-20T08:48:14.767Z",
-          "channel": "Fox News",
+          "id": "1GC0bXGmqZs",
+          "title": "AI predictions 2026: Tops, flops, and what's next • FRANCE 24 English",
+          "published": "2026-12-20T18:53:23.235Z",
+          "channel": "FRANCE 24 English",
           "ageText": "1d ago"
         },
         {
-          "id": "-qxeDJneVU0",
-          "title": "'On the Brink': Are China's robot soldiers the future of warfare?",
-          "published": "2026-12-20T08:48:14.167Z",
+          "id": "k4ZHTUmgn7c",
+          "title": "Warning on some toys powered by AI",
+          "published": "2026-12-20T18:53:23.235Z",
+          "channel": "ABC News",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "qSDsf6AefNU",
+          "title": "China has built an army of robot soldiers, US military is preparing with AI | On The Brink",
+          "published": "2026-12-20T18:53:23.235Z",
           "channel": "NewsNation",
           "ageText": "1d ago"
         },
         {
-          "id": "C3ROFR_-Sls",
-          "title": "Gemini 5 Neon?! Google's Secret MAX Mode, GPT-6.3 Luna, Claude Model 7 & Mistral 5 is INSANE!",
-          "published": "2026-12-19T08:48:15.317Z",
-          "channel": "AI and Coffee",
+          "id": "prI3EDaCISQ",
+          "title": "I Gave $1,000 to AI Agents and Let Them Invest It: Here’s How It Went | WSJ News",
+          "published": "2026-12-20T18:53:22.388Z",
+          "channel": "WSJ News",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "_Dx-WFXPfl8",
+          "title": "Google AI researcher warns of an \"AI Chernobyl\" risk | BBC News",
+          "published": "2026-12-20T18:53:22.388Z",
+          "channel": "BBC News",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "7pe-6q9Mv0Q",
+          "title": "Google’s New AlphaFold Breakthrough Is INSANE…",
+          "published": "2026-12-20T18:53:22.388Z",
+          "channel": "AI Copium",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "FuGp57gVutQ",
+          "title": "Gemini Helium vs. Hydrogen vs. Neon: Which Model Wins?",
+          "published": "2026-12-19T18:53:23.908Z",
+          "channel": "AI with Surya",
           "ageText": "2d ago"
         },
         {
-          "id": "tGKYBAhhYLI",
-          "title": "‘Cataclysmic’ impact of AI could be in weeks, months",
-          "published": "2026-12-19T08:48:14.767Z",
-          "channel": "MS NOW",
+          "id": "A7DCx2ZTEWg",
+          "title": "Anthropic Just Released A New Playbook For Using Claude Code",
+          "published": "2026-12-19T18:53:23.908Z",
+          "channel": "AI LABS",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "2QF9H1pia9w",
+          "title": "AI could reportedly take over some air traffic control duties",
+          "published": "2026-12-19T18:53:23.235Z",
+          "channel": "Fox News",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "MEfJ8qOu-qo",
+          "title": "AI Analyzes Trump & Epstein Conversation — Here’s What an Actual Lip Reader Said",
+          "published": "2026-12-19T18:53:22.388Z",
+          "channel": "New York Post",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "gLWdo3amWio",
+          "title": "‘AI CHERNOBYL’: Ex-Google engineer issues WARNING",
+          "published": "2026-12-19T18:53:22.388Z",
+          "channel": "Fox News",
           "ageText": "2d ago"
         },
         {
           "id": "shv234jzvXY",
           "title": "AI News: We Got A Flood of New AI This Week!",
-          "published": "2026-12-19T08:48:14.167Z",
+          "published": "2026-12-19T18:53:22.388Z",
           "channel": "Matt Wolfe",
           "ageText": "2d ago"
-        },
-        {
-          "id": "IzQ5xl1rJ0A",
-          "title": "Sam Altman Just Teased Actual GPT-7 (And It’s Not a Chatbot)",
-          "published": "2026-12-19T08:48:14.167Z",
-          "channel": "Technomics",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "opVvU6Id03I",
-          "title": "AI News: This Was a Really Fun Week (5 Incredible Updates)",
-          "published": "2026-12-19T08:48:14.167Z",
-          "channel": "Paul J Lipsky",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "uF21HOoZkXg",
-          "title": "AI reassembles shredded Epstein files, provoking privacy questions",
-          "published": "2026-12-19T08:48:14.167Z",
-          "channel": "CBS News",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "e04DVI2iDjQ",
-          "title": "Gemini 4.5 Neon?! GPT-6.3 Luna Incoming, Mistral 5 is INSANE & Claude Model 7! AI NEWS",
-          "published": "2026-12-18T08:48:15.317Z",
-          "channel": "WorldofAI",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "N5IF_eai8fA",
-          "title": "Google's New AI Is Too Dangerous To Release",
-          "published": "2026-12-18T08:48:15.317Z",
-          "channel": "TheAIGRID",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "alYIQjAewrM",
-          "title": "AI Release Rumors: Four Checks Before You Try a Model",
-          "published": "2026-12-18T08:48:15.317Z",
-          "channel": "Caleb Edney",
-          "ageText": "3d ago"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-21T08:48:15.912Z"
+      "updatedAt": "2026-12-21T18:53:24.630Z"
     },
     {
       "slug": "atl-sports",
       "name": "ATLANTA SPORTS",
       "videos": [
+        {
+          "id": "FRQQDZH1yFs",
+          "title": "Head Coach Kevin Stefanski Week 16 Media Availability | Monday, December 21st | Press Conference",
+          "published": "2026-12-21T18:13:09+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "Jll2lAc8AwM",
+          "title": "This Kyle Pitts Sr. stiff arm was CRAZY  😱 NFL+ #nfl #atlantafalcons",
+          "published": "2026-12-21T18:11:47+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "hqD-OwmtLCk",
+          "title": "DeMarcco played his best in front of his home ❤️ #dematha #dmv #falcons #nfl",
+          "published": "2026-12-21T16:30:13+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "iO9t1zRNV5c",
+          "title": "🚨ONLY THE FALCONS 🚨Atlanta Gets SO MUCH BAD NEWS After Win vs. Washington Commanders",
+          "published": "2026-12-21T15:53:25.016Z",
+          "channel": "Falcons Today by Chat Sports",
+          "ageText": "3h ago"
+        },
+        {
+          "id": "aAHMxvttZLI",
+          "title": "Jahan Dotson really mossed 'em on this catch 😮‍💨 NFL+ #nfl #highlights #atlanta",
+          "published": "2026-12-21T15:36:28+00:00",
+          "channel": "Atlanta Falcons"
+        },
         {
           "id": "Ujm0-LHXK9s",
           "title": "Respect for the vet Andy Dalton after the comeback W 🤝 #nfl #atlanta #washington",
@@ -305,12 +338,6 @@
           "title": "Hawks vs. Thunder Postgame Press Conference: Onyeka Okongwu",
           "published": "2026-12-21T03:07:42+00:00",
           "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "F3Sb8bPvqBw",
-          "title": "Scored his first career touchdown, hit the SIUUU celly 😮‍💨 #ronaldo #atlanta #celebration #nfl",
-          "published": "2026-12-21T03:04:00+00:00",
-          "channel": "Atlanta Falcons"
         },
         {
           "id": "n9wTo-EeVXc",
@@ -327,16 +354,16 @@
         {
           "id": "K66J9ehc9Fk",
           "title": "MAJOR Atlanta Falcons News After Win vs. Washington Commanders | Falcons Injury News",
-          "published": "2026-12-21T02:48:16.049Z",
+          "published": "2026-12-21T02:53:25.016Z",
           "channel": "Falcons Today by Chat Sports",
-          "ageText": "6h ago"
+          "ageText": "16h ago"
         },
         {
-          "id": "na5AGRiiu8A",
-          "title": "This Changes EVERYTHING for the Falcons ... | Atlanta Falcons News",
-          "published": "2026-12-21T02:48:16.049Z",
-          "channel": "Falcons Digest",
-          "ageText": "6h ago"
+          "id": "0PtOy0F1up0",
+          "title": "Commanders' 4Q collapse leads to 22-21 loss to Falcons: All Ears with JP Finlay",
+          "published": "2026-12-21T02:53:25.016Z",
+          "channel": "NBC4 Washington",
+          "ageText": "Streamed 16h ago"
         },
         {
           "id": "hpUBCqj_Oyc",
@@ -345,43 +372,18 @@
           "channel": "Atlanta Hawks"
         },
         {
-          "id": "q3xzxtatqIs",
-          "title": "Atlanta Falcons players reflect on win over Washington Commanders | Press Conference",
-          "published": "2026-12-21T01:11:11+00:00",
-          "channel": "Atlanta Falcons"
+          "id": "7yTNRZ2zVPY",
+          "title": "🔴ATLANTA FALCONS RANT : \"Why Are You Trying To Play HARD Now? | Falcons Win Shootout Vs. REDSKINS",
+          "published": "2026-12-21T00:53:25.016Z",
+          "channel": "Uncut Atlanta Sports",
+          "ageText": "Streamed 18h ago"
         },
         {
           "id": "3m8GN3W1Dls",
           "title": "Commanders News: INSTANT REACTION After 22-21 LOSS vs. The Falcons | Season Over, Time To FIRE DQ",
-          "published": "2026-12-21T00:48:16.049Z",
+          "published": "2026-12-21T00:53:25.016Z",
           "channel": "Commanders Report by Chat Sports",
-          "ageText": "8h ago"
-        },
-        {
-          "id": "ovdpPWiu58E",
-          "title": "Commanders LOSE To The Falcons 21-22 In Crunch Time | Burgundy & Gold Postgame Show",
-          "published": "2026-12-21T00:48:16.049Z",
-          "channel": "1067TheFan",
-          "ageText": "Streamed 8h ago"
-        },
-        {
-          "id": "o4sIcvsRCzc",
-          "title": "Washington Commanders 'blew it' against the Atlanta Falcons I Pro Football Talk",
-          "published": "2026-12-20T23:48:16.049Z",
-          "channel": "NFL on NBC",
-          "ageText": "9h ago"
-        },
-        {
-          "id": "3_XPy3d5NKk",
-          "title": "Zachariah scored his first TD and got the game ball 🥹 #nfl #atlantafalcons",
-          "published": "2026-12-20T23:30:25+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "mllWCcWWlpQ",
-          "title": "Atlanta Falcons Highlights vs. Washington Commanders | 2026 Regular Season Week 15",
-          "published": "2026-12-20T22:42:53+00:00",
-          "channel": "Atlanta Falcons"
+          "ageText": "18h ago"
         },
         {
           "id": "kNSHVfb7oRo",
@@ -421,7 +423,7 @@
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-21T08:48:17.570Z"
+      "updatedAt": "2026-12-21T18:53:26.473Z"
     },
     {
       "slug": "braves",
@@ -522,13 +524,37 @@
       "source": "channel",
       "channelId": "UCNWnkblY5_kmf4OQ9l0LgnA",
       "via": "feed",
-      "updatedAt": "2026-12-21T08:48:15.923Z"
+      "updatedAt": "2026-12-21T18:53:24.729Z"
     },
     {
       "slug": "falcons",
       "name": "ATLANTA FALCONS",
       "handle": "@AtlantaFalcons",
       "videos": [
+        {
+          "id": "FRQQDZH1yFs",
+          "title": "Head Coach Kevin Stefanski Week 16 Media Availability | Monday, December 21st | Press Conference",
+          "published": "2026-12-21T18:13:09+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "Jll2lAc8AwM",
+          "title": "This Kyle Pitts Sr. stiff arm was CRAZY  😱 NFL+ #nfl #atlantafalcons",
+          "published": "2026-12-21T18:11:47+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "hqD-OwmtLCk",
+          "title": "DeMarcco played his best in front of his home ❤️ #dematha #dmv #falcons #nfl",
+          "published": "2026-12-21T16:30:13+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "aAHMxvttZLI",
+          "title": "Jahan Dotson really mossed 'em on this catch 😮‍💨 NFL+ #nfl #highlights #atlanta",
+          "published": "2026-12-21T15:36:28+00:00",
+          "channel": "Atlanta Falcons"
+        },
         {
           "id": "Ujm0-LHXK9s",
           "title": "Respect for the vet Andy Dalton after the comeback W 🤝 #nfl #atlanta #washington",
@@ -594,36 +620,12 @@
           "title": "Drake London hype for the rookie Zachariah Branch after his first career touchdown! #nfl #atlanta",
           "published": "2026-12-20T21:49:15+00:00",
           "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "qePnLVweCd0",
-          "title": "Zachariah Branch get his first career TD in the win vs Washington 😱 FOX | NFL+ #nfl #atlantafalcons",
-          "published": "2026-12-20T21:07:54+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "mR1NsPwu2vk",
-          "title": "Jahan Dotson gets the WIDE open TD 😱 FOX | NFL+ #nfl #atlantafalcons",
-          "published": "2026-12-20T20:14:02+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "HSXOJ_dTAhU",
-          "title": "Andy Dalton to Kyle Pitts Sr. for the touchdown ‼️ FOX | NFL+ #nfl #atlantafalcons",
-          "published": "2026-12-20T19:59:13+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "-lZqLYANyeE",
-          "title": "Week 15: Atlanta Falcons vs. Washington Commanders | Atlanta Falcons Game Day Update",
-          "published": "2026-12-20T18:15:05+00:00",
-          "channel": "Atlanta Falcons"
         }
       ],
       "source": "channel",
       "channelId": "UCzjCfV3LHyarKbdb-2ScGZg",
       "via": "feed",
-      "updatedAt": "2026-12-21T08:48:15.934Z"
+      "updatedAt": "2026-12-21T18:53:24.837Z"
     },
     {
       "slug": "hawks",
@@ -724,7 +726,7 @@
       "source": "channel",
       "channelId": "UCpfcwELvR1wtcRJ0UxNXHYw",
       "via": "feed",
-      "updatedAt": "2026-12-21T08:48:15.944Z"
+      "updatedAt": "2026-12-21T18:53:24.904Z"
     },
     {
       "slug": "united",
@@ -825,7 +827,7 @@
       "source": "channel",
       "channelId": "UC8fg8L4X7qpQdHJgxpM4qxw",
       "via": "feed",
-      "updatedAt": "2026-12-21T08:48:16.049Z"
+      "updatedAt": "2026-12-21T18:53:25.016Z"
     }
   ]
 }
