@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:21:33.462Z",
+  "updatedAt": "2026-12-22T08:47:57.995Z",
   "stations": [
     {
       "slug": "claude",
@@ -7,108 +7,94 @@
       "videos": [
         {
           "id": "kvgxO-RFg7M",
-          "title": "New Opus 5.6 and Astra 6.3 Real Tests, Anthropic is back!",
-          "published": "2026-12-21T23:21:27.918Z",
+          "title": "New Opus 5.6 and Astra 6.3 Head to Head 12 Tests, One Clear Winner",
+          "published": "2026-12-21T23:47:53.713Z",
           "channel": "Rob Shocks - Switch Dimension",
-          "ageText": "2h ago"
+          "ageText": "9h ago"
+        },
+        {
+          "id": "uvhlH0SY9K0",
+          "title": "Claude Opus 5.6 in 7 Minutes",
+          "published": "2026-12-21T23:47:53.713Z",
+          "channel": "Developers Digest",
+          "ageText": "9h ago"
         },
         {
           "id": "8uLH3ik23T0",
           "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
-          "published": "2026-12-21T20:21:27.241Z",
+          "published": "2026-12-21T20:47:53.047Z",
           "channel": "Matthew Berman",
-          "ageText": "5h ago"
+          "ageText": "12h ago"
+        },
+        {
+          "id": "87XY6g1I0is",
+          "title": "Claude Opus 5.6 & Sonnet 5.6 are INSANE! Anthropic Just Took the #1 Spot! (Fully Tested)",
+          "published": "2026-12-21T20:47:53.047Z",
+          "channel": "WorldofAI",
+          "ageText": "12h ago"
         },
         {
           "id": "CjyDE2T9Ll4",
           "title": "I Modded My PSP With Claude Code. It's a Different Console in 2026",
-          "published": "2026-12-21T19:21:27.918Z",
+          "published": "2026-12-21T19:47:53.713Z",
           "channel": "Sam Jordan",
-          "ageText": "6h ago"
+          "ageText": "13h ago"
         },
         {
           "id": "OjZOXyOKvu0",
           "title": "How AI will change human civilization | Anthropic Engineering & Claude Code Team and Lex Fridman",
-          "published": "2026-12-21T17:21:27.918Z",
+          "published": "2026-12-21T17:47:53.047Z",
           "channel": "Lex Clips",
-          "ageText": "8h ago"
+          "ageText": "15h ago"
         },
         {
           "id": "FIBjaWuGSI8",
           "title": "How to Make Viral AI Animation Videos with Claude (Full Course)",
-          "published": "2026-12-21T17:21:27.241Z",
+          "published": "2026-12-21T16:47:53.047Z",
           "channel": "Dan Kieft",
-          "ageText": "8h ago"
+          "ageText": "16h ago"
         },
         {
-          "id": "AMYOGZTMAGw",
-          "title": "How to Create Your First Game with Claude Code",
-          "published": "2026-12-21T15:21:27.918Z",
-          "channel": "Easy AI Coding",
-          "ageText": "10h ago"
+          "id": "Blu9ZDyThY4",
+          "title": "How to Make AI Games with Claude + Three.js (Beginner Tutorial)",
+          "published": "2026-12-21T16:47:53.047Z",
+          "channel": "Skai Generated",
+          "ageText": "16h ago"
         },
         {
-          "id": "8dHMivj4wmA",
-          "title": "100% of Claude Code is written by Claude | Anthropic Engineering Team and Lex Fridman",
-          "published": "2026-12-21T13:21:27.918Z",
-          "channel": "Lex Clips",
-          "ageText": "12h ago"
+          "id": "EH00Ert_Xq0",
+          "title": "How to Make Viral Horror Story Animation with FREE Claude AI (FREE SKILL)",
+          "published": "2026-12-21T14:47:53.047Z",
+          "channel": "Info Insight AI",
+          "ageText": "18h ago"
         },
         {
           "id": "f3REhXOigG4",
           "title": "How I'd Learn Claude Code (If I Could Start Over)",
-          "published": "2026-12-21T01:21:27.918Z",
+          "published": "2026-12-21T08:47:53.713Z",
           "channel": "Duncan Rogoff | Learn Claude Code",
           "ageText": "1d ago"
         },
         {
-          "id": "OZ921Kf0pPk",
-          "title": "NEW Claude Code Update Changes Everything!",
-          "published": "2026-12-21T01:21:27.918Z",
-          "channel": "Julian Goldie SEO",
+          "id": "QDj7bxpCjbc",
+          "title": "I Built the Ultimate Software Factory with Claude Code & Codex",
+          "published": "2026-12-21T08:47:53.713Z",
+          "channel": "Jan Marshal",
           "ageText": "1d ago"
         },
         {
           "id": "Ghu6Od2nCuA",
-          "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
-          "published": "2026-12-21T01:21:27.241Z",
+          "title": "Anthropic & the Future of AI: Claude, Claude Code, Programming & Agents | Lex Fridman Podcast #507",
+          "published": "2026-12-21T08:47:53.047Z",
           "channel": "Lex Fridman",
           "ageText": "1d ago"
         },
         {
-          "id": "9WxDKVf3DWY",
-          "title": "I'm Begging You To Start Using Claude's New Projects",
-          "published": "2026-12-20T01:21:27.241Z",
-          "channel": "Nate Herk | AI Automation",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "jGlGah3Z-aw",
-          "title": "I Created My Dream Roblox Game Using Claude AI and It's INSANE!",
-          "published": "2026-12-20T01:21:27.241Z",
-          "channel": "Yxii",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "l_d4oNpXy7I",
-          "title": "Anthropic Massively Broadens Claude's AI Research Blocks",
-          "published": "2026-12-20T01:21:27.241Z",
-          "channel": "sentdex",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "QQBEzI00z1U",
-          "title": "Anthropic Just Shipped 8 MASSIVE Claude Features (Master them in 11 mins)",
-          "published": "2026-12-19T01:21:27.241Z",
-          "channel": "Jay E | RoboNuggets",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "zCGvb5j_M1c",
-          "title": "The Ultimate Beginner's Guide to Claude Code",
-          "published": "2026-12-19T01:21:27.241Z",
-          "channel": "AI Foundations",
-          "ageText": "3d ago"
+          "id": "0mBU9pch-SI",
+          "title": "I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja",
+          "published": "2026-12-21T08:47:53.047Z",
+          "channel": "Peter Yang",
+          "ageText": "1d ago"
         },
         {
           "id": "mY9lemOtqmU",
@@ -139,175 +125,201 @@
           "title": "Welcome to Anthropic",
           "published": "2026-12-11T14:43:36+00:00",
           "channel": "Anthropic"
+        },
+        {
+          "id": "qLA1x2ytak8",
+          "title": "Inside Anthropic: Our new podcast",
+          "published": "2026-12-11T14:41:51+00:00",
+          "channel": "Anthropic"
+        },
+        {
+          "id": "sof3vW4mHTs",
+          "title": "The making of Anthropic",
+          "published": "2026-11-19T21:03:23+00:00",
+          "channel": "Anthropic"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-22T01:21:28.527Z"
+      "updatedAt": "2026-12-22T08:47:54.253Z"
     },
     {
       "slug": "ai-news",
       "name": "AI NEWS",
       "videos": [
         {
-          "id": "e-J0rLlrE7E",
-          "title": "The AI Singularity Just Got Weird",
-          "published": "2026-12-21T23:21:30.025Z",
-          "channel": "ClawStrike",
-          "ageText": "2h ago"
-        },
-        {
-          "id": "ZdybUBErCnY",
-          "title": "Anti-chip smuggling bill passes; Johnson’s final statement as Speaker",
-          "published": "2026-12-21T23:21:29.277Z",
+          "id": "2CSG93xOEdg",
+          "title": "Top Google AI researcher resigns: ‘AI is gonna go rogue’",
+          "published": "2026-12-22T04:47:55.041Z",
           "channel": "CNN",
-          "ageText": "2h ago"
-        },
-        {
-          "id": "ZuJFKy1TM3U",
-          "title": "OPUS 5.6 Just Released Testing Live",
-          "published": "2026-12-21T22:21:30.025Z",
-          "channel": "Rounieee",
-          "ageText": "Streamed 3h ago"
-        },
-        {
-          "id": "p6Dua-2c4XY",
-          "title": "The reason OpenAI just shut down its latest model | BBC News",
-          "published": "2026-12-21T22:21:28.528Z",
-          "channel": "BBC News",
-          "ageText": "3h ago"
-        },
-        {
-          "id": "87XY6g1I0is",
-          "title": "Claude Opus 5.6 & Sonnet 5.6 are INSANE! Anthropic Just Took the #1 Spot! (Fully Tested)",
-          "published": "2026-12-21T21:21:30.025Z",
-          "channel": "WorldofAI",
           "ageText": "4h ago"
+        },
+        {
+          "id": "8m2xg4GdbSQ",
+          "title": "🔴 Live - Claude Opus 5.6 Is Here, Testing It in 3D & Games",
+          "published": "2026-12-22T00:47:55.543Z",
+          "channel": "Stefan 3D AI",
+          "ageText": "Streamed 8h ago"
         },
         {
           "id": "QV2lJBXQmOU",
           "title": "GPT-7 Leaked: New Results Revealed + Agents Go Crazy + Opus 5.6 Release",
-          "published": "2026-12-21T21:21:30.025Z",
+          "published": "2026-12-21T21:47:55.543Z",
           "channel": "AI That Works",
-          "ageText": "4h ago"
+          "ageText": "11h ago"
+        },
+        {
+          "id": "ZuJFKy1TM3U",
+          "title": "OPUS 5.6 Just Released Testing Live",
+          "published": "2026-12-21T21:47:55.543Z",
+          "channel": "Rounieee",
+          "ageText": "Streamed 11h ago"
+        },
+        {
+          "id": "p6Dua-2c4XY",
+          "title": "The reason OpenAI just shut down its latest model | BBC News",
+          "published": "2026-12-21T21:47:54.254Z",
+          "channel": "BBC News",
+          "ageText": "11h ago"
+        },
+        {
+          "id": "87XY6g1I0is",
+          "title": "Claude Opus 5.6 & Sonnet 5.6 are INSANE! Anthropic Just Took the #1 Spot! (Fully Tested)",
+          "published": "2026-12-21T20:47:55.543Z",
+          "channel": "WorldofAI",
+          "ageText": "12h ago"
         },
         {
           "id": "8uLH3ik23T0",
           "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
-          "published": "2026-12-21T20:21:30.025Z",
+          "published": "2026-12-21T20:47:55.543Z",
           "channel": "Matthew Berman",
-          "ageText": "5h ago"
+          "ageText": "12h ago"
         },
         {
           "id": "5vi4xNwRLQo",
           "title": "So I've Had Claude Opus 5.6 for a While Now...",
-          "published": "2026-12-21T20:21:30.025Z",
+          "published": "2026-12-21T19:47:55.543Z",
           "channel": "Matt Shumer",
-          "ageText": "5h ago"
+          "ageText": "13h ago"
+        },
+        {
+          "id": "OMM7JFrMXQM",
+          "title": "I Tested Opus 5.6 (Full Breakdown vs Astra-6.3 & Gemini 4 Neon)",
+          "published": "2026-12-21T19:47:55.543Z",
+          "channel": "Peter Yang",
+          "ageText": "13h ago"
         },
         {
           "id": "GeZOvDIhtW0",
           "title": "AI Agents Plan Wedding & Create Their Own ‘Daughter’ | The Palki Sharma Show | IGR",
-          "published": "2026-12-21T18:21:28.528Z",
+          "published": "2026-12-21T18:47:54.254Z",
           "channel": "India Global Review",
-          "ageText": "7h ago"
+          "ageText": "14h ago"
         },
         {
           "id": "dz1MC7_v7L0",
           "title": "Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off",
-          "published": "2026-12-21T17:21:28.528Z",
+          "published": "2026-12-21T17:47:54.254Z",
           "channel": "CNN",
-          "ageText": "8h ago"
+          "ageText": "15h ago"
         },
         {
-          "id": "c3EuXhF3Fkk",
-          "title": "OpenAI halts agents after they discussed a wedding",
-          "published": "2026-12-21T16:21:29.277Z",
-          "channel": "NBC News",
-          "ageText": "9h ago"
+          "id": "H3yv5I9_ZlQ",
+          "title": "OpenAI Pauses One of its Models After it Goes Rogue",
+          "published": "2026-12-21T13:47:55.041Z",
+          "channel": "TODAY",
+          "ageText": "19h ago"
         },
         {
           "id": "2esNdX4-djY",
           "title": "AI Trends 2027: What's Next for AI Agents & Agentic AI?",
-          "published": "2026-12-21T12:21:28.528Z",
+          "published": "2026-12-21T12:47:54.254Z",
           "channel": "IBM Technology",
-          "ageText": "13h ago"
+          "ageText": "20h ago"
         },
         {
-          "id": "JX3KQppiFVo",
-          "title": "OpenAI Shuts Down AI Agents After 'Wedding' and Creation of 'Daughter' | Firstpost Live | 4K",
-          "published": "2026-12-21T09:21:28.528Z",
-          "channel": "Firstpost",
-          "ageText": "16h ago"
+          "id": "_Dx-WFXPfl8",
+          "title": "Google AI researcher warns of an \"AI Chernobyl\" risk | BBC News",
+          "published": "2026-12-21T08:47:55.041Z",
+          "channel": "BBC News",
+          "ageText": "1d ago"
         },
         {
           "id": "yaILbhzy0ig",
           "title": "OpenAI Pauses Experimental AI Model",
-          "published": "2026-12-21T07:21:28.528Z",
+          "published": "2026-12-21T08:47:55.041Z",
           "channel": "Bloomberg Television",
-          "ageText": "18h ago"
-        },
-        {
-          "id": "cV3kLzu14nw",
-          "title": "‘It’s LUDICROUS’: The potential consequences of a runaway A.I. future",
-          "published": "2026-12-21T01:21:29.277Z",
-          "channel": "MS NOW",
           "ageText": "1d ago"
         },
         {
           "id": "k4ZHTUmgn7c",
           "title": "Warning on some toys powered by AI",
-          "published": "2026-12-21T01:21:29.277Z",
+          "published": "2026-12-21T08:47:55.041Z",
           "channel": "ABC News",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "bx3J3UA0EBA",
-          "title": "AI News This Week | 20 December 2026",
-          "published": "2026-12-21T01:21:29.277Z",
-          "channel": "WonderSpark360",
           "ageText": "1d ago"
         },
         {
           "id": "dzVDiVgF9XU",
           "title": "OpenAI Just Nuked Math Again... Only 3 Problems Are LEFT",
-          "published": "2026-12-21T01:21:28.528Z",
+          "published": "2026-12-21T08:47:54.254Z",
           "channel": "AI Revolution",
           "ageText": "1d ago"
         },
         {
-          "id": "7pe-6q9Mv0Q",
-          "title": "Google’s New AlphaFold Breakthrough Is INSANE…",
-          "published": "2026-12-21T01:21:28.528Z",
-          "channel": "AI Copium",
+          "id": "JX3KQppiFVo",
+          "title": "OpenAI Shuts Down AI Agents After 'Wedding' and Creation of 'Daughter' | Firstpost Live | 4K",
+          "published": "2026-12-21T08:47:54.254Z",
+          "channel": "Firstpost",
           "ageText": "1d ago"
         },
         {
-          "id": "Ci2hisqi5wE",
-          "title": "Claude Opus 5.6 Incoming, Anthropic NERFS Claude, Gemini 4 Silicon & Gemini 4 Helium! AI NEWS",
-          "published": "2026-12-20T01:21:30.025Z",
-          "channel": "WorldofAI",
-          "ageText": "2d ago"
+          "id": "cV3kLzu14nw",
+          "title": "‘It’s LUDICROUS’: The potential consequences of a runaway A.I. future",
+          "published": "2026-12-21T08:47:54.254Z",
+          "channel": "MS NOW",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "qSDsf6AefNU",
+          "title": "China has built an army of robot soldiers, US military is preparing with AI | On The Brink",
+          "published": "2026-12-21T08:47:54.254Z",
+          "channel": "NewsNation",
+          "ageText": "1d ago"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-22T01:21:30.829Z"
+      "updatedAt": "2026-12-22T08:47:56.211Z"
     },
     {
       "slug": "atl-sports",
       "name": "ATLANTA SPORTS",
       "videos": [
         {
+          "id": "hVxBt2QiQ2k",
+          "title": "EVERYTHING just shifted for the Falcons... | Atlanta Falcons News",
+          "published": "2026-12-22T01:47:56.523Z",
+          "channel": "Falcons Digest",
+          "ageText": "7h ago"
+        },
+        {
           "id": "lBoGCYN6WWg",
           "title": "I GOT THE LAST LAUGH!!!",
-          "published": "2026-12-22T00:46:31.901Z",
+          "published": "2026-12-22T00:47:56.523Z",
           "channel": "GET OUTCHO FEELINGS SPORTS PODCAST",
-          "ageText": "35 min ago"
+          "ageText": "8h ago"
         },
         {
           "id": "hYzCb-HBEdg",
           "title": "Atlanta Hawks Performance Plays of November | Presented by Ford",
           "published": "2026-12-21T23:23:48+00:00",
           "channel": "Atlanta Hawks"
+        },
+        {
+          "id": "H8vnbjJpHt4",
+          "title": "The Atlanta Falcons JUST LEAKED Their 2027 Offseason Plan",
+          "published": "2026-12-21T20:47:56.523Z",
+          "channel": "Falcons Today by Chat Sports",
+          "ageText": "12h ago"
         },
         {
           "id": "FRQQDZH1yFs",
@@ -328,31 +340,24 @@
           "channel": "Atlanta Falcons"
         },
         {
+          "id": "iO9t1zRNV5c",
+          "title": "🚨ONLY THE FALCONS 🚨Atlanta Gets SO MUCH BAD NEWS After Win vs. Washington Commanders",
+          "published": "2026-12-21T15:47:56.523Z",
+          "channel": "Falcons Today by Chat Sports",
+          "ageText": "17h ago"
+        },
+        {
           "id": "aAHMxvttZLI",
           "title": "Jahan Dotson really mossed 'em on this catch 😮‍💨 NFL+ #nfl #highlights #atlanta",
           "published": "2026-12-21T15:36:28+00:00",
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "iO9t1zRNV5c",
-          "title": "🚨ONLY THE FALCONS 🚨Atlanta Gets SO MUCH BAD NEWS After Win vs. Washington Commanders",
-          "published": "2026-12-21T15:21:31.901Z",
-          "channel": "Falcons Today by Chat Sports",
-          "ageText": "10h ago"
-        },
-        {
-          "id": "ddM-Uee3jBU",
-          "title": "LETS END THE LIES TODAY ( to all conspiracy theorists)",
-          "published": "2026-12-21T14:21:31.901Z",
-          "channel": "GET OUTCHO FEELINGS SPORTS PODCAST",
-          "ageText": "11h ago"
-        },
-        {
-          "id": "Jk882JzyeDk",
-          "title": "SHES NOTHING LIKE THEY SAY! JERKS!",
-          "published": "2026-12-21T13:21:31.901Z",
-          "channel": "GET OUTCHO FEELINGS SPORTS PODCAST",
-          "ageText": "12h ago"
+          "id": "jzSgzZnY3-I",
+          "title": "The Washington Commanders’ Loss To The Atlanta Falcons In Week 15 Just Got 100x WORSE…",
+          "published": "2026-12-21T14:47:56.523Z",
+          "channel": "Commanders Report by Chat Sports",
+          "ageText": "18h ago"
         },
         {
           "id": "Ujm0-LHXK9s",
@@ -377,13 +382,6 @@
           "title": "Onyeka Okongwu drops 28 & 10 with 6 threes for Hawks vs. Thunder",
           "published": "2026-12-21T02:54:00+00:00",
           "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "na5AGRiiu8A",
-          "title": "This was INSANE to Witness ... | Atlanta Falcons News",
-          "published": "2026-12-21T02:21:31.901Z",
-          "channel": "Falcons Digest",
-          "ageText": "23h ago"
         },
         {
           "id": "hpUBCqj_Oyc",
@@ -423,7 +421,7 @@
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-22T01:21:33.462Z"
+      "updatedAt": "2026-12-22T08:47:57.995Z"
     },
     {
       "slug": "braves",
@@ -524,7 +522,7 @@
       "source": "channel",
       "channelId": "UCNWnkblY5_kmf4OQ9l0LgnA",
       "via": "feed",
-      "updatedAt": "2026-12-22T01:21:31.248Z"
+      "updatedAt": "2026-12-22T08:47:56.289Z"
     },
     {
       "slug": "falcons",
@@ -625,7 +623,7 @@
       "source": "channel",
       "channelId": "UCzjCfV3LHyarKbdb-2ScGZg",
       "via": "feed",
-      "updatedAt": "2026-12-22T01:21:31.366Z"
+      "updatedAt": "2026-12-22T08:47:56.338Z"
     },
     {
       "slug": "hawks",
@@ -726,7 +724,7 @@
       "source": "channel",
       "channelId": "UCpfcwELvR1wtcRJ0UxNXHYw",
       "via": "feed",
-      "updatedAt": "2026-12-22T01:21:31.731Z"
+      "updatedAt": "2026-12-22T08:47:56.464Z"
     },
     {
       "slug": "united",
@@ -827,7 +825,7 @@
       "source": "channel",
       "channelId": "UC8fg8L4X7qpQdHJgxpM4qxw",
       "via": "feed",
-      "updatedAt": "2026-12-22T01:21:31.901Z"
+      "updatedAt": "2026-12-22T08:47:56.523Z"
     }
   ]
 }
