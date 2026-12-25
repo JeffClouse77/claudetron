@@ -1,113 +1,120 @@
 {
-  "updatedAt": "2026-12-25T17:41:23.861Z",
+  "updatedAt": "2026-12-25T22:48:14.793Z",
   "stations": [
     {
       "slug": "claude",
       "name": "CLAUDE AI",
       "videos": [
         {
-          "id": "pBkuQq0sVy8",
-          "title": "They Said AI Couldn't 3D Print This Dragon. I Proved Them Wrong.",
-          "published": "2026-12-25T17:00:17.509Z",
-          "channel": "3D Jesus | 3D Printing & Design",
-          "ageText": "41 min ago"
+          "id": "f_WVML9rvpQ",
+          "title": "Claude Code's Founder just open-sourced his whole worklfow and it's crazy!",
+          "published": "2026-12-25T09:48:11.026Z",
+          "channel": "AICodeKing",
+          "ageText": "13h ago"
+        },
+        {
+          "id": "PBkk_NYlM38",
+          "title": "This GitHub's #1 Trending Tool Just Replaced Every Claude Code Workflow",
+          "published": "2026-12-24T22:48:11.026Z",
+          "channel": "AI LABS",
+          "ageText": "1d ago"
         },
         {
           "id": "eIv7XgyZaEc",
-          "title": "Your Claude Code & Hermes Skills Might Be Malware (Check Now)",
-          "published": "2026-12-24T17:41:18.164Z",
+          "title": "These Claude Skills Are Secretly Malware - Delete Them Now!",
+          "published": "2026-12-24T22:48:11.026Z",
           "channel": "Sharbel A.",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "N97U4-dZVYU",
+          "title": "Unfortunately, Claude Code’s Creator Has Just Changed AI Forever",
+          "published": "2026-12-24T22:48:11.026Z",
+          "channel": "StudyTech AI",
           "ageText": "1d ago"
         },
         {
           "id": "fQ3HZxFkZOI",
           "title": "How to Make a Full Documentary With Claude AI (Zero Editing!)",
-          "published": "2026-12-24T17:41:17.509Z",
+          "published": "2026-12-24T22:48:10.527Z",
           "channel": "Youri van Hofwegen",
           "ageText": "1d ago"
         },
         {
-          "id": "4XKU6lkfGZw",
-          "title": "Create Viral 3D Horror Story Video Using Claude AI & Get Monetized for Free",
-          "published": "2026-12-24T17:41:17.509Z",
-          "channel": "Hyrexverse",
+          "id": "HoMTjGnYY_s",
+          "title": "Can AI be conscious? | Anthropic Engineering & Claude Code Team and Lex Fridman",
+          "published": "2026-12-24T22:48:10.527Z",
+          "channel": "Lex Clips",
           "ageText": "1d ago"
         },
         {
-          "id": "M2l0WGZscEw",
-          "title": "Claude 3D Builds Is INSANE! AI Just Changed 3D Printing Forever!",
-          "published": "2026-12-24T17:41:17.509Z",
-          "channel": "3D Jesus | 3D Printing & Design",
-          "ageText": "1d ago"
+          "id": "vtI-k9Zt_LI",
+          "title": "Claude Code's Creator Just Revealed How He ACTUALLY Uses It",
+          "published": "2026-12-23T22:48:11.026Z",
+          "channel": "Nate Herk | AI Automation",
+          "ageText": "2d ago"
         },
         {
-          "id": "3dbVro5FV8A",
-          "title": "Make Any Viral Animated Videos with Claude AI on Mobile (10 Skills)",
-          "published": "2026-12-24T17:41:17.509Z",
-          "channel": "Rebelvids",
-          "ageText": "1d ago"
+          "id": "j0r60lS0BiU",
+          "title": "Claude Code 2.0 MASSIVE Upgrade! (HUGE NEW UPDATES)",
+          "published": "2026-12-23T22:48:11.026Z",
+          "channel": "WorldofAI",
+          "ageText": "2d ago"
         },
         {
           "id": "qH1I5qr3PD4",
           "title": "Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6)",
-          "published": "2026-12-23T17:41:18.164Z",
+          "published": "2026-12-23T22:48:11.026Z",
           "channel": "Peter Yang",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "79WJ0YNDY6E",
+          "title": "The Rules of Building Claude Skills Just Changed Forever",
+          "published": "2026-12-23T22:48:11.026Z",
+          "channel": "Nate Herk | AI Automation",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "M2l0WGZscEw",
+          "title": "Claude 3D Builds Is INSANE! AI Just Changed 3D Printing Forever!",
+          "published": "2026-12-23T22:48:10.527Z",
+          "channel": "3D Jesus | 3D Printing & Design",
           "ageText": "2d ago"
         },
         {
           "id": "MhsTy8BLGv8",
           "title": "The Best Claude AI Business Nobody is Talking About (Start in 2027)",
-          "published": "2026-12-23T17:41:17.509Z",
+          "published": "2026-12-23T22:48:10.527Z",
           "channel": "Patrick Dang",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "r4QuwMhPzg4",
-          "title": "How Claude Code works | Anthropic Engineering Team and Lex Fridman",
-          "published": "2026-12-23T17:41:17.509Z",
-          "channel": "Lex Clips",
           "ageText": "2d ago"
         },
         {
           "id": "_oBF8XqxoJA",
           "title": "Claude Opus 5.6 Is Out... The SMARTEST And DUMBEST AI At The Same Time",
-          "published": "2026-12-23T17:41:17.509Z",
+          "published": "2026-12-23T22:48:10.527Z",
           "channel": "AI Revolution",
           "ageText": "2d ago"
         },
         {
-          "id": "GSMXF1i7tus",
-          "title": "Claude Opus 5.6 and Sonnet 5.6 are GROUNDBREAKING!",
-          "published": "2026-12-22T17:41:18.164Z",
-          "channel": "Duncan Rogoff | Learn Claude Code",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "04MpTEsSTHE",
-          "title": "Did Anthropic just kill Rust?",
-          "published": "2026-12-22T17:41:18.164Z",
-          "channel": "Fireship",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "CjyDE2T9Ll4",
-          "title": "I Modded My PSP With Claude Code. It's a Different Console in 2026",
-          "published": "2026-12-22T17:41:18.164Z",
-          "channel": "Sam Jordan",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "Cj7aSNp1ITQ",
-          "title": "How to program - Claude Code creator explains | Anthropic Engineering Team and Lex Fridman",
-          "published": "2026-12-22T17:41:18.164Z",
+          "id": "r4QuwMhPzg4",
+          "title": "How Claude Code works | Anthropic Engineering Team and Lex Fridman",
+          "published": "2026-12-23T22:48:10.527Z",
           "channel": "Lex Clips",
-          "ageText": "3d ago"
+          "ageText": "2d ago"
         },
         {
           "id": "Ck_0F6BGSP0",
           "title": "Claude Changed Completely: Here's What Matters (in 2027)",
-          "published": "2026-12-22T17:41:18.164Z",
+          "published": "2026-12-22T22:48:10.527Z",
           "channel": "Jeff Su",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "lSPiaRaM8wI",
+          "title": "Claude Just Became a Whole New AI With Opus 5.6 (6 New Updates You Need to See)",
+          "published": "2026-12-22T22:48:10.527Z",
+          "channel": "Vaibhav Sisinty",
           "ageText": "3d ago"
         },
         {
@@ -133,175 +140,196 @@
           "title": "What could AI help us discover?",
           "published": "2026-12-11T14:44:44+00:00",
           "channel": "Anthropic"
-        },
-        {
-          "id": "RgXOg5SzkWM",
-          "title": "Welcome to Anthropic",
-          "published": "2026-12-11T14:43:36+00:00",
-          "channel": "Anthropic"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-25T17:41:18.716Z"
+      "updatedAt": "2026-12-25T22:48:11.590Z"
     },
     {
       "slug": "ai-news",
       "name": "AI NEWS",
       "videos": [
         {
-          "id": "8JalpEXhxKY",
-          "title": "GPT-6.5, Gemini Neon 2 & Grok 4.9 — The Next AI Models Are Coming",
-          "published": "2026-12-25T16:41:20.297Z",
-          "channel": "BitBiasedAI",
-          "ageText": "1h ago"
+          "id": "jkqo-b-0Mvk",
+          "title": "OpenAI Released GPT-6.3 Astra | MOONSHOTS",
+          "published": "2026-12-25T20:48:12.658Z",
+          "channel": "Moonshots Highlights",
+          "ageText": "2h ago"
         },
         {
-          "id": "bPElp_fMrcY",
-          "title": "Therapist claims AI STOLE their identity in SHOCKING report",
-          "published": "2026-12-25T12:41:18.716Z",
-          "channel": "Fox News",
+          "id": "jj1LGBMwaIU",
+          "title": "Concerns about AI toys this holiday season",
+          "published": "2026-12-25T17:48:12.118Z",
+          "channel": "NBC News",
           "ageText": "5h ago"
         },
         {
-          "id": "xqnLzsl08Fw",
-          "title": "''பைத்தியம்'' பிடிக்க வைக்கும் A.I - தலைகீழாக மாறப்போகும் உலகம் | AI Technology | DigitalRevolution",
-          "published": "2026-12-25T10:41:18.716Z",
-          "channel": "Sathiyam News",
-          "ageText": "7h ago"
+          "id": "zw4rIOxV8cM",
+          "title": "Warning for parents over A.I. toys",
+          "published": "2026-12-25T00:48:12.118Z",
+          "channel": "NBC News",
+          "ageText": "22h ago"
         },
         {
           "id": "3pn_HpkPWS0",
           "title": "GPT-6.3 Astra Just Got a New SOUND Model! Gemini 4 Neon 2 Delayed? Tencent Hy4.1 Flash & More!",
-          "published": "2026-12-24T23:41:20.297Z",
+          "published": "2026-12-24T22:48:12.658Z",
           "channel": "Universe of AI",
-          "ageText": "18h ago"
+          "ageText": "1d ago"
         },
         {
-          "id": "5ezlrdoc6tY",
-          "title": "Even AI Can’t Stand Alex Jones",
-          "published": "2026-12-24T19:41:18.716Z",
-          "channel": "The Young Turks",
-          "ageText": "22h ago"
+          "id": "RFN7vfevXM4",
+          "title": "They're HIDING the Most Powerful AI From You? Here's Why",
+          "published": "2026-12-24T22:48:12.658Z",
+          "channel": "Asian Dad Energy",
+          "ageText": "1d ago"
         },
         {
           "id": "fyOxucdEfHc",
           "title": "Several states declare emergencies over AI cyberattacks | FOX 13 Seattle",
-          "published": "2026-12-24T17:41:19.245Z",
+          "published": "2026-12-24T22:48:12.118Z",
           "channel": "FOX 13 Seattle",
           "ageText": "1d ago"
         },
         {
           "id": "2cnRWICigak",
           "title": "'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks",
-          "published": "2026-12-24T17:41:19.245Z",
+          "published": "2026-12-24T22:48:12.118Z",
           "channel": "Fox Business",
           "ageText": "1d ago"
         },
         {
           "id": "oNfugEalCAY",
-          "title": "OpenAI reveals new details about unusual experiment involving AI & other top news stories | Dec. 24",
-          "published": "2026-12-24T17:41:18.716Z",
+          "title": "OpenAI reveals new details about unusual experiment involving AI & other top stories | Dec. 24",
+          "published": "2026-12-24T22:48:11.590Z",
           "channel": "ABC News",
           "ageText": "1d ago"
         },
         {
-          "id": "ms4fUcJdW78",
-          "title": "Anthropic’s internal AI agents can go rogue without being caught: Study",
-          "published": "2026-12-24T17:41:18.716Z",
-          "channel": "CNN",
+          "id": "b9L79f-DVIc",
+          "title": "Anthropic Just Revealed MODEL 8…",
+          "published": "2026-12-24T22:48:11.590Z",
+          "channel": "AI Copium",
           "ageText": "1d ago"
         },
         {
           "id": "NcjogL087yU",
           "title": "AI in 2027: faster than anyone expects | The Economist",
-          "published": "2026-12-24T17:41:18.716Z",
+          "published": "2026-12-24T22:48:11.590Z",
           "channel": "The Economist",
           "ageText": "1d ago"
         },
         {
           "id": "1aiFYHiADNo",
           "title": "OpenAI boss makes urgent call for action on advanced AI | Simon Marks",
-          "published": "2026-12-24T17:41:18.716Z",
+          "published": "2026-12-24T22:48:11.590Z",
           "channel": "LBC",
           "ageText": "1d ago"
         },
         {
-          "id": "JRFF0Dd2hpk",
-          "title": "Anthropic AI agents may have lost control, study says",
-          "published": "2026-12-24T17:41:18.716Z",
-          "channel": "ABC7",
+          "id": "l23hZkwXi18",
+          "title": "Trump sides with China over GOP on AI chips bill",
+          "published": "2026-12-24T22:48:11.590Z",
+          "channel": "CNN",
           "ageText": "1d ago"
         },
         {
-          "id": "0RiE31ixq7A",
-          "title": "Anthropic Just Dropped Claude Opus 5.6 (Full Breakdown)",
-          "published": "2026-12-22T17:41:20.297Z",
-          "channel": "Brock Mesarich | AI for Non Techies",
+          "id": "ms4fUcJdW78",
+          "title": "Anthropic’s internal AI agents can go rogue without being caught: Study",
+          "published": "2026-12-23T22:48:11.590Z",
+          "channel": "CNN",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "X5pKRuzYG_Y",
+          "title": "'THIS ISN'T NORMAL': Sam Altman reportedly builds $30M doomsday bunker",
+          "published": "2026-12-23T22:48:11.590Z",
+          "channel": "Fox News Clips",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "JRFF0Dd2hpk",
+          "title": "Anthropic AI agents may have lost control, study says",
+          "published": "2026-12-23T22:48:11.590Z",
+          "channel": "ABC7",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "1zNyVrp4Z1A",
+          "title": "Anthropic Just Shipped Claude Opus 5.6 (All You Need to Know in 5 Mins)",
+          "published": "2026-12-22T22:48:12.658Z",
+          "channel": "Jay E | RoboNuggets",
           "ageText": "3d ago"
         },
         {
           "id": "lSPiaRaM8wI",
           "title": "Claude Just Became a Whole New AI With Opus 5.6 (6 New Updates You Need to See)",
-          "published": "2026-12-22T17:41:20.297Z",
+          "published": "2026-12-22T22:48:12.658Z",
           "channel": "Vaibhav Sisinty",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "1zNyVrp4Z1A",
-          "title": "Anthropic Just Shipped Claude Opus 5.6 (All You Need to Know in 5 Mins)",
-          "published": "2026-12-22T17:41:20.297Z",
-          "channel": "Jay E | RoboNuggets",
           "ageText": "3d ago"
         },
         {
           "id": "EkFoGO3mDOk",
           "title": "OpenAI’s New GPT-Ada Is Absolutely INSANE",
-          "published": "2026-12-22T17:41:20.297Z",
+          "published": "2026-12-22T22:48:12.658Z",
           "channel": "TheAIGRID",
           "ageText": "3d ago"
         },
         {
           "id": "yoMTeGlYce4",
-          "title": "Did OpenAI Actually Build AGI?",
-          "published": "2026-12-22T17:41:20.297Z",
+          "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
+          "published": "2026-12-22T22:48:12.658Z",
           "channel": "Higgsfield AI",
           "ageText": "3d ago"
         },
         {
           "id": "3nXUSPou73E",
           "title": "OpenAI GPT-Ada Is INSANE! Claude Opus 5.6, Sonnet 5.6, Kimi K3.2 Flash, Grok 4.8 & More!",
-          "published": "2026-12-22T17:41:20.297Z",
+          "published": "2026-12-22T22:48:12.658Z",
           "channel": "Universe of AI",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "hOkV83Vod1M",
-          "title": "‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning",
-          "published": "2026-12-22T17:41:19.245Z",
-          "channel": "CNN",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "2CSG93xOEdg",
-          "title": "Top Google AI researcher resigns: ‘AI is gonna go rogue’",
-          "published": "2026-12-22T17:41:19.245Z",
-          "channel": "CNN",
           "ageText": "3d ago"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-25T17:41:21.742Z"
+      "updatedAt": "2026-12-25T22:48:13.286Z"
     },
     {
       "slug": "atl-sports",
       "name": "ATLANTA SPORTS",
       "videos": [
         {
+          "id": "oWcKV6J65nk",
+          "title": "This has SERIOUS Implications for the Falcons... | Atlanta Falcons News",
+          "published": "2026-12-25T21:48:13.484Z",
+          "channel": "Falcons Digest",
+          "ageText": "1h ago"
+        },
+        {
+          "id": "bK-Ap2wbhCc",
+          "title": "FALCONS FACE THE TAMPA BAY BUCCANEERS TO KICK OFF 3 STRAIGHT NFC SOUTH MATCHUPS | RISE UP TONIGHT",
+          "published": "2026-12-25T19:00:01+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
           "id": "mY4eKn2bgYo",
           "title": "The Falcons just got BAD News... | Atlanta Falcons News",
-          "published": "2026-12-25T04:41:22.616Z",
+          "published": "2026-12-25T04:48:13.484Z",
           "channel": "Falcons Digest",
-          "ageText": "13h ago"
+          "ageText": "18h ago"
+        },
+        {
+          "id": "1qzqyiq-1pA",
+          "title": "BREAKING: Falcons make SNEAKY good signing... | Atlanta Falcons News",
+          "published": "2026-12-24T22:48:13.484Z",
+          "channel": "Falcons Digest",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "AxMwCMf393s",
+          "title": "Atlanta Sports Breakdown: Falcons & Hawks Christmas Eve Edition",
+          "published": "2026-12-24T22:48:13.484Z",
+          "channel": "Uncut Atlanta Sports",
+          "ageText": "Streamed 1d ago"
         },
         {
           "id": "UrCquwZ6Us8",
@@ -310,24 +338,10 @@
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "AxMwCMf393s",
-          "title": "Atlanta Sports Breakdown: Falcons & Hawks Christmas Eve Edition",
-          "published": "2026-12-24T18:41:22.616Z",
-          "channel": "Uncut Atlanta Sports",
-          "ageText": "Streamed 23h ago"
-        },
-        {
           "id": "bWjv-e9OsdE",
           "title": "Head Coach Kevin Stefanski Week 16 Media Availability | Thursday, December 24th | Press Conference",
           "published": "2026-12-24T18:25:58+00:00",
           "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "1qzqyiq-1pA",
-          "title": "BREAKING: Falcons make SNEAKY good signing... | Atlanta Falcons News",
-          "published": "2026-12-24T17:41:22.616Z",
-          "channel": "Falcons Digest",
-          "ageText": "1d ago"
         },
         {
           "id": "IZucWLhsGxM",
@@ -372,24 +386,11 @@
           "channel": "Atlanta Hawks"
         },
         {
-          "id": "L5-viTKSePc",
-          "title": "Daniel Jones is excited for the opportunity to start on Sunday #nfl #quarterback #atlanta",
-          "published": "2026-12-23T22:35:18+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "bZuEoLClNDU",
-          "title": "🚨BLOCKBUSTER Trade Rumors 🚨Atlanta Falcons Shake Up The NFL For Good",
-          "published": "2026-12-23T17:41:22.616Z",
+          "id": "VkggtLGSbMQ",
+          "title": "🚨BREAKING FALCONS NEWS 🚨More Quarterback Controversy In Atlanta",
+          "published": "2026-12-22T22:48:13.484Z",
           "channel": "Falcons Today by Chat Sports",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "rtSDrTVfTMQ",
-          "title": "Why Falcons Benched Dalton for Daniel Jones",
-          "published": "2026-12-23T17:41:22.616Z",
-          "channel": "Smitty's Sports Machine",
-          "ageText": "2d ago"
+          "ageText": "3d ago"
         },
         {
           "id": "xbn6KAFikQI",
@@ -423,7 +424,7 @@
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-25T17:41:23.861Z"
+      "updatedAt": "2026-12-25T22:48:14.793Z"
     },
     {
       "slug": "braves",
@@ -524,13 +525,19 @@
       "source": "channel",
       "channelId": "UCNWnkblY5_kmf4OQ9l0LgnA",
       "via": "feed",
-      "updatedAt": "2026-12-25T17:41:21.753Z"
+      "updatedAt": "2026-12-25T22:48:13.301Z"
     },
     {
       "slug": "falcons",
       "name": "ATLANTA FALCONS",
       "handle": "@AtlantaFalcons",
       "videos": [
+        {
+          "id": "bK-Ap2wbhCc",
+          "title": "FALCONS FACE THE TAMPA BAY BUCCANEERS TO KICK OFF 3 STRAIGHT NFC SOUTH MATCHUPS | RISE UP TONIGHT",
+          "published": "2026-12-25T19:00:01+00:00",
+          "channel": "Atlanta Falcons"
+        },
         {
           "id": "UrCquwZ6Us8",
           "title": "The best decor ✨#atlantafalcons #nfl #christmas",
@@ -614,18 +621,12 @@
           "title": "DeMarcco Hellams got his first forced fumble in his hometown 🔥 #nfl #highlights #bts",
           "published": "2026-12-23T00:00:37+00:00",
           "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "r9rWFGAvJYY",
-          "title": "\"Don’t Get Tired of Making Plays\" | DeMarcco Hellams MIC’D UP for 3 turnover day | Atlanta Falcons",
-          "published": "2026-12-22T23:00:19+00:00",
-          "channel": "Atlanta Falcons"
         }
       ],
       "source": "channel",
       "channelId": "UCzjCfV3LHyarKbdb-2ScGZg",
       "via": "feed",
-      "updatedAt": "2026-12-25T17:41:21.762Z"
+      "updatedAt": "2026-12-25T22:48:13.365Z"
     },
     {
       "slug": "hawks",
@@ -726,7 +727,7 @@
       "source": "channel",
       "channelId": "UCpfcwELvR1wtcRJ0UxNXHYw",
       "via": "feed",
-      "updatedAt": "2026-12-25T17:41:22.608Z"
+      "updatedAt": "2026-12-25T22:48:13.379Z"
     },
     {
       "slug": "united",
@@ -827,7 +828,7 @@
       "source": "channel",
       "channelId": "UC8fg8L4X7qpQdHJgxpM4qxw",
       "via": "feed",
-      "updatedAt": "2026-12-25T17:41:22.616Z"
+      "updatedAt": "2026-12-25T22:48:13.483Z"
     }
   ]
 }
