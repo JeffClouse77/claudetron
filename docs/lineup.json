@@ -1,121 +1,114 @@
 {
-  "updatedAt": "2026-12-27T19:41:28.424Z",
+  "updatedAt": "2026-12-27T23:46:58.119Z",
   "stations": [
     {
       "slug": "claude",
       "name": "CLAUDE AI",
       "videos": [
         {
-          "id": "n_PfR9XjoEc",
-          "title": "How to Edit Videos with Claude AI | Mobile + PC/Laptop Full Course 2027",
-          "published": "2026-12-27T06:41:23.143Z",
-          "channel": "Rebelvids",
-          "ageText": "13h ago"
+          "id": "dpaUA4arOPo",
+          "title": "Claude AI Trading Bot Complete Tutorial (AI Agent Day Trading Strategy)",
+          "published": "2026-12-27T20:46:53.792Z",
+          "channel": "wazichu27",
+          "ageText": "3h ago"
+        },
+        {
+          "id": "h5CjonXNOzs",
+          "title": "Claude Code + Grokbot Is So Good It Feels Illegal",
+          "published": "2026-12-27T14:46:54.313Z",
+          "channel": "Duncan Rogoff | Learn Claude Code",
+          "ageText": "9h ago"
         },
         {
           "id": "xucX42KNyFk",
           "title": "Claude Code's Creator: Delete Your CLAUDE.md",
-          "published": "2026-12-26T19:41:23.736Z",
+          "published": "2026-12-26T23:46:54.313Z",
           "channel": "Developers Digest",
           "ageText": "1d ago"
         },
         {
-          "id": "_TGVbDuxd6M",
-          "title": "Claude’s Creator Just Changed How He Uses AI (Full 2027 Setup)",
-          "published": "2026-12-26T19:41:23.143Z",
-          "channel": "AI Edge",
+          "id": "UA9sV7u4raU",
+          "title": "Claude Just Changed COMPLETELY (132 Updates in 30 Days) - EVERYTHING You Need to Know",
+          "published": "2026-12-26T23:46:53.792Z",
+          "channel": "Christian Peverelli",
           "ageText": "1d ago"
         },
         {
-          "id": "bv4wcIWsBqc",
-          "title": "Claude Video Editing Free Course | AI Video Editing Tutorial Step by Step",
-          "published": "2026-12-26T19:41:23.143Z",
-          "channel": "Mr How",
-          "ageText": "1d ago"
+          "id": "f_WVML9rvpQ",
+          "title": "Claude Code's Founder just open-sourced his whole worklfow and it's crazy!",
+          "published": "2026-12-25T23:46:54.313Z",
+          "channel": "AICodeKing",
+          "ageText": "2d ago"
         },
         {
-          "id": "1d-y4dV4EGs",
-          "title": "100x increase in programming productivity | Anthropic Engineering & Claude Code Team and Lex Fridman",
-          "published": "2026-12-25T19:41:23.736Z",
+          "id": "81W_B4YVWoo",
+          "title": "How AI harness works | Anthropic Engineering & Claude Code Team and Lex Fridman",
+          "published": "2026-12-25T23:46:54.313Z",
           "channel": "Lex Clips",
           "ageText": "2d ago"
         },
         {
           "id": "oh7NjYmxlzw",
           "title": "How to Make Your Own VIRAL Roblox Game Using Claude AI (100% EASY Tutorial)",
-          "published": "2026-12-25T19:41:23.143Z",
+          "published": "2026-12-25T23:46:53.792Z",
           "channel": "Yxii",
           "ageText": "2d ago"
         },
         {
           "id": "reKz9JfIjTM",
           "title": "5 New Claude AI Side Hustles to Start in 2027 (Even If You Have a 9-5)",
-          "published": "2026-12-25T19:41:23.143Z",
+          "published": "2026-12-25T23:46:53.792Z",
           "channel": "Patrick Dang",
           "ageText": "2d ago"
         },
         {
-          "id": "8Kr3vTXwLxQ",
-          "title": "Best programming language for AI - Claude Code creator explains | Anthropic Engineering Team",
-          "published": "2026-12-25T19:41:23.143Z",
-          "channel": "Lex Clips",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "vtI-k9Zt_LI",
-          "title": "Claude Code's Creator Just Revealed How He ACTUALLY Uses It",
-          "published": "2026-12-24T19:41:23.736Z",
-          "channel": "Nate Herk | AI Automation",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "N97U4-dZVYU",
-          "title": "Claude Code’s Creator Just Revealed The New Rules of Building With AI (2027)",
-          "published": "2026-12-24T19:41:23.736Z",
-          "channel": "StudyTech AI",
-          "ageText": "3d ago"
-        },
-        {
           "id": "fQ3HZxFkZOI",
           "title": "How to Make a Full Documentary With Claude AI (Zero Editing!)",
-          "published": "2026-12-24T19:41:23.143Z",
+          "published": "2026-12-24T23:46:53.792Z",
           "channel": "Youri van Hofwegen",
           "ageText": "3d ago"
         },
         {
-          "id": "79WJ0YNDY6E",
-          "title": "The Rules of Building Claude Skills Just Changed Forever",
-          "published": "2026-12-24T19:41:23.143Z",
-          "channel": "Nate Herk | AI Automation",
+          "id": "8Kr3vTXwLxQ",
+          "title": "Best programming language for AI - Claude Code creator explains | Anthropic Engineering Team",
+          "published": "2026-12-24T23:46:53.792Z",
+          "channel": "Lex Clips",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "A_UdZCTN_p0",
+          "title": "Anthropic Just Added 8 New Features to Claude. Here's How to Use Them",
+          "published": "2026-12-24T23:46:53.792Z",
+          "channel": "Aaghaz",
           "ageText": "3d ago"
         },
         {
           "id": "r4QuwMhPzg4",
           "title": "How Claude Code works | Anthropic Engineering Team and Lex Fridman",
-          "published": "2026-12-23T19:41:23.736Z",
+          "published": "2026-12-23T23:46:54.313Z",
           "channel": "Lex Clips",
+          "ageText": "4d ago"
+        },
+        {
+          "id": "vtI-k9Zt_LI",
+          "title": "Claude Code's Creator Just Revealed How He ACTUALLY Uses It",
+          "published": "2026-12-23T23:46:54.313Z",
+          "channel": "Nate Herk | AI Automation",
           "ageText": "4d ago"
         },
         {
           "id": "j0r60lS0BiU",
           "title": "Claude Code 2.0 MASSIVE Upgrade! (HUGE NEW UPDATES)",
-          "published": "2026-12-23T19:41:23.736Z",
+          "published": "2026-12-23T23:46:54.313Z",
           "channel": "WorldofAI",
           "ageText": "4d ago"
         },
         {
-          "id": "Ck_0F6BGSP0",
-          "title": "Claude Changed Completely: Here's What Matters (in 2027)",
-          "published": "2026-12-22T19:41:23.736Z",
-          "channel": "Jeff Su",
-          "ageText": "5d ago"
-        },
-        {
-          "id": "uvhlH0SY9K0",
-          "title": "Claude Opus 5.6 in 7 Minutes",
-          "published": "2026-12-22T19:41:23.736Z",
-          "channel": "Developers Digest",
-          "ageText": "5d ago"
+          "id": "fR_quoBQk1A",
+          "title": "Claude vs ChatGPT vs Gemini: How Much Can You Really Do for $20?",
+          "published": "2026-12-23T23:46:53.792Z",
+          "channel": "Pocketful of AI",
+          "ageText": "4d ago"
         },
         {
           "id": "mY9lemOtqmU",
@@ -140,163 +133,200 @@
           "title": "What could AI help us discover?",
           "published": "2026-12-11T14:44:44+00:00",
           "channel": "Anthropic"
+        },
+        {
+          "id": "RgXOg5SzkWM",
+          "title": "Welcome to Anthropic",
+          "published": "2026-12-11T14:43:36+00:00",
+          "channel": "Anthropic"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-27T19:41:24.298Z"
+      "updatedAt": "2026-12-27T23:46:54.890Z"
     },
     {
       "slug": "ai-news",
       "name": "AI NEWS",
       "videos": [
         {
-          "id": "NjX1n9pa5_k",
-          "title": "25 Biggest AI Releases This Week, Ranked for Builders",
-          "published": "2026-12-27T19:26:25.418Z",
-          "channel": "Beau Johnson",
-          "ageText": "15 min ago"
+          "id": "PwEQuQYn0ZY",
+          "title": "The dangers of AI are growing, so why aren’t we slowing down the AI race?",
+          "published": "2026-12-27T20:46:55.676Z",
+          "channel": "CNN",
+          "ageText": "3h ago"
         },
         {
-          "id": "_5M8WNb-1oU",
-          "title": "GPT-7 Is Coming — OpenAI Just Revealed Its Secret AI Models",
-          "published": "2026-12-27T16:41:25.418Z",
-          "channel": "BitBiasedAI",
-          "ageText": "3h ago"
+          "id": "oKA7vhG8iCA",
+          "title": "China's Deepseek Just Shocked the Entire AI Industry With Latest Announcement!",
+          "published": "2026-12-27T16:46:56.157Z",
+          "channel": "Tech Network",
+          "ageText": "7h ago"
+        },
+        {
+          "id": "8VaxRMgN2EM",
+          "title": "‘We can create beings that aren't the results of evolution’: Hinton on AI",
+          "published": "2026-12-27T16:46:55.676Z",
+          "channel": "ABC News",
+          "ageText": "7h ago"
+        },
+        {
+          "id": "AyG9y95ZJpk",
+          "title": "If humans lose control of AI, ‘the results could be cataclysmic’: Sanders",
+          "published": "2026-12-27T16:46:55.676Z",
+          "channel": "ABC News",
+          "ageText": "7h ago"
         },
         {
           "id": "ISzW66G4Mv8",
           "title": "‘The tide is turning’ against data centers: Erin Brockovich",
-          "published": "2026-12-27T16:41:24.902Z",
+          "published": "2026-12-27T16:46:55.676Z",
           "channel": "ABC News",
-          "ageText": "3h ago"
+          "ageText": "7h ago"
         },
         {
-          "id": "X5LMlzByXRQ",
-          "title": "AI is breaking the internet. Here’s how.",
-          "published": "2026-12-27T14:41:24.298Z",
-          "channel": "CNN",
-          "ageText": "5h ago"
+          "id": "HG0tNsCxeD0",
+          "title": "Top 10 AI News This Week: OpenAI EIM-1, Super Micro $2.5B Probe, SpaceX $250B Nvidia Plan",
+          "published": "2026-12-27T13:46:54.890Z",
+          "channel": "AIHola | Daily AI News",
+          "ageText": "10h ago"
         },
         {
           "id": "ylAno5vCu7k",
           "title": "Tencent Hy4.1 Flash Explained | New AI Model Released in Dec 2026",
-          "published": "2026-12-27T11:41:25.418Z",
+          "published": "2026-12-27T11:46:56.157Z",
           "channel": "AI Tracker",
-          "ageText": "8h ago"
+          "ageText": "12h ago"
         },
         {
           "id": "kDTLv_aeJ-Y",
           "title": "Gemini's NEW SOTA Model Will Be INSANE! Claude Found H-Bomb?! GPT-6.3 Luna & Grok 4.8! AI NEWS",
-          "published": "2026-12-27T07:41:25.418Z",
+          "published": "2026-12-27T07:46:56.157Z",
           "channel": "WorldofAI",
-          "ageText": "12h ago"
+          "ageText": "16h ago"
         },
         {
           "id": "R_H8tesIhPE",
           "title": "Top 10 A.I. Breakthroughs of December",
-          "published": "2026-12-27T05:41:25.418Z",
+          "published": "2026-12-27T05:46:54.890Z",
           "channel": "THE NEXT SHORE",
-          "ageText": "14h ago"
+          "ageText": "18h ago"
         },
         {
           "id": "wtXKDB9BNQ0",
           "title": "‘REDUCED TO ASHES’: IRGC spokesperson threatens US AI interests",
-          "published": "2026-12-27T05:41:24.298Z",
+          "published": "2026-12-27T05:46:54.890Z",
           "channel": "Fox News",
-          "ageText": "14h ago"
-        },
-        {
-          "id": "-XTJ6clj_GM",
-          "title": "GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS",
-          "published": "2026-12-27T03:41:24.298Z",
-          "channel": "AI Search",
-          "ageText": "16h ago"
-        },
-        {
-          "id": "snNN0h6enT8",
-          "title": "OpenAI reveals astonishing new AI technology coming in 2027",
-          "published": "2026-12-26T21:41:24.298Z",
-          "channel": "News24",
-          "ageText": "22h ago"
-        },
-        {
-          "id": "jkqo-b-0Mvk",
-          "title": "OpenAI Released GPT-6.3 Astra | MOONSHOTS",
-          "published": "2026-12-26T19:41:25.418Z",
-          "channel": "Moonshots Highlights",
-          "ageText": "1d ago"
+          "ageText": "18h ago"
         },
         {
           "id": "5-sUcpG4gfA",
           "title": "Washington Week with The Atlantic full episode, Dec. 25, 2026",
-          "published": "2026-12-26T19:41:24.902Z",
+          "published": "2026-12-26T23:46:55.676Z",
           "channel": "Washington Week PBS",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "6yIOoZA56wo",
-          "title": "Pentagon releases new AI-based cybersecurity plan to fight threats | Morning in America",
-          "published": "2026-12-26T19:41:24.902Z",
-          "channel": "NewsNation",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "cX55MkOifB4",
-          "title": "Anthropic's New MODEL 9 Is Terrifying... It's Bigger Than AGI",
-          "published": "2026-12-26T19:41:24.298Z",
-          "channel": "AI Revolution",
           "ageText": "1d ago"
         },
         {
           "id": "MBoZZmrogEY",
           "title": "What Elon Musk & AI Insiders Actually Expect in 2027",
-          "published": "2026-12-26T19:41:24.298Z",
+          "published": "2026-12-26T23:46:54.890Z",
           "channel": "Market Nutshell and Library Of Wealth",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "d49ke0qKRxA",
+          "title": "Sam Altman’s New AI Is So POWERFUL, You’re Not Allowed To Use It (+28 AI Updates)",
+          "published": "2026-12-26T23:46:54.890Z",
+          "channel": "Vaibhav Sisinty",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "snNN0h6enT8",
+          "title": "OpenAI reveals astonishing new AI technology coming in 2027",
+          "published": "2026-12-26T23:46:54.890Z",
+          "channel": "News24",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "mT8wGUxt7UE",
+          "title": "Anthropic workers reportedly STRUGGLE to monitor agents",
+          "published": "2026-12-26T23:46:54.890Z",
+          "channel": "Fox News Clips",
           "ageText": "1d ago"
         },
         {
           "id": "c55mQ8_hZnM",
           "title": "What Researchers Just Discovered Inside Anthropic Is TERRIFYING…",
-          "published": "2026-12-26T19:41:24.298Z",
+          "published": "2026-12-26T23:46:54.890Z",
           "channel": "AI Copium",
           "ageText": "1d ago"
         },
         {
-          "id": "d49ke0qKRxA",
-          "title": "The Man Behind ChatGPT Just Admitted AI Is Getting SMARTER Than Us (+28 AI Updates)",
-          "published": "2026-12-26T19:41:24.298Z",
-          "channel": "Vaibhav Sisinty",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "3pn_HpkPWS0",
-          "title": "GPT-6.3 Astra Just Got a New SOUND Model! Gemini 4 Neon 2 Delayed? Tencent Hy4.1 Flash & More!",
-          "published": "2026-12-25T19:41:25.418Z",
-          "channel": "Universe of AI",
-          "ageText": "2d ago"
-        },
-        {
           "id": "8JalpEXhxKY",
           "title": "GPT-6.5, Gemini Neon 2 & Grok 4.9 — The Next AI Models Are Coming",
-          "published": "2026-12-25T19:41:25.418Z",
+          "published": "2026-12-25T23:46:56.157Z",
           "channel": "BitBiasedAI",
           "ageText": "2d ago"
         },
         {
           "id": "vKqtZJjJNOw",
           "title": "‘A bursting bubble is DISASTROUS’: Data center backlash and the year in A.I.",
-          "published": "2026-12-25T19:41:24.902Z",
+          "published": "2026-12-25T23:46:55.676Z",
           "channel": "MS NOW",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "jj1LGBMwaIU",
+          "title": "Concerns about AI toys this holiday season",
+          "published": "2026-12-25T23:46:55.676Z",
+          "channel": "NBC News",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "6yIOoZA56wo",
+          "title": "Pentagon releases new AI-based cybersecurity plan to fight threats | Morning in America",
+          "published": "2026-12-25T23:46:55.676Z",
+          "channel": "NewsNation",
           "ageText": "2d ago"
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-27T19:41:26.050Z"
+      "updatedAt": "2026-12-27T23:46:56.651Z"
     },
     {
       "slug": "atl-sports",
       "name": "ATLANTA SPORTS",
       "videos": [
+        {
+          "id": "g-umzFYN5Zc",
+          "title": "🚨DON’T GET FOOLED 🚨 Atlanta Falcons Get AWFUL NEWS After Humiliating Loss To Buccaneers",
+          "published": "2026-12-27T22:46:56.753Z",
+          "channel": "Falcons Today by Chat Sports",
+          "ageText": "1h ago"
+        },
+        {
+          "id": "zlDYkv6vC6w",
+          "title": "Brian Robinson Jr., Brandon Dorlus, & more Atlanta Falcons speak after Week 16 | Press Conference",
+          "published": "2026-12-27T22:30:13+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "z3EJQRoaezY",
+          "title": "Bill Fralic induction ceremony for Atlanta Falcons Ring of Honor",
+          "published": "2026-12-27T20:25:45+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "vihxwCltYJ0",
+          "title": "HC Kevin Stefanski & QB Daniel Jones Post-game Press Conferences | Week 16 | Falcons vs. Buccaneers",
+          "published": "2026-12-27T20:22:03+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "9PyhQoJudAU",
+          "title": "Susan Fralic speaks on the legacy Bill Fralic as he enters the Ring of Honor ❤️ CBS | NFL+ #falcons",
+          "published": "2026-12-27T20:12:33+00:00",
+          "channel": "Atlanta Falcons"
+        },
         {
           "id": "CNnXGrLUihU",
           "title": "Zachariah branch’s juke stat is a 99 CBS | NFL+ #nfl #atlantafalcons",
@@ -304,42 +334,38 @@
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "uHWx3I7AIW8",
-          "title": "Daniel Jones warming it up in Atlanta #nfl #quarterback #atlanta",
-          "published": "2026-12-27T18:47:13+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "h7Jd-Kkk2gU",
-          "title": "Week 16: Atlanta Falcons vs. Tampa Bay Buccaneers | Atlanta Falcons Game Day Update",
-          "published": "2026-12-27T18:19:51+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "l1LTo6maDNc",
-          "title": "Za’Darius Smith checking in during pregame CBS | NFL+ #nfl #atlantafalcons",
-          "published": "2026-12-27T18:06:12+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
           "id": "lph8Rog8neg",
           "title": "This will UNLOCK the Falcons... | Atlanta Falcons News",
-          "published": "2026-12-27T15:41:27.042Z",
+          "published": "2026-12-27T15:46:56.753Z",
           "channel": "Falcons Digest",
-          "ageText": "4h ago"
+          "ageText": "8h ago"
+        },
+        {
+          "id": "hRCC53K_slQ",
+          "title": "REMEMBER WHEN???",
+          "published": "2026-12-27T15:46:56.753Z",
+          "channel": "GET OUTCHO FEELINGS SPORTS PODCAST",
+          "ageText": "8h ago"
         },
         {
           "id": "SvXf6t9NdNc",
           "title": "Falcons' Daniel Jones Has a REAL Shot! | Hawks Loss To Hornets PROVE Two Things",
-          "published": "2026-12-27T02:41:27.042Z",
+          "published": "2026-12-27T02:46:56.753Z",
           "channel": "Uncut Atlanta Sports",
-          "ageText": "Streamed 17h ago"
+          "ageText": "Streamed 21h ago"
         },
         {
           "id": "y_NRc8f8bn8",
           "title": "Hawks vs. Hornets Postgame Press Conference: Dyson Daniels",
           "published": "2026-12-27T01:09:38+00:00",
           "channel": "Atlanta Hawks"
+        },
+        {
+          "id": "gWwtZeqglhY",
+          "title": "The Tank Is On | Atlanta Falcons News Ft. Daniel Jones, Bijan Robinson, & Drake London",
+          "published": "2026-12-26T23:46:56.753Z",
+          "channel": "Falcons Today by Chat Sports",
+          "ageText": "1d ago"
         },
         {
           "id": "GyzltVE26Yc",
@@ -364,33 +390,6 @@
           "title": "Things you love to see on a lob 🔥 #hawks #nba #dunk #dysondaniels #nickeilalexanderwalker",
           "published": "2026-12-26T21:55:13+00:00",
           "channel": "Atlanta Hawks"
-        },
-        {
-          "id": "gWwtZeqglhY",
-          "title": "The Tank Is On | Atlanta Falcons News Ft. Daniel Jones, Bijan Robinson, & Drake London",
-          "published": "2026-12-26T21:41:27.042Z",
-          "channel": "Falcons Today by Chat Sports",
-          "ageText": "22h ago"
-        },
-        {
-          "id": "oWcKV6J65nk",
-          "title": "This has SERIOUS Implications for the Falcons... | Atlanta Falcons News",
-          "published": "2026-12-26T19:41:27.042Z",
-          "channel": "Falcons Digest",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "UQXqeGKUXE0",
-          "title": "A tribute to the pancake man himself, Bill Fralic #nfl #pancakeblock #atlanta #falcons #olinemen",
-          "published": "2026-12-26T17:00:01+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "mY4eKn2bgYo",
-          "title": "The Falcons just got BAD News... | Atlanta Falcons News",
-          "published": "2026-12-25T19:41:27.042Z",
-          "channel": "Falcons Digest",
-          "ageText": "2d ago"
         },
         {
           "id": "xbn6KAFikQI",
@@ -424,7 +423,7 @@
         }
       ],
       "source": "blend",
-      "updatedAt": "2026-12-27T19:41:28.424Z"
+      "updatedAt": "2026-12-27T23:46:58.119Z"
     },
     {
       "slug": "braves",
@@ -525,13 +524,37 @@
       "source": "channel",
       "channelId": "UCNWnkblY5_kmf4OQ9l0LgnA",
       "via": "feed",
-      "updatedAt": "2026-12-27T19:41:26.060Z"
+      "updatedAt": "2026-12-27T23:46:56.665Z"
     },
     {
       "slug": "falcons",
       "name": "ATLANTA FALCONS",
       "handle": "@AtlantaFalcons",
       "videos": [
+        {
+          "id": "zlDYkv6vC6w",
+          "title": "Brian Robinson Jr., Brandon Dorlus, & more Atlanta Falcons speak after Week 16 | Press Conference",
+          "published": "2026-12-27T22:30:13+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "z3EJQRoaezY",
+          "title": "Bill Fralic induction ceremony for Atlanta Falcons Ring of Honor",
+          "published": "2026-12-27T20:25:45+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "vihxwCltYJ0",
+          "title": "HC Kevin Stefanski & QB Daniel Jones Post-game Press Conferences | Week 16 | Falcons vs. Buccaneers",
+          "published": "2026-12-27T20:22:03+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "9PyhQoJudAU",
+          "title": "Susan Fralic speaks on the legacy Bill Fralic as he enters the Ring of Honor ❤️ CBS | NFL+ #falcons",
+          "published": "2026-12-27T20:12:33+00:00",
+          "channel": "Atlanta Falcons"
+        },
         {
           "id": "CNnXGrLUihU",
           "title": "Zachariah branch’s juke stat is a 99 CBS | NFL+ #nfl #atlantafalcons",
@@ -597,36 +620,12 @@
           "title": "Daniel Jones is excited for the opportunity to start on Sunday #nfl #quarterback #atlanta",
           "published": "2026-12-23T22:35:18+00:00",
           "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "GM4fJ7Mf530",
-          "title": "Daniel Jones named Atlanta Falcons QB1 ahead of Buccaneers matchup | Atlanta Falcons Pregame Show",
-          "published": "2026-12-23T21:59:07+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "TTNyona18Wc",
-          "title": "This route was textbook football from Zachariah Branch #georgiafootball #widereceiver #nfl #falcons",
-          "published": "2026-12-23T20:00:24+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "ePVei_Vi6hs",
-          "title": "Remembering Falcons Legend Bill Fralic",
-          "published": "2026-12-23T18:00:27+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "bB644yyEWSk",
-          "title": "Jeff Ulbrich, Craig Aukerman & Tommy Rees on Atlanta Falcons preparation for Tampa Bay Buccaneers",
-          "published": "2026-12-23T17:08:51+00:00",
-          "channel": "Atlanta Falcons"
         }
       ],
       "source": "channel",
       "channelId": "UCzjCfV3LHyarKbdb-2ScGZg",
       "via": "feed",
-      "updatedAt": "2026-12-27T19:41:26.240Z"
+      "updatedAt": "2026-12-27T23:46:56.678Z"
     },
     {
       "slug": "hawks",
@@ -727,7 +726,7 @@
       "source": "channel",
       "channelId": "UCpfcwELvR1wtcRJ0UxNXHYw",
       "via": "feed",
-      "updatedAt": "2026-12-27T19:41:26.878Z"
+      "updatedAt": "2026-12-27T23:46:56.691Z"
     },
     {
       "slug": "united",
@@ -828,7 +827,7 @@
       "source": "channel",
       "channelId": "UC8fg8L4X7qpQdHJgxpM4qxw",
       "via": "feed",
-      "updatedAt": "2026-12-27T19:41:27.042Z"
+      "updatedAt": "2026-12-27T23:46:56.753Z"
     }
   ]
 }
