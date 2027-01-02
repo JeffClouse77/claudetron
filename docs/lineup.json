@@ -1,113 +1,120 @@
 {
-  "updatedAt": "2027-01-02T09:02:34.909Z",
+  "updatedAt": "2027-01-02T16:13:09.715Z",
   "stations": [
     {
       "slug": "claude",
       "name": "CLAUDE AI",
       "videos": [
         {
-          "id": "MJhwTSOk4wQ",
-          "title": "Paste Anthropic's NEW Rules Into Claude Code, Never Hit Your Limit Again",
-          "published": "2027-01-01T15:02:31.099Z",
-          "channel": "Sharbel A.",
-          "ageText": "18h ago"
+          "id": "a9HnnHFOXaE",
+          "title": "Claude Code for Real Engineering in 13 Minutes (CAD, CFD, FEA, PCBs)",
+          "published": "2027-01-01T18:13:05.349Z",
+          "channel": "Aleks Gornik",
+          "ageText": "22h ago"
         },
         {
-          "id": "tKdhFh9WP8g",
-          "title": "They Just Unveiled The Greatest Claude Code Workflow Ever",
-          "published": "2027-01-01T15:02:31.099Z",
-          "channel": "AI LABS",
-          "ageText": "18h ago"
+          "id": "xQr83AyqcdI",
+          "title": "Build Your First AI Agent with Claude Code (No Coding Required)",
+          "published": "2027-01-01T17:13:05.349Z",
+          "channel": "Melvynx",
+          "ageText": "23h ago"
         },
         {
-          "id": "iU8QbhX7qnM",
-          "title": "Claude Opus 5.6 Makes GTA 6 in 1 Minute vs 1 Hour vs 1 Day",
-          "published": "2027-01-01T09:02:30.556Z",
-          "channel": "BIPN AI",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "eV6zyT_EKRQ",
-          "title": "The #1 Most Profitable Claude AI Side Hustle In 2027",
-          "published": "2027-01-01T09:02:30.556Z",
-          "channel": "Joshua Mayo",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "xpcgUtKv85A",
-          "title": "How to Get Claude Code Pro for FREE for 1 Year with Unlimited Usage | Claude Free Subscription",
-          "published": "2027-01-01T09:02:30.556Z",
-          "channel": "CodeHype",
+          "id": "cvmDWW5X2Ok",
+          "title": "I Watched 9 Hours of Anthropic's Claude Course So You Don't Have To",
+          "published": "2027-01-01T16:13:04.692Z",
+          "channel": "Parker Prompts",
           "ageText": "1d ago"
         },
         {
           "id": "UPQXEq3k2Zo",
           "title": "Give Me 5 Minutes, I’ll Make You a Claude Code Expert",
-          "published": "2026-12-31T09:02:31.099Z",
+          "published": "2026-12-31T16:13:05.349Z",
           "channel": "Chase AI",
           "ageText": "2d ago"
         },
         {
-          "id": "HJsAp2e3Tw4",
-          "title": "How to Get Unlimited Claude Code for Free (Tested)",
-          "published": "2026-12-31T09:02:31.099Z",
-          "channel": "Hasan Aboul Hasan",
+          "id": "bpJUsJ5tkkU",
+          "title": "Opus 5.6 + Bloodshot Just DESTROYED Expensive AI Video",
+          "published": "2026-12-31T16:13:04.692Z",
+          "channel": "Jack Roberts",
           "ageText": "2d ago"
         },
         {
-          "id": "yBhxKXds7kA",
-          "title": "How to Create Videos With Claude Code (Full Faceless Content Tutorial)",
-          "published": "2026-12-31T09:02:31.099Z",
-          "channel": "Ademola Joshua",
+          "id": "2GUe9Q0itJo",
+          "title": "Claude AI \"Should Be Allowed to KILL\" - Anthropic Engineer Proves They Are EVIL",
+          "published": "2026-12-31T16:13:04.692Z",
+          "channel": "Eli the Computer Guy",
           "ageText": "2d ago"
         },
         {
-          "id": "PTm9ll8-uTY",
-          "title": "Claude Is Completely Different Now (35 Features You Need to Know)",
-          "published": "2026-12-31T09:02:30.556Z",
-          "channel": "Vaibhav Sisinty",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "IRCfgfz6gTs",
-          "title": "21 Life-Changing Claude Use Cases for 2027 (actually insane)",
-          "published": "2026-12-31T09:02:30.556Z",
-          "channel": "AI Edge",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "F3Iu_DtAhSM",
-          "title": "How To Make Code-Based 3D Film Using Blender (Opus 5.6 vs GPT-Ada)",
-          "published": "2026-12-31T09:02:30.556Z",
-          "channel": "Higgsfield Animation and Higgsfield AI",
+          "id": "iU8QbhX7qnM",
+          "title": "Claude Opus 5.6 Makes GTA 6 in 1 Minute vs 1 Hour vs 1 Day",
+          "published": "2026-12-31T16:13:04.692Z",
+          "channel": "BIPN AI",
           "ageText": "2d ago"
         },
         {
           "id": "kSv0r3t424Y",
           "title": "I Made Viral TOI-Style Animations Using Claude AI (Free Skill!)",
-          "published": "2026-12-31T09:02:30.556Z",
+          "published": "2026-12-31T16:13:04.692Z",
           "channel": "ZERO | TO | AI",
           "ageText": "2d ago"
         },
         {
-          "id": "DYGOZUKUwxc",
-          "title": "How to Become a Top 1% Claude User",
-          "published": "2026-12-31T09:02:30.556Z",
-          "channel": "Parker Prompts",
+          "id": "xpcgUtKv85A",
+          "title": "How to Get Claude Code Pro for FREE for 1 Year with Unlimited Usage | Claude Free Subscription",
+          "published": "2026-12-31T16:13:04.692Z",
+          "channel": "CodeHype",
           "ageText": "2d ago"
+        },
+        {
+          "id": "HJsAp2e3Tw4",
+          "title": "Claude Code Is 100% Free in 2027 - Here's How",
+          "published": "2026-12-30T16:13:05.349Z",
+          "channel": "Hasan Aboul Hasan",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "TL1M0uPqvdg",
+          "title": "Claude Certified Developer Foundations Full Course 2027 (New Exam)",
+          "published": "2026-12-30T16:13:05.349Z",
+          "channel": "Saurav Verma | Generative AI",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "IRCfgfz6gTs",
+          "title": "21 Life-Changing Claude Use Cases for 2027 (actually insane)",
+          "published": "2026-12-30T16:13:05.349Z",
+          "channel": "AI Edge",
+          "ageText": "3d ago"
         },
         {
           "id": "e482MEAbCB4",
           "title": "The Creator of Claude Code Just Revealed His Secret Workflow",
-          "published": "2026-12-30T09:02:31.099Z",
+          "published": "2026-12-30T16:13:05.349Z",
           "channel": "Alex Finn",
           "ageText": "3d ago"
         },
         {
-          "id": "-E7cACviW-M",
-          "title": "Claude Code – 20 Crazy Things People Are Building",
-          "published": "2026-12-30T09:02:31.099Z",
-          "channel": "Code With Sahand",
+          "id": "1TEzM6WA7N8",
+          "title": "Will Claude Code Kill Paid Software?",
+          "published": "2026-12-30T16:13:05.349Z",
+          "channel": "Developers Digest",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "PTm9ll8-uTY",
+          "title": "Claude Is Completely Different Now (35 Features You Need to Know)",
+          "published": "2026-12-30T16:13:04.692Z",
+          "channel": "Vaibhav Sisinty",
+          "ageText": "3d ago"
+        },
+        {
+          "id": "pEJN-hEpYBM",
+          "title": "why everyone is uninstalling Claude",
+          "published": "2026-12-30T16:13:04.692Z",
+          "channel": "NeetCode",
           "ageText": "3d ago"
         },
         {
@@ -133,169 +140,170 @@
           "title": "What could AI help us discover?",
           "published": "2026-12-11T14:44:44+00:00",
           "channel": "Anthropic"
-        },
-        {
-          "id": "RgXOg5SzkWM",
-          "title": "Welcome to Anthropic",
-          "published": "2026-12-11T14:43:36+00:00",
-          "channel": "Anthropic"
         }
       ],
       "source": "blend",
-      "updatedAt": "2027-01-02T09:02:31.635Z"
+      "updatedAt": "2027-01-02T16:13:05.904Z"
     },
     {
       "slug": "ai-news",
       "name": "AI NEWS",
       "videos": [
         {
+          "id": "YNgEJepizLk",
+          "title": "Nvidia Dory 2.0: Is This The End Of Big Local AI Models?",
+          "published": "2027-01-02T10:13:07.429Z",
+          "channel": "Locally",
+          "ageText": "6h ago"
+        },
+        {
           "id": "2nia96m7-c0",
-          "title": "Grok 5 Is INSANE! Greatest AI Model Ever?! Beats Opus 5.5 & GPT! (Fully Tested)",
-          "published": "2027-01-02T08:02:32.686Z",
+          "title": "Grok 5 Is INSANE! Greatest AI Model Ever?! Beats Opus 5.6 & GPT! (Fully Tested)",
+          "published": "2027-01-02T08:13:07.429Z",
           "channel": "WorldofAI",
-          "ageText": "1h ago"
+          "ageText": "8h ago"
         },
         {
           "id": "WOEHDxivD04",
           "title": "PewDiePie Made His Own AI. Is It Actually Good?",
-          "published": "2027-01-01T22:02:32.686Z",
+          "published": "2027-01-01T22:13:07.429Z",
           "channel": "Alex Grankin",
-          "ageText": "11h ago"
+          "ageText": "18h ago"
         },
         {
           "id": "YDmYYczgrO4",
           "title": "Grok 5 Just Did What Nobody Thought Was Possible",
-          "published": "2027-01-01T18:02:32.686Z",
+          "published": "2027-01-01T18:13:07.429Z",
           "channel": "TheAIGRID",
-          "ageText": "15h ago"
-        },
-        {
-          "id": "djqWBt0TY1A",
-          "title": "AI News: Anthropic Really Messed This Up",
-          "published": "2027-01-01T16:02:31.635Z",
-          "channel": "Matt Wolfe",
-          "ageText": "17h ago"
+          "ageText": "22h ago"
         },
         {
           "id": "8FzfsuAgPwY",
           "title": "AI News Today (Jan 1): Alibaba releases new models without downloadable weights",
-          "published": "2027-01-01T15:02:32.686Z",
+          "published": "2027-01-01T16:13:07.429Z",
           "channel": "Chista AI News",
-          "ageText": "18h ago"
-        },
-        {
-          "id": "cAcDNfKZfXQ",
-          "title": "Elon Musk's Weirdest AI Move Yet Is Starting to Look 300 IQ",
-          "published": "2027-01-01T15:02:32.171Z",
-          "channel": "Tesla Insider Economics",
-          "ageText": "18h ago"
-        },
-        {
-          "id": "pafyKgNVj5w",
-          "title": "Microsoft’s AI Boss Makes 15 TERRIFYING Predictions for 2027",
-          "published": "2027-01-01T14:02:32.171Z",
-          "channel": "Valuetainment",
-          "ageText": "19h ago"
-        },
-        {
-          "id": "4VNXN1f-FJ8",
-          "title": "Big AI News: Huge Grok Bot Upgrade; Anthropic Spyware; and More!",
-          "published": "2027-01-01T14:02:31.635Z",
-          "channel": "Paul J Lipsky",
-          "ageText": "19h ago"
-        },
-        {
-          "id": "KDoccQfR8as",
-          "title": "Gemini Pro Next WILL BE INSANE, Grok 5 Beats Opus & GPT 6.3 Astra? GLM 5.5, & SeedWorld 1.1! AI NEWS",
-          "published": "2027-01-01T11:02:31.635Z",
-          "channel": "WorldofAI",
-          "ageText": "22h ago"
-        },
-        {
-          "id": "6M6NGnJP1WA",
-          "title": "Inside AI's black box: The year in interpretability",
-          "published": "2027-01-01T10:02:32.686Z",
-          "channel": "IBM Technology",
-          "ageText": "23h ago"
-        },
-        {
-          "id": "6O7nO9dpjys",
-          "title": "Grok 5 is Coming. The BEST AI Model in the World?! This is going crazy",
-          "published": "2027-01-01T09:02:32.686Z",
-          "channel": "AI and Coffee",
           "ageText": "1d ago"
         },
         {
           "id": "QUca-q2Y8TA",
           "title": "How artificial intelligence evolved: The Year 2026",
-          "published": "2027-01-01T09:02:32.171Z",
+          "published": "2027-01-01T16:13:06.721Z",
           "channel": "ABC News",
           "ageText": "1d ago"
         },
         {
-          "id": "V0F-nY5TC-8",
-          "title": "A 2027 AI Plan for Your Company",
-          "published": "2027-01-01T09:02:32.171Z",
-          "channel": "The AI Daily Brief: Artificial Intelligence News",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "fA7ZTTOJ-QI",
-          "title": "Five Democratic governors aim to 'REIN IN' AI",
-          "published": "2027-01-01T09:02:32.171Z",
-          "channel": "Fox Business",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "79D9Ay3ARdA",
-          "title": "Eckhart Tolle on the Arrival of a New Consciousness: Artificial Intelligence",
-          "published": "2027-01-01T09:02:32.171Z",
-          "channel": "Oprah",
+          "id": "djqWBt0TY1A",
+          "title": "AI News: Anthropic Really Messed This Up",
+          "published": "2027-01-01T16:13:05.904Z",
+          "channel": "Matt Wolfe",
           "ageText": "1d ago"
         },
         {
           "id": "Q0cJVuGq5MU",
           "title": "AI Just Proved Science Wrong... Now It's WAR",
-          "published": "2027-01-01T09:02:31.635Z",
+          "published": "2027-01-01T16:13:05.904Z",
           "channel": "AI Revolution",
           "ageText": "1d ago"
         },
         {
-          "id": "3TueWahuJQM",
-          "title": "Tesla Unveils Human-Like 'Optimus' Robots With Shocking Soccer Demo",
-          "published": "2027-01-01T09:02:31.635Z",
-          "channel": "New York Post",
+          "id": "4VNXN1f-FJ8",
+          "title": "Big AI News: Huge Grok Bot Upgrade; Anthropic Spyware; and More!",
+          "published": "2027-01-01T16:13:05.904Z",
+          "channel": "Paul J Lipsky",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "KDoccQfR8as",
+          "title": "Gemini Pro Next WILL BE INSANE, Grok 5 Beats Opus & GPT 6.3 Astra? GLM 5.5, & SeedWorld 1.1! AI NEWS",
+          "published": "2027-01-01T16:13:05.904Z",
+          "channel": "WorldofAI",
           "ageText": "1d ago"
         },
         {
           "id": "bzrPmvwNE58",
           "title": "The tech bros are in for a brutal awakening #news #ai #politics #anthropic #meta",
-          "published": "2027-01-01T09:02:31.635Z",
+          "published": "2027-01-01T16:13:05.904Z",
           "channel": "Ohh that's RICH",
           "ageText": "1d ago"
         },
         {
-          "id": "fEcM8DMORI0",
-          "title": "A look back at 2026 AI breakthroughs and predictions for 2027",
-          "published": "2026-12-31T09:02:32.171Z",
-          "channel": "CBS News",
+          "id": "DiU2UWj6-6s",
+          "title": "Has SpaceX's Grok 5 Just Beaten All the Competition?",
+          "published": "2026-12-31T16:13:07.429Z",
+          "channel": "Gareth on Tech",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "6O7nO9dpjys",
+          "title": "Grok 5 is Coming. The BEST AI Model in the World?! This is going crazy",
+          "published": "2026-12-31T16:13:07.429Z",
+          "channel": "AI and Coffee",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "2PVfi_gjCCE",
+          "title": "Meta AI chief apologizes for disparaging humans",
+          "published": "2026-12-31T16:13:06.721Z",
+          "channel": "CNN",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "xNprT8uuWk0",
+          "title": "Google’s secret AI code was just stolen. What now? | BBC News",
+          "published": "2026-12-31T16:13:06.721Z",
+          "channel": "BBC News",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "OZe5eY8rPCE",
+          "title": "Will AI Take Over In 2027? Microsoft's AI Chief Warns | The Palki Sharma Show | IGR",
+          "published": "2026-12-31T16:13:06.721Z",
+          "channel": "India Global Review",
           "ageText": "2d ago"
         },
         {
           "id": "LUsBveXIU6M",
           "title": "Microsoft AI chief warns of risks: What you need to know",
-          "published": "2026-12-31T09:02:31.635Z",
+          "published": "2026-12-31T16:13:05.904Z",
           "channel": "CNBC Television",
           "ageText": "2d ago"
+        },
+        {
+          "id": "fEcM8DMORI0",
+          "title": "A look back at 2026 AI breakthroughs and predictions for 2027",
+          "published": "2026-12-31T16:13:05.904Z",
+          "channel": "CBS News",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "sz47-1uHpWc",
+          "title": "Meta's AI chief apologizes for using slur to describe humans",
+          "published": "2026-12-31T16:13:05.904Z",
+          "channel": "NBC News",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "N52YUbTi6JY",
+          "title": "Altman adds prepper amenities to house; AI expert warns of ‘bleak future’",
+          "published": "2026-12-30T16:13:06.721Z",
+          "channel": "CNN",
+          "ageText": "3d ago"
         }
       ],
       "source": "blend",
-      "updatedAt": "2027-01-02T09:02:33.309Z"
+      "updatedAt": "2027-01-02T16:13:08.088Z"
     },
     {
       "slug": "atl-sports",
       "name": "ATLANTA SPORTS",
       "videos": [
+        {
+          "id": "sHl9gFukWDI",
+          "title": "BE AFRAID BE VERY AFRAID!!!",
+          "published": "2027-01-02T14:13:08.290Z",
+          "channel": "GET OUTCHO FEELINGS SPORTS PODCAST",
+          "ageText": "2h ago"
+        },
         {
           "id": "VL9mdTbu-wM",
           "title": "Kevin Stefanski on Atlanta Falcons preparation to host rival New Orleans Saints | Press Conference",
@@ -305,9 +313,9 @@
         {
           "id": "k2vTf93gg4k",
           "title": "THE NUMBERS SPEAK FOR THEMSELVES!!",
-          "published": "2027-01-02T02:02:33.410Z",
+          "published": "2027-01-02T02:13:08.290Z",
           "channel": "GET OUTCHO FEELINGS SPORTS PODCAST",
-          "ageText": "7h ago"
+          "ageText": "14h ago"
         },
         {
           "id": "KLsI0FQwgi8",
@@ -322,38 +330,31 @@
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "tiWJTa0NR8o",
-          "title": "Atlanta Falcons make roster moves ahead of rivalry game vs Saints | Friday Five Podcast",
-          "published": "2027-01-01T14:00:10+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "eVTqfjxtM1s",
-          "title": "Atlanta Falcons release James Pearce Jr. | FOX 5 News",
-          "published": "2027-01-01T09:02:33.410Z",
-          "channel": "FOX 5 Atlanta",
+          "id": "dyqBH7OY_aY",
+          "title": "Za'Darius Smith Makes A Shocking Announcement After Pearce Got CUT!",
+          "published": "2027-01-01T16:13:08.290Z",
+          "channel": "Tactical Truths",
           "ageText": "1d ago"
-        },
-        {
-          "id": "QMQfPKgo4sI",
-          "title": "🚨BREAKING NEWS 🚨James Pearce Jr. Is OUT As A Falcon",
-          "published": "2027-01-01T09:02:33.410Z",
-          "channel": "Falcons Today by Chat Sports",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "-mqWXxXoQjw",
-          "title": "LIVE: Georgia Bulldogs Arrive in Atlanta for Peach Bowl Showdown vs. BYU",
-          "published": "2027-01-01T09:02:33.410Z",
-          "channel": "WSB-TV",
-          "ageText": "Streamed 1d ago"
         },
         {
           "id": "dk_AHuuLTkA",
           "title": "THUG James Pearce Jr KICKED OFF Atlanta Falcons! After NEARLY KILLING WNBA Star & Fighting Teammate!",
-          "published": "2027-01-01T09:02:33.410Z",
+          "published": "2027-01-01T16:13:08.290Z",
           "channel": "The Ben Daniel Podcast and 4 more",
           "ageText": "1d ago"
+        },
+        {
+          "id": "-9L0zOm6K3s",
+          "title": "Georgia Bulldogs arrive in Atlanta ahead of Peach Bowl against BYU",
+          "published": "2027-01-01T16:13:08.290Z",
+          "channel": "Atlanta News First",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "tiWJTa0NR8o",
+          "title": "Atlanta Falcons make roster moves ahead of rivalry game vs Saints | Friday Five Podcast",
+          "published": "2027-01-01T14:00:10+00:00",
+          "channel": "Atlanta Falcons"
         },
         {
           "id": "O6JJunzUKOE",
@@ -423,7 +424,7 @@
         }
       ],
       "source": "blend",
-      "updatedAt": "2027-01-02T09:02:34.909Z"
+      "updatedAt": "2027-01-02T16:13:09.715Z"
     },
     {
       "slug": "braves",
@@ -524,7 +525,7 @@
       "source": "channel",
       "channelId": "UCNWnkblY5_kmf4OQ9l0LgnA",
       "via": "feed",
-      "updatedAt": "2027-01-02T09:02:33.386Z"
+      "updatedAt": "2027-01-02T16:13:08.099Z"
     },
     {
       "slug": "falcons",
@@ -625,7 +626,7 @@
       "source": "channel",
       "channelId": "UCzjCfV3LHyarKbdb-2ScGZg",
       "via": "feed",
-      "updatedAt": "2027-01-02T09:02:33.398Z"
+      "updatedAt": "2027-01-02T16:13:08.110Z"
     },
     {
       "slug": "hawks",
@@ -726,7 +727,7 @@
       "source": "channel",
       "channelId": "UCpfcwELvR1wtcRJ0UxNXHYw",
       "via": "feed",
-      "updatedAt": "2027-01-02T09:02:33.405Z"
+      "updatedAt": "2027-01-02T16:13:08.119Z"
     },
     {
       "slug": "united",
@@ -827,7 +828,7 @@
       "source": "channel",
       "channelId": "UC8fg8L4X7qpQdHJgxpM4qxw",
       "via": "feed",
-      "updatedAt": "2027-01-02T09:02:33.410Z"
+      "updatedAt": "2027-01-02T16:13:08.290Z"
     }
   ]
 }
