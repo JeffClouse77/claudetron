@@ -1,120 +1,113 @@
 {
-  "updatedAt": "2027-01-02T01:57:25.589Z",
+  "updatedAt": "2027-01-02T09:02:34.909Z",
   "stations": [
     {
       "slug": "claude",
       "name": "CLAUDE AI",
       "videos": [
         {
+          "id": "MJhwTSOk4wQ",
+          "title": "Paste Anthropic's NEW Rules Into Claude Code, Never Hit Your Limit Again",
+          "published": "2027-01-01T15:02:31.099Z",
+          "channel": "Sharbel A.",
+          "ageText": "18h ago"
+        },
+        {
           "id": "tKdhFh9WP8g",
-          "title": "Microsoft Revealed The Actual Reason Why Claude Code Workflows Fail",
-          "published": "2027-01-01T15:57:19.867Z",
+          "title": "They Just Unveiled The Greatest Claude Code Workflow Ever",
+          "published": "2027-01-01T15:02:31.099Z",
           "channel": "AI LABS",
-          "ageText": "10h ago"
+          "ageText": "18h ago"
         },
         {
-          "id": "cvmDWW5X2Ok",
-          "title": "I Watched 9 Hours of Anthropic's Claude Course So You Don't Have To",
-          "published": "2027-01-01T14:57:19.203Z",
-          "channel": "Parker Prompts",
-          "ageText": "11h ago"
-        },
-        {
-          "id": "yBhxKXds7kA",
-          "title": "How to Create Videos With Claude Code (Full Faceless Content Tutorial)",
-          "published": "2027-01-01T01:57:19.867Z",
-          "channel": "Ademola Joshua",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "QFgLp1DgX-I",
-          "title": "Claude Code for FREE in 3 minutes: Opus 5.6 + GPT 6.3 Astra (no credit card)",
-          "published": "2027-01-01T01:57:19.867Z",
-          "channel": "Sandip Guchait",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "ukwOLRPfm-c",
-          "title": "Claude Code Mastered in Exactly 6:39",
-          "published": "2027-01-01T01:57:19.867Z",
-          "channel": "Simon Scrapes",
+          "id": "iU8QbhX7qnM",
+          "title": "Claude Opus 5.6 Makes GTA 6 in 1 Minute vs 1 Hour vs 1 Day",
+          "published": "2027-01-01T09:02:30.556Z",
+          "channel": "BIPN AI",
           "ageText": "1d ago"
         },
         {
           "id": "eV6zyT_EKRQ",
           "title": "The #1 Most Profitable Claude AI Side Hustle In 2027",
-          "published": "2027-01-01T01:57:19.203Z",
+          "published": "2027-01-01T09:02:30.556Z",
           "channel": "Joshua Mayo",
           "ageText": "1d ago"
         },
         {
-          "id": "iU8QbhX7qnM",
-          "title": "Claude Opus 5.6 Makes GTA 6 in 1 Minute vs 1 Hour vs 1 Day",
-          "published": "2027-01-01T01:57:19.203Z",
-          "channel": "BIPN AI",
+          "id": "xpcgUtKv85A",
+          "title": "How to Get Claude Code Pro for FREE for 1 Year with Unlimited Usage | Claude Free Subscription",
+          "published": "2027-01-01T09:02:30.556Z",
+          "channel": "CodeHype",
           "ageText": "1d ago"
         },
         {
           "id": "UPQXEq3k2Zo",
           "title": "Give Me 5 Minutes, I’ll Make You a Claude Code Expert",
-          "published": "2026-12-31T01:57:19.867Z",
+          "published": "2026-12-31T09:02:31.099Z",
           "channel": "Chase AI",
           "ageText": "2d ago"
         },
         {
-          "id": "IRCfgfz6gTs",
-          "title": "21 Life-Changing Claude Use Cases for 2027 (actually insane)",
-          "published": "2026-12-31T01:57:19.203Z",
-          "channel": "AI Edge",
+          "id": "HJsAp2e3Tw4",
+          "title": "How to Get Unlimited Claude Code for Free (Tested)",
+          "published": "2026-12-31T09:02:31.099Z",
+          "channel": "Hasan Aboul Hasan",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "yBhxKXds7kA",
+          "title": "How to Create Videos With Claude Code (Full Faceless Content Tutorial)",
+          "published": "2026-12-31T09:02:31.099Z",
+          "channel": "Ademola Joshua",
           "ageText": "2d ago"
         },
         {
           "id": "PTm9ll8-uTY",
           "title": "Claude Is Completely Different Now (35 Features You Need to Know)",
-          "published": "2026-12-31T01:57:19.203Z",
+          "published": "2026-12-31T09:02:30.556Z",
           "channel": "Vaibhav Sisinty",
           "ageText": "2d ago"
         },
         {
-          "id": "3-xPH_NiMjE",
-          "title": "I Used Claude AI To Make HACKS For Every Roblox Game!",
-          "published": "2026-12-31T01:57:19.203Z",
-          "channel": "rblxscripts",
+          "id": "IRCfgfz6gTs",
+          "title": "21 Life-Changing Claude Use Cases for 2027 (actually insane)",
+          "published": "2026-12-31T09:02:30.556Z",
+          "channel": "AI Edge",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "F3Iu_DtAhSM",
+          "title": "How To Make Code-Based 3D Film Using Blender (Opus 5.6 vs GPT-Ada)",
+          "published": "2026-12-31T09:02:30.556Z",
+          "channel": "Higgsfield Animation and Higgsfield AI",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "kSv0r3t424Y",
+          "title": "I Made Viral TOI-Style Animations Using Claude AI (Free Skill!)",
+          "published": "2026-12-31T09:02:30.556Z",
+          "channel": "ZERO | TO | AI",
+          "ageText": "2d ago"
+        },
+        {
+          "id": "DYGOZUKUwxc",
+          "title": "How to Become a Top 1% Claude User",
+          "published": "2026-12-31T09:02:30.556Z",
+          "channel": "Parker Prompts",
           "ageText": "2d ago"
         },
         {
           "id": "e482MEAbCB4",
           "title": "The Creator of Claude Code Just Revealed His Secret Workflow",
-          "published": "2026-12-30T01:57:19.867Z",
+          "published": "2026-12-30T09:02:31.099Z",
           "channel": "Alex Finn",
           "ageText": "3d ago"
         },
         {
-          "id": "4y21druPUZo",
-          "title": "He Revealed The New Rules Of Using Claude Code In 2027",
-          "published": "2026-12-30T01:57:19.867Z",
-          "channel": "AI LABS",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "0qAEJr1vuMw",
-          "title": "NEW Claude Code Update Is Absolutely WILD!",
-          "published": "2026-12-30T01:57:19.867Z",
-          "channel": "Julian Goldie SEO",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "iPyPvRTOxbM",
-          "title": "Tutorial on How I Made a Viral Roblox Game With Claude AI (100% Easy)",
-          "published": "2026-12-30T01:57:19.203Z",
-          "channel": "Yxii",
-          "ageText": "3d ago"
-        },
-        {
-          "id": "IyHVCcXWpDA",
-          "title": "I Tested Claude vs Grok vs ChatGPT vs Gemini So You Don't Have To",
-          "published": "2026-12-30T01:57:19.203Z",
-          "channel": "Parker Prompts",
+          "id": "-E7cACviW-M",
+          "title": "Claude Code – 20 Crazy Things People Are Building",
+          "published": "2026-12-30T09:02:31.099Z",
+          "channel": "Code With Sahand",
           "ageText": "3d ago"
         },
         {
@@ -140,163 +133,182 @@
           "title": "What could AI help us discover?",
           "published": "2026-12-11T14:44:44+00:00",
           "channel": "Anthropic"
+        },
+        {
+          "id": "RgXOg5SzkWM",
+          "title": "Welcome to Anthropic",
+          "published": "2026-12-11T14:43:36+00:00",
+          "channel": "Anthropic"
         }
       ],
       "source": "blend",
-      "updatedAt": "2027-01-02T01:57:20.436Z"
+      "updatedAt": "2027-01-02T09:02:31.635Z"
     },
     {
       "slug": "ai-news",
       "name": "AI NEWS",
       "videos": [
         {
+          "id": "2nia96m7-c0",
+          "title": "Grok 5 Is INSANE! Greatest AI Model Ever?! Beats Opus 5.5 & GPT! (Fully Tested)",
+          "published": "2027-01-02T08:02:32.686Z",
+          "channel": "WorldofAI",
+          "ageText": "1h ago"
+        },
+        {
           "id": "WOEHDxivD04",
-          "title": "I Tried PewDiePie's New AI Model So You Don't Have To",
-          "published": "2027-01-01T21:57:21.570Z",
+          "title": "PewDiePie Made His Own AI. Is It Actually Good?",
+          "published": "2027-01-01T22:02:32.686Z",
           "channel": "Alex Grankin",
-          "ageText": "4h ago"
+          "ageText": "11h ago"
         },
         {
           "id": "YDmYYczgrO4",
-          "title": "Elon Musk Just Shocked the Entire AI Industry",
-          "published": "2027-01-01T17:57:21.570Z",
+          "title": "Grok 5 Just Did What Nobody Thought Was Possible",
+          "published": "2027-01-01T18:02:32.686Z",
           "channel": "TheAIGRID",
-          "ageText": "8h ago"
+          "ageText": "15h ago"
         },
         {
           "id": "djqWBt0TY1A",
           "title": "AI News: Anthropic Really Messed This Up",
-          "published": "2027-01-01T16:57:20.437Z",
+          "published": "2027-01-01T16:02:31.635Z",
           "channel": "Matt Wolfe",
-          "ageText": "9h ago"
+          "ageText": "17h ago"
+        },
+        {
+          "id": "8FzfsuAgPwY",
+          "title": "AI News Today (Jan 1): Alibaba releases new models without downloadable weights",
+          "published": "2027-01-01T15:02:32.686Z",
+          "channel": "Chista AI News",
+          "ageText": "18h ago"
+        },
+        {
+          "id": "cAcDNfKZfXQ",
+          "title": "Elon Musk's Weirdest AI Move Yet Is Starting to Look 300 IQ",
+          "published": "2027-01-01T15:02:32.171Z",
+          "channel": "Tesla Insider Economics",
+          "ageText": "18h ago"
         },
         {
           "id": "pafyKgNVj5w",
           "title": "Microsoft’s AI Boss Makes 15 TERRIFYING Predictions for 2027",
-          "published": "2027-01-01T14:57:21.007Z",
+          "published": "2027-01-01T14:02:32.171Z",
           "channel": "Valuetainment",
-          "ageText": "11h ago"
+          "ageText": "19h ago"
         },
         {
           "id": "4VNXN1f-FJ8",
           "title": "Big AI News: Huge Grok Bot Upgrade; Anthropic Spyware; and More!",
-          "published": "2027-01-01T14:57:20.437Z",
+          "published": "2027-01-01T14:02:31.635Z",
           "channel": "Paul J Lipsky",
-          "ageText": "11h ago"
+          "ageText": "19h ago"
+        },
+        {
+          "id": "KDoccQfR8as",
+          "title": "Gemini Pro Next WILL BE INSANE, Grok 5 Beats Opus & GPT 6.3 Astra? GLM 5.5, & SeedWorld 1.1! AI NEWS",
+          "published": "2027-01-01T11:02:31.635Z",
+          "channel": "WorldofAI",
+          "ageText": "22h ago"
         },
         {
           "id": "6M6NGnJP1WA",
           "title": "Inside AI's black box: The year in interpretability",
-          "published": "2027-01-01T09:57:21.570Z",
+          "published": "2027-01-01T10:02:32.686Z",
           "channel": "IBM Technology",
-          "ageText": "16h ago"
-        },
-        {
-          "id": "8uOKn8cdhMI",
-          "title": "Elon Just Dropped Grok 5 (Full Breakdown & Claude Drama)",
-          "published": "2027-01-01T01:57:21.570Z",
-          "channel": "Sean William Wiggins",
-          "ageText": "1d ago"
+          "ageText": "23h ago"
         },
         {
           "id": "6O7nO9dpjys",
           "title": "Grok 5 is Coming. The BEST AI Model in the World?! This is going crazy",
-          "published": "2027-01-01T01:57:21.570Z",
+          "published": "2027-01-01T09:02:32.686Z",
           "channel": "AI and Coffee",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "DiU2UWj6-6s",
-          "title": "Grok 5: SpaceX's New AI Beats All the Competition?",
-          "published": "2027-01-01T01:57:21.570Z",
-          "channel": "Gareth on Tech",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "uH7pRY3jv50",
-          "title": "Grok 5 Might Be Elon's Wildest Release Yet (Everything you need to know)",
-          "published": "2027-01-01T01:57:21.570Z",
-          "channel": "Johnny Nel | AI for Founders",
           "ageText": "1d ago"
         },
         {
           "id": "QUca-q2Y8TA",
           "title": "How artificial intelligence evolved: The Year 2026",
-          "published": "2027-01-01T01:57:21.007Z",
+          "published": "2027-01-01T09:02:32.171Z",
           "channel": "ABC News",
           "ageText": "1d ago"
         },
         {
           "id": "V0F-nY5TC-8",
-          "title": "How to Plan Your Company's AI Strategy for 2027",
-          "published": "2027-01-01T01:57:21.007Z",
+          "title": "A 2027 AI Plan for Your Company",
+          "published": "2027-01-01T09:02:32.171Z",
           "channel": "The AI Daily Brief: Artificial Intelligence News",
           "ageText": "1d ago"
         },
         {
-          "id": "6_Ms41laHkQ",
-          "title": "2026: The year Trump’s fake image frenzy intensified",
-          "published": "2027-01-01T01:57:21.007Z",
-          "channel": "CNN",
+          "id": "fA7ZTTOJ-QI",
+          "title": "Five Democratic governors aim to 'REIN IN' AI",
+          "published": "2027-01-01T09:02:32.171Z",
+          "channel": "Fox Business",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "79D9Ay3ARdA",
+          "title": "Eckhart Tolle on the Arrival of a New Consciousness: Artificial Intelligence",
+          "published": "2027-01-01T09:02:32.171Z",
+          "channel": "Oprah",
           "ageText": "1d ago"
         },
         {
           "id": "Q0cJVuGq5MU",
           "title": "AI Just Proved Science Wrong... Now It's WAR",
-          "published": "2027-01-01T01:57:20.437Z",
+          "published": "2027-01-01T09:02:31.635Z",
           "channel": "AI Revolution",
+          "ageText": "1d ago"
+        },
+        {
+          "id": "3TueWahuJQM",
+          "title": "Tesla Unveils Human-Like 'Optimus' Robots With Shocking Soccer Demo",
+          "published": "2027-01-01T09:02:31.635Z",
+          "channel": "New York Post",
           "ageText": "1d ago"
         },
         {
           "id": "bzrPmvwNE58",
           "title": "The tech bros are in for a brutal awakening #news #ai #politics #anthropic #meta",
-          "published": "2027-01-01T01:57:20.437Z",
+          "published": "2027-01-01T09:02:31.635Z",
           "channel": "Ohh that's RICH",
           "ageText": "1d ago"
         },
         {
-          "id": "gUOe-SmydV8",
-          "title": "AI News + Vibe Coding Games With Chat",
-          "published": "2027-01-01T01:57:20.437Z",
-          "channel": "Matt Wolfe",
-          "ageText": "Streamed 1d ago"
-        },
-        {
-          "id": "LUsBveXIU6M",
-          "title": "Microsoft AI chief warns of risks: What you need to know",
-          "published": "2026-12-31T01:57:21.007Z",
-          "channel": "CNBC Television",
-          "ageText": "2d ago"
-        },
-        {
           "id": "fEcM8DMORI0",
           "title": "A look back at 2026 AI breakthroughs and predictions for 2027",
-          "published": "2026-12-31T01:57:21.007Z",
+          "published": "2026-12-31T09:02:32.171Z",
           "channel": "CBS News",
           "ageText": "2d ago"
         },
         {
-          "id": "sz47-1uHpWc",
-          "title": "Meta's AI chief apologizes for using slur to describe humans",
-          "published": "2026-12-31T01:57:21.007Z",
-          "channel": "NBC News",
-          "ageText": "2d ago"
-        },
-        {
-          "id": "0hPs3If0KMo",
-          "title": "AI Leaders' 2027 Predictions Are CRAZY... Even Microsoft Is SCARED",
-          "published": "2026-12-31T01:57:20.437Z",
-          "channel": "AI Revolution",
+          "id": "LUsBveXIU6M",
+          "title": "Microsoft AI chief warns of risks: What you need to know",
+          "published": "2026-12-31T09:02:31.635Z",
+          "channel": "CNBC Television",
           "ageText": "2d ago"
         }
       ],
       "source": "blend",
-      "updatedAt": "2027-01-02T01:57:22.082Z"
+      "updatedAt": "2027-01-02T09:02:33.309Z"
     },
     {
       "slug": "atl-sports",
       "name": "ATLANTA SPORTS",
       "videos": [
+        {
+          "id": "VL9mdTbu-wM",
+          "title": "Kevin Stefanski on Atlanta Falcons preparation to host rival New Orleans Saints | Press Conference",
+          "published": "2027-01-02T06:11:58+00:00",
+          "channel": "Atlanta Falcons"
+        },
+        {
+          "id": "k2vTf93gg4k",
+          "title": "THE NUMBERS SPEAK FOR THEMSELVES!!",
+          "published": "2027-01-02T02:02:33.410Z",
+          "channel": "GET OUTCHO FEELINGS SPORTS PODCAST",
+          "ageText": "7h ago"
+        },
         {
           "id": "KLsI0FQwgi8",
           "title": "IT'S FALCONS SAINTS WEEK IN MERCEDES-BENZ STADIUM | RISE UP TONIGHT",
@@ -310,12 +322,6 @@
           "channel": "Atlanta Falcons"
         },
         {
-          "id": "VL9mdTbu-wM",
-          "title": "Kevin Stefanski on Atlanta Falcons preparation to host rival New Orleans Saints | Press Conference",
-          "published": "2027-01-01T17:07:51+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
           "id": "tiWJTa0NR8o",
           "title": "Atlanta Falcons make roster moves ahead of rivalry game vs Saints | Friday Five Podcast",
           "published": "2027-01-01T14:00:10+00:00",
@@ -324,37 +330,30 @@
         {
           "id": "eVTqfjxtM1s",
           "title": "Atlanta Falcons release James Pearce Jr. | FOX 5 News",
-          "published": "2027-01-01T01:57:24.133Z",
+          "published": "2027-01-01T09:02:33.410Z",
           "channel": "FOX 5 Atlanta",
           "ageText": "1d ago"
         },
         {
           "id": "QMQfPKgo4sI",
           "title": "🚨BREAKING NEWS 🚨James Pearce Jr. Is OUT As A Falcon",
-          "published": "2027-01-01T01:57:24.133Z",
+          "published": "2027-01-01T09:02:33.410Z",
           "channel": "Falcons Today by Chat Sports",
           "ageText": "1d ago"
         },
         {
+          "id": "-mqWXxXoQjw",
+          "title": "LIVE: Georgia Bulldogs Arrive in Atlanta for Peach Bowl Showdown vs. BYU",
+          "published": "2027-01-01T09:02:33.410Z",
+          "channel": "WSB-TV",
+          "ageText": "Streamed 1d ago"
+        },
+        {
           "id": "dk_AHuuLTkA",
           "title": "THUG James Pearce Jr KICKED OFF Atlanta Falcons! After NEARLY KILLING WNBA Star & Fighting Teammate!",
-          "published": "2027-01-01T01:57:24.133Z",
+          "published": "2027-01-01T09:02:33.410Z",
           "channel": "The Ben Daniel Podcast and 4 more",
           "ageText": "1d ago"
-        },
-        {
-          "id": "RA3OtI7iSAo",
-          "title": "REACTION: Falcons Cut James Pearce Jr. After Multiple Fights With Za’Darius Smith",
-          "published": "2027-01-01T01:57:24.133Z",
-          "channel": "680 The Fan",
-          "ageText": "1d ago"
-        },
-        {
-          "id": "afZM3XVrZY0",
-          "title": "REPORT: Falcons Releasing James Pearce Jr. — Did Atlanta Get It Wrong? | LIVE",
-          "published": "2027-01-01T01:57:24.133Z",
-          "channel": "The Water Boyz Show",
-          "ageText": "Streamed 1d ago"
         },
         {
           "id": "O6JJunzUKOE",
@@ -424,7 +423,7 @@
         }
       ],
       "source": "blend",
-      "updatedAt": "2027-01-02T01:57:25.588Z"
+      "updatedAt": "2027-01-02T09:02:34.909Z"
     },
     {
       "slug": "braves",
@@ -525,13 +524,19 @@
       "source": "channel",
       "channelId": "UCNWnkblY5_kmf4OQ9l0LgnA",
       "via": "feed",
-      "updatedAt": "2027-01-02T01:57:23.014Z"
+      "updatedAt": "2027-01-02T09:02:33.386Z"
     },
     {
       "slug": "falcons",
       "name": "ATLANTA FALCONS",
       "handle": "@AtlantaFalcons",
       "videos": [
+        {
+          "id": "VL9mdTbu-wM",
+          "title": "Kevin Stefanski on Atlanta Falcons preparation to host rival New Orleans Saints | Press Conference",
+          "published": "2027-01-02T06:11:58+00:00",
+          "channel": "Atlanta Falcons"
+        },
         {
           "id": "KLsI0FQwgi8",
           "title": "IT'S FALCONS SAINTS WEEK IN MERCEDES-BENZ STADIUM | RISE UP TONIGHT",
@@ -542,12 +547,6 @@
           "id": "Oq7J_MPOpms",
           "title": "Getting an NFL helmet ready for Pro Bowlers #nfl #atlanta #equipment",
           "published": "2027-01-01T21:02:07+00:00",
-          "channel": "Atlanta Falcons"
-        },
-        {
-          "id": "VL9mdTbu-wM",
-          "title": "Kevin Stefanski on Atlanta Falcons preparation to host rival New Orleans Saints | Press Conference",
-          "published": "2027-01-01T17:07:51+00:00",
           "channel": "Atlanta Falcons"
         },
         {
@@ -626,7 +625,7 @@
       "source": "channel",
       "channelId": "UCzjCfV3LHyarKbdb-2ScGZg",
       "via": "feed",
-      "updatedAt": "2027-01-02T01:57:23.210Z"
+      "updatedAt": "2027-01-02T09:02:33.398Z"
     },
     {
       "slug": "hawks",
@@ -727,7 +726,7 @@
       "source": "channel",
       "channelId": "UCpfcwELvR1wtcRJ0UxNXHYw",
       "via": "feed",
-      "updatedAt": "2027-01-02T01:57:23.943Z"
+      "updatedAt": "2027-01-02T09:02:33.405Z"
     },
     {
       "slug": "united",
@@ -828,7 +827,7 @@
       "source": "channel",
       "channelId": "UC8fg8L4X7qpQdHJgxpM4qxw",
       "via": "feed",
-      "updatedAt": "2027-01-02T01:57:24.132Z"
+      "updatedAt": "2027-01-02T09:02:33.410Z"
     }
   ]
 }
